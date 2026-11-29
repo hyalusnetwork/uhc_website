@@ -25,7 +25,7 @@
   },
   {
     "player": "ButterDuckys",
-    "source": "Arrow",
+    "source": "Skeleton",
     "type": "arrow",
     "hearts": 0.21000004
   },
@@ -339,7 +339,7 @@
     "player": "Sllipp",
     "source": "Environment",
     "type": "freeze",
-    "hearts": 1.0
+    "hearts": 1
   },
   {
     "player": "Sllipp",
@@ -355,7 +355,7 @@
   },
   {
     "player": "THE_CORN_GOD",
-    "source": "Arrow",
+    "source": "Skeleton",
     "type": "arrow",
     "hearts": 0.4699998
   },

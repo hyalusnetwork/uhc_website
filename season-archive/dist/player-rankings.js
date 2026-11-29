@@ -144,8 +144,100 @@ function renderSeasonGrades(hash){
      return `<td>${component?component.score.toFixed(1):'—'}</td>`;
     }).join('')}</tr>`;
   }).join('')||`<tr><td colspan="${headers.length}">No players match this search.</td></tr>`}</tbody>`;
+ if(!$('ranking-history-view').hidden)renderRankingHistory();
+}
+let historySort={key:'grade',descending:true};
+function renderRankingHistory(){
+ const history=playerRankingData.history;
+ const index=Number($('ranking-history-season').value);
+ const snapshot=history[index];
+ if(!snapshot)return;
+ $('ranking-history-previous').disabled=index===0;
+ $('ranking-history-next').disabled=index===history.length-1;
+ $('season-grades-meta').textContent=`Rankings through Season ${snapshot.season} · Five appearances required`;
+ const headers=[{key:'player',label:'Player'},{key:'grade',label:'Tier'},
+  {key:'survival',label:'PvE Survival'},{key:'combat',label:'Enemy Combat'},{key:'team-contribution',label:'Team Contribution'}];
+ const {key,descending}=historySort;
+ const value=player=>key==='player'?player.name:key==='grade'?player.score:player.categories[key];
+ const query=$('season-grade-search').value.trim().toLowerCase();
+ const matchingAliases=new Set(query?Object.entries(profileData.identities)
+  .filter(([alias])=>alias.includes(query)).map(([,name])=>name):[]);
+ const rows=snapshot.players.filter(player=>player.name.toLowerCase().includes(query)||matchingAliases.has(player.name)).sort((a,b)=>{
+  const first=value(a),second=value(b);
+  if(first==null||second==null)return Number(first==null)-Number(second==null)||a.name.localeCompare(b.name);
+  const comparison=key==='player'?first.localeCompare(second):first-second;
+  return (descending?-comparison:comparison)||a.name.localeCompare(b.name);
+ });
+ $('ranking-history-table').innerHTML=`<caption class="sr-only">Player rankings after Season ${snapshot.season}</caption>
+  <thead><tr>${headers.map(column=>{
+   const active=column.key===key;
+   return `<th scope="col"${active?` aria-sort="${descending?'descending':'ascending'}"`:''}><button type="button" data-history-sort="${column.key}">${column.label} <span aria-hidden="true">${active?(descending?'▼':'▲'):'↕'}</span></button></th>`;
+  }).join('')}</tr></thead>
+  <tbody>${rows.map(player=>{
+   const name=profileByName(player.name)?`<a class="season-grade-bio-link" href="${profileHref(player.name)}">${escape(player.name)}</a>`:escape(player.name);
+   return `<tr><th scope="row"><span class="season-grade-player">${playerFace(player.name)}<span>${name}<small class="grade-era-coverage">${player.games} games</small></span></span></th>
+    <td><strong class="pr-mini-tier pr-tier-${player.tier}" title="${player.tier}"><img class="pr-tier-texture" src="${window.UHC_ICONS['tier-'+player.tier.toLowerCase()]}" width="20" height="20" alt="${player.tier}"></strong><small title="${player.score}">${player.score.toFixed(1)} / 100</small></td>
+    ${headers.slice(2).map(column=>`<td>${player.categories[column.key]==null?'—':player.categories[column.key].toFixed(1)}</td>`).join('')}</tr>`;
+  }).join('')||`<tr><td colspan="5">${snapshot.players.length?'No players match this search.':'No players have five appearances yet.'}</td></tr>`}</tbody>`;
+}
+function initializeRankingHistory(){
+ $('ranking-history-table').addEventListener('click',event=>{
+  const button=event.target.closest('[data-history-sort]');
+  if(!button)return;
+  const key=button.dataset.historySort;
+  historySort.descending=key===historySort.key?!historySort.descending:key!=='player';
+  historySort.key=key;
+  renderRankingHistory();
+  $('ranking-history-table').querySelector(`[data-history-sort="${key}"]`).focus({preventScroll:true});
+ });
+ const selector=$('ranking-history-season');
+ selector.innerHTML=playerRankingData.history.map((snapshot,index)=>`<option value="${index}">After Season ${snapshot.season}</option>`).join('');
+ selector.value='0';
+ selector.addEventListener('change',renderRankingHistory);
+ for(const [id,step] of [['ranking-history-previous',-1],['ranking-history-next',1]]){
+  $(id).addEventListener('click',()=>{
+   selector.value=String(Math.max(0,Math.min(playerRankingData.history.length-1,Number(selector.value)+step)));
+   renderRankingHistory();
+  });
+ }
+ const toggle=$('ranking-history-toggle');
+ const clock=$('ranking-clock-face');
+ clock.style.backgroundImage=`url("${window.UHC_ICONS['ranking-clock']}")`;
+ const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+ let historical=false,position=0,animation;
+ function drawClock(value){
+  position=value;
+  clock.style.backgroundPositionX=-(Math.round(value)%64)*32+'px';
+ }
+ toggle.addEventListener('click',()=>{
+  historical=!historical;
+  $('ranking-current-view').hidden=historical;
+  $('ranking-history-view').hidden=!historical;
+  $('ranking-current-controls').hidden=historical;
+  $('ranking-history-controls').hidden=!historical;
+  toggle.setAttribute('aria-pressed',String(historical));
+  const label=historical?'Show current rankings':'Show rankings over time';
+  toggle.setAttribute('aria-label',label);
+  toggle.title=label;
+  cancelAnimationFrame(animation);
+  const start=position;
+  const phase=historical?32:0;
+  let target=Math.floor(start/64)*64+phase;
+  if(target<start)target+=64;
+  const started=performance.now();
+  function advance(now){
+   const progress=Math.min(1,(now-started)/900);
+   drawClock(start+(target-start)*(1-Math.pow(1-progress,3)));
+   if(progress<1)animation=requestAnimationFrame(advance);
+  }
+  if(reducedMotion.matches)drawClock(target);
+  else animation=requestAnimationFrame(advance);
+  if(historical)renderRankingHistory();
+  else renderSeasonGrades(location.hash);
+ });
 }
 function initializePlayerRankings(){
+ initializeRankingHistory();
  const gradeDialog=$('season-grade-dialog');
  $('ranking-era-filter').addEventListener('change',()=>{
   const suffix=gradeSort.category==='overall'?'':'-'+gradeSort.category;
@@ -211,7 +303,10 @@ function initializePlayerRankings(){
  gradeDialog.close();location.hash=base+'-'+category;
  requestAnimationFrame(()=>document.querySelector('#season-grade-categories [data-grade-category="'+category+'"]')?.focus({preventScroll:true}));
  });
- $('season-grade-search').addEventListener('input',()=>renderSeasonGrades(location.hash));
+ $('season-grade-search').addEventListener('input',()=>{
+  if($('ranking-history-view').hidden)renderSeasonGrades(location.hash);
+  else renderRankingHistory();
+ });
  $('pr-summary').textContent=`Seasons 1–36 · ${playerRankingData.players.length} ranked players · Minimum five recorded matches`;
  $('pr-method-text').textContent=playerRankingData.method;$('pr-teammate-method').textContent=playerRankingData.teammateMethod;$('pr-tier-method').textContent=playerRankingData.tiers;$('pr-method-notes').textContent=playerRankingData.notes;
  $('pr-include-influence').addEventListener('change',()=>{

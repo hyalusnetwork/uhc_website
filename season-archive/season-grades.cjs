@@ -3,7 +3,7 @@ const {isAdministrativeDeath,isRecordedDeath}=require('./death-types.cjs');
 const categories=[
  {id:'survival',label:'PvE Survival',overallWeight:30,metrics:['pveDamage','pveDeaths','ironman'],
   weights:{pveDamage:42.5,pveDeaths:42.5,ironman:15},
-  explanation:'Fewer regular hearts lost to mobs, the environment, or self-inflicted damage earns a higher damage score. A lower PvE death rate earns a higher death score. Self-inflicted deaths count as PvE. The death rate omits disconnects and disqualifications. Earning Ironman more often improves the Ironman score. Disqualification forfeits Ironman credit.'},
+  explanation:'Fewer regular hearts lost to mobs, environmental hazards, or other non-combat damage earns a higher damage score. Combat-related burning, confirmed combat falls, and Ender Pearl damage are excluded. A lower PvE death rate earns a higher death score. Self-inflicted deaths count as PvE. The death rate omits disconnects and disqualifications. Earning Ironman more often improves the Ironman score. Disqualification forfeits Ironman credit.'},
  {id:'combat',label:'Enemy Combat',overallWeight:30,metrics:['enemyDamage','enemyKills'],
   weights:{enemyDamage:60,enemyKills:40},
   explanation:'More damage and more kills against opponents earn higher scores. Damage includes regular and absorption hearts. Teammate damage and team kills count under Team Contribution.'},

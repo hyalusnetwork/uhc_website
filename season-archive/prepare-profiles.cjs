@@ -102,7 +102,8 @@ for(const season of new Set(longShots.map(r=>r.season))){
 for(const player of output.allPlayers)player.trophies.sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label));
 require('./profile-engine.cjs').refreshTrophyTrivia(output.allPlayers);
 const participant=name=>roster.find(p=>identity(p.name)===identity(reportNames[name]||name));
-const heartHits=read('season-37-heart-damage.json');
+const {isPvpEnvironment,environmentLabel:pvpEnvironmentLabel,applyConfirmations}=require('./damage-classification.cjs');
+const {heartHits,pveSources}=applyConfirmations(read('season-37-heart-damage.json'),read('season-37-pve-sources.json'),read('references/season-37-damage-events.json'),read('damage-classifications.json'),damage.season);
 const damageByPlayer=new Map();
 for(const [name,[dealt,taken,pveHealthLost]] of Object.entries(damage.players)){
  const player=participant(name),regained=damage.healthRegained[name];
@@ -113,7 +114,8 @@ for(const [name,[dealt,taken,pveHealthLost]] of Object.entries(damage.players)){
  const cols={
    dealt:[h=>pvp(h)&&h.attacker===name,h=>h.target],
    taken:[h=>pvp(h)&&h.target===name,h=>h.attacker],
-   pve:[h=>!pvp(h)&&h.target===name,h=>h.source&&h.source!==name?h.source:h.type],
+   pve:[h=>!pvp(h)&&h.target===name&&!isPvpEnvironment(h),h=>h.source&&h.source!==name?h.source:h.type],
+   pvpEnvironment:[h=>!pvp(h)&&h.target===name&&isPvpEnvironment(h),h=>pvpEnvironmentLabel(h.type)],
    friendlyDealt:[h=>h.attacker===name&&friendly(h,h.target),h=>h.target],
    friendlyTaken:[h=>h.target===name&&friendly(h,h.attacker),h=>h.attacker]
  };
@@ -123,7 +125,7 @@ for(const [name,[dealt,taken,pveHealthLost]] of Object.entries(damage.players)){
    for(const h of heartHits.filter(matches)){
      const red=h.red/2,yellow=h.yellow/2;
      if(red+yellow<=0)continue;
-     const label=field==='pve'?group(h):identity(participant(group(h))?.name||group(h));
+     const label=['pve','pvpEnvironment'].includes(field)?group(h):identity(participant(group(h))?.name||group(h));
      if(!entries.has(label))entries.set(label,{name:label,red:0,yellow:0,sources:new Set()});
      const entry=entries.get(label);
      entry.red+=red;entry.yellow+=yellow;entry.sources.add(h.type);
@@ -133,7 +135,7 @@ for(const [name,[dealt,taken,pveHealthLost]] of Object.entries(damage.players)){
      .map(entry=>({...entry,sources:[...entry.sources].sort()}));
  }
  for(const [field,expected] of [['dealt',dealt],['taken',taken],['pve',pveHealthLost]]){
-   const actual=totals.red[field]+(field==='pve'?0:totals.yellow[field]);
+   const actual=totals.red[field]+(field==='pve'?totals.red.pvpEnvironment:totals.yellow[field]);
    if(Math.abs(actual-expected/2)>1e-5)throw Error('Damage split mismatch: '+name+' '+field);
  }
  damageByPlayer.set(identity(player.name),{...totals,breakdown,regained:regained/2,regainedLowerBound:!player.type});
@@ -158,15 +160,17 @@ for(const p of output.allPlayers)for(const game of p.history){
 const {buildStats}=require('./stats-engine.cjs');
 const stats=buildStats(window.UHC_DATA,output);
 const causes=new Map(), damageTotals=new Map();
-const environment={ender_pearl:'Ender Pearl',fall:'Fall Damage',freeze:'Freezing',in_wall:'Suffocation',lava:'Lava',on_fire:'Fire',stalagmite:'Stalagmite'};
-for(const event of read('season-37-pve-sources.json')){
+const environment={fall:'Falling',freeze:'Freezing',in_wall:'Suffocation',lava:'Lava',on_fire:'Fire',stalagmite:'Stalagmite'};
+for(const event of pveSources){
  const player=participant(event.player);
  if(!player)throw Error('Unknown PvE damage player: '+event.player);
+ // Reconcile the full input report, then exclude pearl costs from PvE totals.
+ damageTotals.set(event.player,(damageTotals.get(event.player)||0)+event.hearts);
+ if(isPvpEnvironment(event))continue;
  const cause=event.source==='Environment'?environment[event.type]||event.type:event.source;
  if(!causes.has(cause))causes.set(cause,new Map());
  const people=causes.get(cause);
  people.set(player.name,(people.get(player.name)||0)+event.hearts);
- damageTotals.set(event.player,(damageTotals.get(event.player)||0)+event.hearts);
 }
 for(const [name,[,,healthLost]] of Object.entries(damage.players)){
  if(Math.abs((damageTotals.get(name)||0)-healthLost/2)>1e-6)throw Error('PvE damage total mismatch for '+name);
@@ -182,6 +186,22 @@ stats.tables.splice(stats.tables.findIndex(t=>t.id==='pve')+1,0,{
  rows:damageRows,
  breakdown:Object.fromEntries([...causes].map(([cause,people])=>[cause,[...people].sort((a,b)=>b[1]-a[1])]))
 });
+const combatEnvironment=new Map();
+for(const hit of heartHits){
+ if(!isPvpEnvironment(hit)||(hit.attacker&&hit.attacker!==hit.target))continue;
+ const source=pvpEnvironmentLabel(hit.type),name=identity(participant(hit.target)?.name||hit.target);
+ if(!combatEnvironment.has(source))combatEnvironment.set(source,new Map());
+ const people=combatEnvironment.get(source),entry=people.get(name)||{red:0,yellow:0};
+ entry.red+=hit.red/2;entry.yellow+=hit.yellow/2;people.set(name,entry);
+}
+stats.tables.splice(stats.tables.findIndex(t=>t.id==='mob-damage')+1,0,{
+ id:'pvp-environment',title:'PVP Environmental Damage',menuTitle:'PVP Enviro. Damage',
+ note:'Season 37 · Combat-related burning, confirmed combat falls, and Ender Pearl damage. Excluded from ranking penalties.',
+ columns:[['Source','entity'],['Hearts lost','number'],['Players','players']],
+ rows:[...combatEnvironment].map(([cause,people])=>[cause,[...people.values()].reduce((n,v)=>n+v.red,0),[...people.keys()]]).sort((a,b)=>b[1]-a[1]),
+ breakdown:Object.fromEntries([...combatEnvironment].map(([cause,people])=>[cause,[...people].map(([name,v])=>[name,v.red]).sort((a,b)=>b[1]-a[1])])),
+ absorptionBreakdown:Object.fromEntries([...combatEnvironment].map(([cause,people])=>[cause,Object.fromEntries([...people].map(([name,v])=>[name,v.yellow]))]))
+});
 fs.writeFileSync('dist/stats-data.js','window.UHC_STATS = '+JSON.stringify(stats)+';\n');
 const {buildRankings}=require('./rankings-engine.cjs');
 fs.writeFileSync('dist/rankings-data.js','window.UHC_RANKINGS = '+JSON.stringify(buildRankings(window.UHC_DATA,output))+';\n');
@@ -193,9 +213,13 @@ const {buildSeasonGrades}=require('./season-grades.cjs');
 playerRankings.classicGrades=buildSeasonGrades(output,window.UHC_DATA,window.UHC_DATA.filter(s=>s.id<=36).map(s=>s.id),{classic:true,excludeMetrics:['pveDamage','enemyDamage','friendlyDamage','diamondOre','goldOre']});
 playerRankings.seasonGrades=buildSeasonGrades(output,window.UHC_DATA,[damage.season]);
 const {buildCombinedRankings}=require('./combined-rankings.cjs');
+const objectiveReports=fs.existsSync('season-objectives.json')?read('season-objectives.json'):{};
 playerRankings.combinedGrades=buildCombinedRankings(
  playerRankings.classicGrades,playerRankings.seasonGrades,output,
- fs.existsSync('season-objectives.json')?read('season-objectives.json'):{}
+ objectiveReports
+);
+playerRankings.history=require('./ranking-history.cjs').buildRankingHistory(
+ output,window.UHC_DATA,playerRankings.seasonGrades.seasons,objectiveReports
 );
 fs.writeFileSync('dist/player-rankings-data.js','window.UHC_PLAYER_RANKINGS = '+JSON.stringify(playerRankings)+';\n');
 if(fs.existsSync('trivia-document-reference.json')&&fs.existsSync('trivia-records-reference.json')){

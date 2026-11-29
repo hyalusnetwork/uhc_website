@@ -5,7 +5,7 @@
     "source": "ButterDuckys",
     "type": "arrow",
     "red": 3.1737595,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Enzo_",
@@ -13,15 +13,15 @@
     "source": "Enzo_",
     "type": "arrow",
     "red": 2.4091425,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
     "target": "ButterDuckys",
-    "source": "Arrow",
+    "source": "Skeleton",
     "type": "arrow",
     "red": 0.42000008,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Pecus__",
@@ -29,7 +29,7 @@
     "source": "Pecus__",
     "type": "arrow",
     "red": 3.6479998,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -37,7 +37,7 @@
     "source": "",
     "type": "fall",
     "red": 4.6000004,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -53,7 +53,7 @@
     "source": "",
     "type": "on_fire",
     "red": 2.6400002,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -69,7 +69,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 1.9650001499999998,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -77,7 +77,7 @@
     "source": "Enderman",
     "type": "mob_attack",
     "red": 18.62000145,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -85,7 +85,7 @@
     "source": "Nickitar",
     "type": "spear",
     "red": 4.224,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Karova",
@@ -101,15 +101,15 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 0.9449997,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
     "target": "toastiertooth88",
     "source": "",
     "type": "fall",
-    "red": 1.0,
-    "yellow": 0.0
+    "red": 1,
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -117,7 +117,7 @@
     "source": "",
     "type": "ender_pearl",
     "red": 4.4,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -125,7 +125,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 6.5385208,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -133,7 +133,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 3.9424,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -141,7 +141,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 3.2198792000000003,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -149,7 +149,7 @@
     "source": "Creeper",
     "type": "player_explosion",
     "red": 9.4978085,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -157,7 +157,7 @@
     "source": "",
     "type": "fall",
     "red": 12.6800003,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -165,7 +165,7 @@
     "source": "Spider",
     "type": "mob_attack",
     "red": 0.8800001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -173,7 +173,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 0.8736,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "ButterDuckys",
@@ -181,7 +181,7 @@
     "source": "ButterDuckys",
     "type": "arrow",
     "red": 1.2683498000000002,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -197,7 +197,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 1.125,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -205,7 +205,7 @@
     "source": "Creeper",
     "type": "player_explosion",
     "red": 4.1867828000000005,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -213,7 +213,7 @@
     "source": "",
     "type": "stalagmite",
     "red": 1.8400001499999998,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Enzo_",
@@ -221,7 +221,7 @@
     "source": "Enzo_",
     "type": "arrow",
     "red": 3.3066664,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -229,7 +229,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 19.5432186,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -253,7 +253,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 3.7223996999999995,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -261,7 +261,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 8.589999240000001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "coleam",
@@ -269,7 +269,7 @@
     "source": "coleam",
     "type": "arrow",
     "red": 2.534399,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -277,7 +277,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 4.5,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -285,7 +285,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 4.75,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Karova",
@@ -301,7 +301,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 2.8619995,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Enzo_",
@@ -309,7 +309,7 @@
     "source": "Enzo_",
     "type": "spear",
     "red": 1.9946659,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -325,7 +325,7 @@
     "source": "coleam",
     "type": "player_attack",
     "red": 0.48584366,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -333,7 +333,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 0.9449997,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Caenum_",
@@ -341,14 +341,14 @@
     "source": "Caenum_",
     "type": "arrow",
     "red": 6.0543995,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
     "target": "Wegsway",
     "source": "",
     "type": "in_wall",
-    "red": 0.0,
+    "red": 0,
     "yellow": 0.84000015
   },
   {
@@ -357,7 +357,7 @@
     "source": "",
     "type": "fall",
     "red": 20.0000008,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -365,7 +365,7 @@
     "source": "",
     "type": "fall",
     "red": 2.60000035,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -373,7 +373,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 2.25,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -381,7 +381,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 7.25,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -396,7 +396,7 @@
     "target": "Nickitar",
     "source": "Caenum_",
     "type": "arrow",
-    "red": 0.0,
+    "red": 0,
     "yellow": 2.409143
   },
   {
@@ -413,7 +413,7 @@
     "source": "",
     "type": "in_wall",
     "red": 0.55999947,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Wegsway",
@@ -421,7 +421,7 @@
     "source": "Wegsway",
     "type": "arrow",
     "red": 4.1465597,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Caenum_",
@@ -429,7 +429,7 @@
     "source": "Caenum_",
     "type": "arrow",
     "red": 0.63686085,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -437,7 +437,7 @@
     "source": "",
     "type": "in_wall",
     "red": 1.6000004,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -445,7 +445,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 1.125,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -453,7 +453,7 @@
     "source": "",
     "type": "fall",
     "red": 3.1200008,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -461,7 +461,7 @@
     "source": "Silverfish",
     "type": "mob_attack",
     "red": 0.42000008,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -477,7 +477,7 @@
     "source": "Happy_Guy555",
     "type": "arrow",
     "red": 2.4746666,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -485,7 +485,7 @@
     "source": "",
     "type": "on_fire",
     "red": 1.1200008,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -493,7 +493,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 3.8800001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "ButterDuckys",
@@ -501,15 +501,15 @@
     "source": "ButterDuckys",
     "type": "arrow",
     "red": 4.1051917,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
     "target": "Sllipp",
     "source": "",
     "type": "freeze",
-    "red": 2.0,
-    "yellow": 0.0
+    "red": 2,
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -517,7 +517,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 2.34280012,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -525,7 +525,7 @@
     "source": "Creeper",
     "type": "player_explosion",
     "red": 1.0934,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Pontoonman31",
@@ -533,7 +533,7 @@
     "source": "Pontoonman31",
     "type": "arrow",
     "red": 6.546133,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Enzo_",
@@ -541,7 +541,7 @@
     "source": "Enzo_",
     "type": "arrow",
     "red": 1.6508799,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -549,7 +549,7 @@
     "source": "Creeper",
     "type": "player_explosion",
     "red": 6.961479,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -557,7 +557,7 @@
     "source": "Spider",
     "type": "mob_attack",
     "red": 1.6000004,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -565,7 +565,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 1.1280002,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Karova",
@@ -573,7 +573,7 @@
     "source": "Karova",
     "type": "player_attack",
     "red": 10.3295974,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -581,7 +581,7 @@
     "source": "Nickitar",
     "type": "player_attack",
     "red": 6.615761,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Happy_Guy555",
@@ -605,7 +605,7 @@
     "source": "Zombie Villager",
     "type": "mob_attack",
     "red": 1.125,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -613,7 +613,7 @@
     "source": "",
     "type": "fall",
     "red": 3.3600001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -621,7 +621,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 5.1995736,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Enzo_",
@@ -629,15 +629,15 @@
     "source": "Enzo_",
     "type": "arrow",
     "red": 5.361599,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
     "target": "THE_CORN_GOD",
-    "source": "Arrow",
+    "source": "Skeleton",
     "type": "arrow",
     "red": 0.9399996,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -645,7 +645,7 @@
     "source": "",
     "type": "fall",
     "red": 7.040000899999999,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Karova",
@@ -653,7 +653,7 @@
     "source": "Karova",
     "type": "player_attack",
     "red": 11.4307199,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -669,7 +669,7 @@
     "source": "Caenum_",
     "type": "arrow",
     "red": 11.664041600000001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "ButterDuckys",
@@ -692,8 +692,8 @@
     "target": "Sllipp",
     "source": "",
     "type": "fall",
-    "red": 3.0,
-    "yellow": 0.0
+    "red": 3,
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -701,7 +701,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 10.709999100000001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -709,7 +709,7 @@
     "source": "Creeper",
     "type": "player_explosion",
     "red": 2.113325,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Karova",
@@ -725,7 +725,7 @@
     "source": "",
     "type": "on_fire",
     "red": 0.8000002,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "ButterDuckys",
@@ -733,7 +733,7 @@
     "source": "ButterDuckys",
     "type": "player_attack",
     "red": 5.806789800000001,
-    "yellow": 4.0
+    "yellow": 4
   },
   {
     "attacker": "Nickitar",
@@ -741,7 +741,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 3.8326854599999995,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -749,7 +749,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 2.40299988,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "ButterDuckys",
@@ -765,7 +765,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 6.49407776,
-    "yellow": 4.0
+    "yellow": 4
   },
   {
     "attacker": "Karova",
@@ -773,7 +773,7 @@
     "source": "Karova",
     "type": "player_attack",
     "red": 0.19657135,
-    "yellow": 4.0
+    "yellow": 4
   },
   {
     "attacker": "",
@@ -781,7 +781,7 @@
     "source": "",
     "type": "freeze",
     "red": 2.39999985,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Wegsway",
@@ -797,7 +797,7 @@
     "source": "Wolf",
     "type": "mob_attack",
     "red": 0.77280044,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -805,7 +805,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 3.7799997,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -813,7 +813,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 9.4145994,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -821,7 +821,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 2.7600002,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -829,7 +829,7 @@
     "source": "",
     "type": "ender_pearl",
     "red": 3.1999998,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -837,7 +837,7 @@
     "source": "",
     "type": "lava",
     "red": 1.5542855,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Sllipp",
@@ -845,7 +845,7 @@
     "source": "Sllipp",
     "type": "player_attack",
     "red": 1.2242393,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Pontoonman31",
@@ -853,7 +853,7 @@
     "source": "Pontoonman31",
     "type": "arrow",
     "red": 3.5839996,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -861,7 +861,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 1.125,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Pecus__",
@@ -877,7 +877,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 4.8800001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -885,7 +885,7 @@
     "source": "",
     "type": "freeze",
     "red": 1.6800003,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -893,15 +893,15 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 6.654999800000001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
     "target": "Sllipp",
     "source": "Skeleton",
     "type": "arrow",
-    "red": 3.0,
-    "yellow": 0.0
+    "red": 3,
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -909,7 +909,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 6.5,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -924,8 +924,8 @@
     "target": "Wegsway",
     "source": "",
     "type": "stalagmite",
-    "red": 3.0,
-    "yellow": 0.0
+    "red": 3,
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -933,7 +933,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 1.3799992,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -941,7 +941,7 @@
     "source": "",
     "type": "freeze",
     "red": 3.5200004,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -949,7 +949,7 @@
     "source": "Skeleton",
     "type": "arrow",
     "red": 8.0603867,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -957,7 +957,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 7.25,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Pontoonman31",
@@ -981,7 +981,7 @@
     "source": "Caenum_",
     "type": "arrow",
     "red": 7.441584300000001,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "Nickitar",
@@ -989,7 +989,7 @@
     "source": "Nickitar",
     "type": "arrow",
     "red": 3.3034663,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -997,7 +997,7 @@
     "source": "",
     "type": "in_wall",
     "red": 2.68000035,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -1005,7 +1005,7 @@
     "source": "",
     "type": "on_fire",
     "red": 0.76,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -1021,7 +1021,7 @@
     "source": "",
     "type": "in_wall",
     "red": 0.84000015,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -1029,7 +1029,7 @@
     "source": "Zombie",
     "type": "mob_attack",
     "red": 4.7249985,
-    "yellow": 0.0
+    "yellow": 0
   },
   {
     "attacker": "",
@@ -1037,6 +1037,6 @@
     "source": "Warden",
     "type": "mob_attack",
     "red": 7.735,
-    "yellow": 0.0
+    "yellow": 0
   }
 ]

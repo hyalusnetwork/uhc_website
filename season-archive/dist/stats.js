@@ -9,10 +9,10 @@ let pveBySeason=false;
 let statsMode='graphs',statsTab='death-type',statsSort={column:null,direction:1};
 function playerFace(name){const key=profileIdentity(name);const src=window.UHC_FACES[key]||window.UHC_FACES[name]||window.UHC_FACES._default;return `<img src="${src}" class="face" alt="" width="25" height="25">`;}
 const statPlayer=name=>`${playerFace(name)}${profileByName(name)?`<a href="${profileHref(profileIdentity(name))}">${escape(name)}</a>`:`<span>${escape(name)}</span>`}`;
-const statCell=(value,kind)=>kind==='players'?(value.length?value.map(statPlayer).map(v=>`<span class="stat-person">${v}</span>`).join(' '):'Not recorded'):kind==='player'?`<span class="stat-person">${statPlayer(value)}</span>`:kind==='entity'?`<span class="stat-person">${window.UHC_FACES[value]?playerFace(value):''}${escape(value)}</span>`:kind==='season'?`<a href="#season-${value}">S${value}</a>`:escape(value);
+const statCell=(value,kind)=>kind==='players'?(value.length?value.map(statPlayer).map(v=>`<span class="stat-person">${v}</span>`).join(' '):'Not recorded'):kind==='player'?`<span class="stat-person">${statPlayer(value)}</span>`:kind==='entity'?`<span class="stat-person">${pveIcon(value)}${escape(value)}</span>`:kind==='season'?`<a href="#season-${value}">S${value}</a>`:escape(value);
 function statsTableRows(){const table=statsData.tables.find(t=>t.id===statsTab);const query=$('stats-search').value.trim().toLowerCase();let rows=table.rows.filter(row=>row.flat().some(v=>String(v).toLowerCase().includes(query)));if(statsSort.column!=null){const c=statsSort.column;rows=[...rows].sort((a,b)=>statsSort.direction*(typeof a[c]==='number'?a[c]-b[c]:String(a[c]).localeCompare(String(b[c]),undefined,{numeric:true})));}return {table,rows};}
 function pveIcon(name){
- const key={TNT:'tnt',Warden:'warden'}[name];
+ const key={TNT:'tnt',Warden:'warden','Fire Damage':'blaze-powder','Ender Pearl':'ender-pearl',Freezing:'ice-ball',Stalagmite:'pointed-dripstone','Zombie Villager':'zombie-villager-spawn-egg'}[name];
  return key?`<img class="face" src="${window.UHC_ICONS[key]}" alt="">`:window.UHC_FACES[name]?playerFace(name):'<span class="pve-cause-placeholder" aria-hidden="true">'+escape(name.slice(0,1))+'</span>';
 }
 function statsViewSwitch(before,after,label,checked,attribute){
@@ -45,8 +45,8 @@ function mobDamageBars(table,rows){
  const max=Math.max(...table.rows.map(r=>r[1]));
  const total=table.rows.reduce((sum,r)=>sum+r[1],0);
  const format=value=>value.toFixed(2);
- const bars=rows.map(([cause,hearts])=>`<details><summary class="pve-bar-row" style="--cause:#e5a16a"><div class="pve-cause">${statCell(cause, "entity")}</div><div class="pve-bar-track" aria-hidden="true"><span style="width:${100*hearts/max}%"></span></div><strong class="pve-bar-count">${format(hearts)}</strong></summary><div class="pve-single-grid mob-damage-players">${table.breakdown[cause].map(([name,value])=>`<div class="pve-single">${statPlayer(name)} <strong>${format(value)} hearts</strong></div>`).join("")}</div></details>`).join("");
- return `<div class="pve-ledger mob-damage-ledger"><div class="pve-ledger-meta"><span>MOBS &amp; CAUSES</span><span>${format(total)} HEARTS LOST</span></div><div class="pve-bars">${bars}</div><p class="pve-ledger-caption">Select a source to see how much damage each player took.</p></div>`;
+ const bars=rows.map(([cause,hearts])=>`<details><summary class="pve-bar-row" style="--cause:#e5a16a"><div class="pve-cause">${statCell(cause, "entity")}</div><div class="pve-bar-track" aria-hidden="true"><span style="width:${100*hearts/max}%"></span></div><strong class="pve-bar-count">${format(hearts)}</strong></summary><div class="pve-single-grid mob-damage-players">${table.breakdown[cause].map(([name,value])=>`<div class="pve-single">${statPlayer(name)} <strong>${format(value)} hearts${table.absorptionBreakdown?.[cause]?.[name]?' · '+format(table.absorptionBreakdown[cause][name])+' absorption':''}</strong></div>`).join("")}</div></details>`).join("");
+ return `<div class="pve-ledger mob-damage-ledger"><div class="pve-ledger-meta"><span>${table.id==='pvp-environment'?'COMBAT &amp; MOVEMENT':'MOBS &amp; CAUSES'}</span><span>${format(total)} HEARTS LOST${table.absorptionBreakdown?' · '+format(Object.values(table.absorptionBreakdown).flatMap(Object.values).reduce((n,v)=>n+v,0))+' ABSORPTION':''}</span></div><div class="pve-bars">${bars}</div><p class="pve-ledger-caption">Select a source to see how much damage each player took.</p></div>`;
 }
 function playerTotalBars(table,rows){
  if(!rows.length)return '<p class="stats-note">No records match your search.</p>';
@@ -61,7 +61,7 @@ function playerTotalBars(table,rows){
 function groupedAllTime(table,rows){
  if(['wins','pvp'].includes(table.id))return playerTotalBars(table,rows);
  if(table.id==='pve')return pveBySeason?pveSeasonBars(table,rows):pveKillBars(table,rows);
- if(table.id==='mob-damage')return mobDamageBars(table,rows);
+ if(['mob-damage','pvp-environment'].includes(table.id))return mobDamageBars(table,rows);
  const column=table.columns.findIndex(c=>c[1]==='number'),groups=new Map();
  for(const row of rows){const count=row[column];if(!groups.has(count))groups.set(count,[]);groups.get(count).push(row);}
  const unit=count=>table.id==='wins'?(count===1?'win':'wins'):table.id==='ironmen'?(count===1?'Ironman':'Ironmen'):(count===1?'kill':'kills');
@@ -114,7 +114,7 @@ function statsTable(){
  const {table,rows}=statsTableRows();
  $('stats-content').classList.remove('stats-graph-surface');
  $('stats-content').classList.add('stats-table-surface');
- if(['wins','pve','mob-damage','pvp','ironmen','victims'].includes(table.id)){
+ if(['wins','pve','mob-damage','pvp-environment','pvp','ironmen','victims'].includes(table.id)){
   const info=rows.length+' '+(table.id==='victims'?'pairs':'entries');
   let body=groupedAllTime(table,rows);
   if(['ironmen','victims'].includes(table.id)){
@@ -223,13 +223,13 @@ function statsGraph(){
 
 }
 function statsEntries(mode){
- const allTimeIds=['wins','pve','mob-damage','pvp','victims','ironmen'];
+ const allTimeIds=['wins','pve','mob-damage','pvp-environment','pvp','victims','ironmen'];
  return mode==='graphs'?statsData.graphs:statsData.tables.filter(t=>mode==='all-time'?allTimeIds.includes(t.id):!allTimeIds.includes(t.id));
 }
 function renderStats(){
  const entries=statsEntries(statsMode);
  if(!entries.some(t=>t.id===statsTab))statsTab=entries[0].id;
- document.querySelector('#stats-view .stats-mode').innerHTML=[['graphs','Graphs'],['all-time','All-Time Tables'],['season','Season Tables']].map(([mode,label])=>`<details class="stats-dropdown ${statsMode===mode?'active':''}"><summary>${label}<span aria-hidden="true">▾</span></summary><div class="stats-dropdown-menu">${statsEntries(mode).map(t=>`<button type="button" data-stats-choice="${t.id}" data-choice-mode="${mode}" aria-pressed="${statsMode===mode&&statsTab===t.id}">${escape(t.title)}</button>`).join('')}</div></details>`).join('');
+ document.querySelector('#stats-view .stats-mode').innerHTML=[['graphs','Graphs'],['all-time','All-Time Tables'],['season','Season Tables']].map(([mode,label])=>`<details class="stats-dropdown ${statsMode===mode?'active':''}"><summary>${label}<span aria-hidden="true">▾</span></summary><div class="stats-dropdown-menu">${statsEntries(mode).map(t=>`<button type="button" data-stats-choice="${t.id}" data-choice-mode="${mode}" aria-pressed="${statsMode===mode&&statsTab===t.id}">${escape(t.menuTitle||t.title)}</button>`).join('')}</div></details>`).join('');
  $('stats-table-controls').hidden=statsMode==='graphs';
  requestAnimationFrame(updateStatsHeaderBlur);
  statsMode==='graphs'?statsGraph():statsTable();

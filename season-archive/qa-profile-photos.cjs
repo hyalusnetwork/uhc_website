@@ -44,7 +44,7 @@ const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 
  const manifest=JSON.parse(fs.readFileSync('references/profile-photos.json','utf8'));
- assert.equal(manifest.length,38);assert(!manifest.some(p=>p.id===26));
+ assert.equal(new Set(manifest.map(p=>p.id)).size,manifest.length);assert(!manifest.some(p=>p.id===26));
  for(const file of ['dist/index.html','../UHC.html']){
   await send('Page.navigate',{url:pathToFileURL(path.resolve(__dirname,file)).href+'#player-Enzo_'});await pause(900);
   for(const width of [390,1440]){
@@ -53,7 +53,7 @@ const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
     const panel=document.querySelector('.profile-photos'),strip=panel.querySelector('.profile-photo-strip');
     return {count:strip.querySelectorAll('.profile-photo-card:not(.profile-photo-clone)').length,previous:!!panel.previousElementSibling.querySelector('.career-tabs'),next:panel.nextElementSibling.classList.contains('team-color-section'),overflow:document.documentElement.scrollWidth>innerWidth,cave:getComputedStyle(document.querySelector('#full-profile'),'::before').display,backdrop:document.querySelectorAll('#full-profile .ranking-photo-backdrop img').length,registry:window.UHC_PROFILE_PHOTOS.length};
    })()`);
-   assert.equal(state.count,manifest.filter(p=>p.players.includes('Enzo_')).length);assert(state.previous&&state.next);assert(!state.overflow);assert.equal(state.cave,'none');assert.equal(state.backdrop,2);assert.equal(state.registry,38);
+   assert.equal(state.count,manifest.filter(p=>p.players.includes('Enzo_')).length);assert(state.previous&&state.next);assert(!state.overflow);assert.equal(state.cave,'none');assert.equal(state.backdrop,2);assert.equal(state.registry,manifest.length);
    await evaluate("document.querySelector('.profile-photo-card:not(.profile-photo-clone)').click()");await pause(120);
    assert(await evaluate("document.querySelector('.profile-photo-dialog').open"));
    assert(await evaluate("document.querySelector('.photo-dialog-image').complete&&document.querySelector('.photo-dialog-image').naturalWidth>0"));

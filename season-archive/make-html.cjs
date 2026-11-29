@@ -26,8 +26,6 @@ html=html.replace(/<script id="season-videos-data">[\s\S]*?<\/script>/g,'');
 html=html.replace(/<a\b[^>]*\bdata-tab="([^"]+)"[^>]*>/g,(anchor,target)=>anchor.replace(/href="[^"]*"/,`href="#${target==='rankings'?'rankings-teams':target}"`));
 const icons=Object.fromEntries(fs.readdirSync('dist/icons').filter(n=>n.endsWith('.webp')).map(n=>[n.slice(0,-5),'data:image/webp;base64,'+fs.readFileSync('dist/icons/'+n).toString('base64')]));
 icons['hardcore-container']='data:image/webp;base64,'+fs.readFileSync('dist/hardcore-container.webp').toString('base64');
-icons.warden='data:image/png;base64,'+fs.readFileSync('dist/icons/warden.png').toString('base64');
-for(const name of ['oak-sapling','iron-chestplate','redstone','campfire','dragon-head']){icons[name]='data:image/png;base64,'+fs.readFileSync('dist/icons/'+name+'.png').toString('base64');html=html.replaceAll('src="icons/'+name+'.png"','src="'+icons[name]+'"');}
 const iconScript='window.UHC_ICONS = '+JSON.stringify(icons)+';';
 fs.writeFileSync('dist/icons.js',iconScript);
 html=html.replaceAll('src="icons/crown.webp"',`src="${icons.crown}"`);

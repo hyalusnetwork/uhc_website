@@ -36,5 +36,10 @@ for($row=0;$row -lt 18;$row++){
 foreach($cell in @(@(0,1),@(1,1),@(1,2),@(17,7),@(18,7),@(19,7),@(18,8),@(4,13),@(5,13),@(5,14),@(10,0),@(11,0),@(12,0),@(11,1),@(8,4),@(9,4),@(8,5),@(2,8),@(3,8),@(4,8),@(2,9),@(3,9),@(2,10),@(14,12),@(15,12),@(16,12),@(16,13),@(11,16),@(12,16),@(13,16),@(11,17),@(12,17))){
  $graphics.DrawImageUnscaled($textures['cobweb'],($cell[0]*16),($cell[1]*16))
 }
-$wall.Save((Join-Path $PSScriptRoot 'dist/images/trivia-library-blocks.png'),[System.Drawing.Imaging.ImageFormat]::Png)
+$textureCache = Join-Path $PSScriptRoot '.cache'
+New-Item -ItemType Directory -Path $textureCache -Force | Out-Null
+$textureSource = Join-Path $textureCache 'trivia-library-blocks.png'
+$wall.Save($textureSource,[System.Drawing.Imaging.ImageFormat]::Png)
 $graphics.Dispose();$wall.Dispose();foreach($texture in $textures.Values){$texture.Dispose()}
+& python (Join-Path $PSScriptRoot 'convert-image-webp.py') $textureSource (Join-Path $PSScriptRoot 'dist/images/trivia-library-blocks.webp')
+if ($LASTEXITCODE -ne 0) { throw 'WebP texture conversion failed' }

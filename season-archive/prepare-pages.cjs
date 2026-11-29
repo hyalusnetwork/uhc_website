@@ -38,7 +38,7 @@ for (const [page, filename] of Object.entries(pages)) {
   html = html.replace(/<title>[^<]*<\/title>/, `<title>${page[0].toUpperCase() + page.slice(1)} | Hyalus UHC</title>`);
   const title = page[0].toUpperCase() + page.slice(1) + ' | Hyalus UHC';
   const url = new URL(page === 'seasons' ? '' : filename, siteUrl).href;
-  const image = new URL('images/social/' + page + '.png', siteUrl).href;
+  const image = new URL('images/social/' + page + '.webp', siteUrl).href;
   const meta = {
     description: descriptions[page],
     'application-name': 'Hyalus UHC',
@@ -49,7 +49,7 @@ for (const [page, filename] of Object.entries(pages)) {
     'og:description': descriptions[page],
     'og:url': url,
     'og:image': image,
-    'og:image:type': 'image/png',
+    'og:image:type': 'image/webp',
     'og:image:width': '1200',
     'og:image:height': '630',
     'og:image:alt': title + ' page preview',

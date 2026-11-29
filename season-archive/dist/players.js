@@ -323,14 +323,14 @@ function damageHearts(value){
 }
 const damageSources={
   arrow:['Arrow','arrow'],player_attack:['Melee','sword'],player_explosion:['Explosion','tnt'],spear:['Spear','iron-spear'],
-  thorns:['Thorns','armor'],ender_pearl:['Ender Pearl','ender-pearl'],fall:['Fall Damage','feather'],
+  thorns:['Thorns','armor'],ender_pearl:['Ender Pearl','ender-pearl'],fall:['Falling','feather'],
   freeze:['Freezing','ice-ball'],in_wall:['Suffocation','cobblestone'],lava:['Lava','lava-bucket'],
-  on_fire:['Fire','magma-cream'],stalagmite:['Stalagmite','pointed-dripstone'],mob_attack:['Mob attack','sword']
+  on_fire:['Fire Damage','blaze-powder'],stalagmite:['Stalagmite','pointed-dripstone'],mob_attack:['Mob attack','sword']
 };
-const damageColumns={dealt:'PvP Dealt',taken:'PvP Taken',pve:'PvE Taken',friendlyDealt:'Friendly Fire Dealt',friendlyTaken:'Friendly Fire Taken'};
+const damageColumns={dealt:'PvP Dealt',taken:'PvP Taken',pve:'PvE Taken',pvpEnvironment:'PVP Enviro. Taken',friendlyDealt:'Friendly Fire Dealt',friendlyTaken:'Friendly Fire Taken'};
 const damageSource=type=>damageSources[type]||[type.replaceAll('_',' '),'sword'];
 function damageTooltip({season,field,entries}){
-  const pve=field==='pve';
+  const pve=field==='pve'||field==='pvpEnvironment';
   return `<strong>S${season} · ${damageColumns[field]}</strong>${entries.length?`<ul class="damage-tip-list${pve?' damage-tip-pve':''}">${entries.map(e=>{
     const name=pve?(damageSources[e.name]?.[0]||e.name):e.name;
     const statsName=e.name==='fall'?'Falling':name;
@@ -343,7 +343,7 @@ function damageTooltip({season,field,entries}){
   }).join('')}</ul>`:'<div>No damage recorded.</div>'}`;
 }
 function damageTable(games){
-  const headings=['Season','Hearts','PvP dealt','PvP taken','PvE taken','Health regained','Friendly Fire Dealt','Friendly Fire Taken'];
+  const headings=['Season','Hearts','PvP dealt','PvP taken','PvE taken','PVP enviro. taken','Health regained','Friendly Fire Dealt','Friendly Fire Taken'];
   return `<div class="table-wrap"><table class="career-table damage-table" aria-label="Damage by season: red health and yellow absorption hearts"><thead><tr>${headings.map(h=>'<th scope="col">'+h+'</th>').join('')}</tr></thead>${games.map(g=>{
     const d=g.damage;
     const line=kind=>{
@@ -354,7 +354,7 @@ function damageTable(games){
         const value=stats[field],summary=damageColumns[field]+' · '+label+': '+heartNumber.format(value);
         return `<td ${chartTip(summary)} data-damage-tip="${escape(JSON.stringify({season:g.season,field,entries:d.breakdown?.[field]||[]}))}">${damageHearts(value)}</td>`;
       };
-      return `<tr class="damage-row-${kind}">${isRed?'<th scope="rowgroup" rowspan="2"><a href="#season-'+g.season+'">S'+g.season+'</a></th>':''}<th scope="row" title="${label}"><span class="damage-heart-preview">${trophyImage(isRed?'damage-red-heart':'damage-yellow-heart')}</span><span class="sr-only">${label}</span></th>${cell('dealt')}${cell('taken')}${cell('pve')}<td>${healing}</td>${cell('friendlyDealt')}${cell('friendlyTaken')}</tr>`;
+      return `<tr class="damage-row-${kind}">${isRed?'<th scope="rowgroup" rowspan="2"><a href="#season-'+g.season+'">S'+g.season+'</a></th>':''}<th scope="row" title="${label}"><span class="damage-heart-preview">${trophyImage(isRed?'damage-red-heart':'damage-yellow-heart')}</span><span class="sr-only">${label}</span></th>${cell('dealt')}${cell('taken')}${cell('pve')}${cell('pvpEnvironment')}<td>${healing}</td>${cell('friendlyDealt')}${cell('friendlyTaken')}</tr>`;
     };
     return '<tbody>'+line('red')+line('yellow')+'</tbody>';
   }).join('')}</table></div>`;
