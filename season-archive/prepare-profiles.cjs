@@ -78,6 +78,9 @@ for(const [name,ores] of Object.entries(read('season-37-other-ores.json'))){
 }
 const majorMinerSeasons=[...new Set(output.allPlayers.flatMap(p=>p.history.filter(h=>h.metrics?.slice(0,2).some(n=>n!=null)).map(h=>h.season)))];
 for(const season of majorMinerSeasons){
+ const report=modernReports.find(report=>report.season===season);
+ // A maximum among partial mining records cannot establish the season's leader.
+ if(report&&Object.values(report.players).some(record=>record.metrics.slice(0,2).some(value=>value==null)))continue;
  const candidates=output.allPlayers.flatMap(player=>{
    const game=player.history.find(h=>h.season===season);
    if(!game||!game.metrics?.slice(0,2).some(n=>n!=null))return [];

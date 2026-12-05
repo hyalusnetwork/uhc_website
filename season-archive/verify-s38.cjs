@@ -17,6 +17,7 @@ assert.deepEqual(Array.from(winner.teams),['color:Turquoise']);assert.match(winn
 const wins=window.UHC_STATS.tables.find(t=>t.id==='winners').rows.filter(r=>r[0]===38);
 assert.equal(wins.length,1);assert.equal(wins[0][1],'Turquoise');
 for(const person of profiles.profiles){
+ assert(!person.trophies.some(t=>t.key==='major-miner'&&t.events.some(event=>event.season===38)));
  const game=person.history.find(g=>g.season===38);if(!game)continue;
  const source=season.players.find(p=>p.name===game.recordedName);
  assert.equal(game.win,source.color==='Turquoise');assert.equal(game.kills,0);assert.equal(game.teamKills,0);
