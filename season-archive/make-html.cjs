@@ -5,12 +5,13 @@ const profilePhotos=require('./prepare-profile-photos.cjs');
 const profilePhotoScript='window.UHC_PROFILE_PHOTOS = '+JSON.stringify(profilePhotos.map(photo=>({...photo,src:'data:image/webp;base64,'+fs.readFileSync('dist/'+photo.src).toString('base64')})))+';';
 // The hosted pages version every asset; embed the same files for offline use.
 let html=require('./asset-versioning.cjs').stripAssetVersions(fs.readFileSync('dist/index.html','utf8'));
+if(!html.includes('href="player-faces.css"'))html=html.replace('</head>','<link rel="stylesheet" href="player-faces.css"></head>');
 html=html.replace(/src="(images\/hero-season-\d+\.webp)"/g,(_,path)=>'src="data:image/webp;base64,'+fs.readFileSync('dist/'+path).toString('base64')+'"');
 const oreTheme=fs.readFileSync('dist/ore-theme.css','utf8').replaceAll('images/seasonal-block-clusters.svg','data:image/svg+xml;base64,'+fs.readFileSync('dist/images/seasonal-block-clusters.svg').toString('base64')).replace(
  /images\/(?:player-grades|classic-era)-[a-z-]+\.(webp|jpg)/g,
  (path,extension)=>`data:image/${extension==='jpg'?'jpeg':extension};base64,${fs.readFileSync('dist/'+path).toString('base64')}`
 );
-const css=fs.readFileSync('dist/styles.css','utf8')+'\n'+fs.readFileSync('dist/players.css','utf8')+'\n'+fs.readFileSync('dist/stats.css','utf8')+'\n'+fs.readFileSync('dist/rankings.css','utf8')+'\n'+fs.readFileSync('dist/player-rankings.css','utf8')+'\n'+fs.readFileSync('dist/trivia.css','utf8')+'\n'+oreTheme+'\n'+fs.readFileSync('dist/about.css','utf8');
+const css=fs.readFileSync('dist/styles.css','utf8')+'\n'+fs.readFileSync('dist/players.css','utf8')+'\n'+fs.readFileSync('dist/stats.css','utf8')+'\n'+fs.readFileSync('dist/rankings.css','utf8')+'\n'+fs.readFileSync('dist/player-rankings.css','utf8')+'\n'+fs.readFileSync('dist/trivia.css','utf8')+'\n'+oreTheme+'\n'+fs.readFileSync('dist/about.css','utf8')+'\n'+fs.readFileSync('dist/player-faces.css','utf8');
 const face='data:image/webp;base64,'+fs.readFileSync('dist/steve.webp').toString('base64');
 const heart='data:image/webp;base64,'+fs.readFileSync('dist/hardcore-heart.webp').toString('base64');
 const data=fs.readFileSync('dist/data.js','utf8');
@@ -32,7 +33,7 @@ html=html.replaceAll('src="icons/crown.webp"',`src="${icons.crown}"`);
 html=html.replaceAll('src="icons/apple.webp"',`src="${icons.apple}"`);
 html=html.replace(/src="icons\/([a-z-]+)\.webp"/g,(match,name)=>{if(!icons[name])throw Error('Missing icon: '+name);return `src="${icons[name]}"`});
 html=html.replace(/src="(images\/(?:end-portal|uhc-nether|uhc-party|uhc-battle)\.webp)"/g,(_,path)=>`src="data:image/webp;base64,${fs.readFileSync('dist/'+path).toString('base64')}"`);
-html=html.replace('<link rel="stylesheet" href="about.css">','');
+html=html.replace('<link rel="stylesheet" href="about.css">','').replace('<link rel="stylesheet" href="player-faces.css">','');
 html=html.replaceAll('src="icons/book-and-quill.webp"',`src="${icons['book-and-quill']}"`);
 const profilePhotoUI=fs.readFileSync('dist/profile-photos.js','utf8');
 const players=fs.readFileSync('dist/players.js','utf8');

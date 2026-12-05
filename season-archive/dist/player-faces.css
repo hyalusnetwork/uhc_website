@@ -1,0 +1,29 @@
+/* Keep each of the eight skin pixels equally sized, including at fractional zoom. */
+.player-face{
+ --player-face-size:24px;
+ box-sizing:content-box!important;
+ width:var(--player-face-size)!important;height:var(--player-face-size)!important;
+ min-width:0;max-width:none;padding:0!important;border:0!important;
+ outline:1px solid #ffffff26;outline-offset:-1px;
+ display:block;flex-shrink:0;aspect-ratio:1;object-fit:contain;image-rendering:pixelated;
+}
+@supports(width:round(nearest,24px,8px)){
+ .player-face{
+  width:round(nearest,var(--player-face-size),var(--player-face-unit,8px))!important;
+  height:round(nearest,var(--player-face-size),var(--player-face-unit,8px))!important;
+ }
+}
+.season-grade-player .player-face{--player-face-size:32px}
+.pr-identity .player-face{--player-face-size:32px}
+.pr-podium-person .player-face{--player-face-size:48px}
+.portrait .player-face{--player-face-size:104px;outline:none}
+#player-directory .directory-portrait .player-face{--player-face-size:40px}
+:is(.season-preview-heads,.kill-tip-season,.damage-tip-icon) .player-face{--player-face-size:16px;outline:none}
+.season-preview-heads>span{width:auto;height:auto;flex-shrink:0}
+.crown-history-card .player-face{--player-face-size:40px;outline:2px solid #96784c;outline-offset:-2px}
+.is-holder .crown-history-card .player-face{outline-color:#efc96f}
+@media(max-width:940px){.pr-podium-person .player-face{--player-face-size:40px}}
+@media(max-width:650px){.pr-podium-person .player-face{--player-face-size:48px}}
+@media(max-width:700px){
+ .photo-person .player-face,.season-card .team-join-person .player-face,.season-winners-table .season-stat-person .player-face{--player-face-size:16px}
+}

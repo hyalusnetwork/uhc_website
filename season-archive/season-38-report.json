@@ -4,7 +4,7 @@
   "winner": "Turquoise",
   "reason": "Ender Dragon defeated",
   "elapsedTicks": 41829,
-  "seconds": 2091,
+  "seconds": 3606,
   "firstDamage": "Pontoonman31",
   "players": {
     "ButterDuckys": {
@@ -782,7 +782,7 @@
     "Caenum_": {
       "color": "Turquoise",
       "death": "was slain by Enderman",
-      "seconds": 2090,
+      "seconds": 3605,
       "result": "Enderman",
       "metrics": [
         0,
@@ -859,7 +859,9 @@
       },
       "achievements": [
         "The End?"
-      ]
+      ],
+      "gameSeconds": 2090,
+      "timestampUtc": "2026-12-05T02:27:53.301346431Z"
     },
     "Sllipp": {
       "color": "Purple",
@@ -1301,7 +1303,7 @@
     "LightningMaster9": {
       "color": "Maroon",
       "death": "suffocated in a wall",
-      "seconds": 958,
+      "seconds": 1962,
       "result": "Suffocation",
       "metrics": [
         0,
@@ -1383,7 +1385,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 958,
+      "timestampUtc": "2026-12-05T02:00:29.713707732Z"
     },
     "skarnerlover69": {
       "color": "Maroon",
@@ -1921,7 +1925,8 @@
   "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks.",
   "notes": [
     "Results stop at the recorded dragon victory. Later combat is excluded.",
-    "Mining uses the saved ore totals. Purple Team was Brookings Gang; the other team names are not recorded."
+    "Mining uses the saved ore totals. Purple Team was Brookings Gang; the other team names are not recorded.",
+    "Times show real elapsed time from match initialization, including downtime. Start is inferred from bulk recipe grants with approximately one-second precision."
   ],
   "teamNames": {
     "Purple": "Brookings Gang"
@@ -1931,9 +1936,26 @@
       "id": "ender-dragon",
       "name": "Ender Dragon",
       "killer": "Nickitar",
-      "seconds": 2091,
+      "seconds": 3606,
       "elapsedTicks": 41829,
-      "timestampUtc": "2026-12-05T02:27:54.234746088Z"
+      "timestampUtc": "2026-12-05T02:27:54.234746088Z",
+      "gameSeconds": 2091
     }
-  ]
+  ],
+  "gameSeconds": 2091,
+  "timing": {
+    "startUtc": "2026-12-05T01:27:48Z",
+    "endUtc": "2026-12-05T02:27:54.234746088Z",
+    "seconds": 3606,
+    "gameSeconds": 2091,
+    "startEvidence": {
+      "kind": "bulk recipe grants at match initialization",
+      "participantFiles": 24,
+      "earliestUtc": "2026-12-05T01:27:48+00:00",
+      "latestUtc": "2026-12-05T01:27:49+00:00",
+      "precision": "approximately one second"
+    },
+    "basis": "real elapsed time",
+    "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start inferred from simultaneous recipe grants at match initialization, approximately one-second precision."
+  }
 }

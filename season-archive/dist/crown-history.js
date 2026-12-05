@@ -44,7 +44,7 @@
   button.type='button';button.disabled=true;button.className='crown-history-card';
   const key=typeof profileIdentity==='function'?profileIdentity(event.name):event.name;
   face.src=window.UHC_FACES[key]||window.UHC_FACES[event.name]||window.UHC_FACES._default;
-  face.alt='';face.width=40;face.height=40;
+  face.alt='';face.width=40;face.height=40;face.className='face player-face';
   name.textContent=event.name;season.textContent=`S${String(event.season).padStart(2,'0')}`;
   button.append(face,name,season);
   button.addEventListener('click',()=>showEvent(event));

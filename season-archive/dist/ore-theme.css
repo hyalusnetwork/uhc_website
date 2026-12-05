@@ -1099,10 +1099,11 @@ body:has(#stats-view:not([hidden])){
 #player-directory .player-introduction::before{
  content:'';position:absolute;inset:0 0 6px;z-index:-1;pointer-events:none;
  background:#42566e;
- box-shadow:inset 0 2px #9aafc5,inset 2px 0 #788fa8,inset -2px 0 #788fa8,inset 0 -2px #607b96;transition:filter .1s ease
+ box-shadow:inset 0 2px #9aafc5,inset 2px 0 #788fa8,inset -2px 0 #788fa8,inset 0 -2px #607b96;transition:background-color .1s ease,box-shadow .1s ease
 }
 #player-directory .player-introduction:hover{background:#233143;border-color:#1d2a39;transform:none}
-@media(hover:hover){#player-directory .player-introduction:hover::before{filter:brightness(1.16)}}
+/* Paint the hover colors directly so pixel-art faces never enter a filtered layer. */
+@media(hover:hover){#player-directory .player-introduction:hover::before{background:#4d6480;box-shadow:inset 0 2px #b3cbe5,inset 2px 0 #8ba6c3,inset -2px 0 #8ba6c3,inset 0 -2px #6f8fae}}
 #player-directory .player-introduction:active{transform:translateY(2px);padding-bottom:4px;margin-bottom:2px}
 #player-directory .player-introduction:active::before{bottom:4px}
 #player-directory .player-introduction:focus-visible{outline:2px solid #dbe8ff;outline-offset:2px}
@@ -1123,7 +1124,7 @@ body:has(#stats-view:not([hidden])){
  padding:0;background:none;border:0;
  box-shadow:0 -1px 0 #b9cadd66,1px 0 0 #243447,-1px 0 0 #748ba3,0 3px 0 #243447
 }
-#player-directory .directory-portrait .face{width:40px;height:40px;box-shadow:none}
+#player-directory .directory-portrait .face{display:block;width:40px;height:40px;border:0;outline:1px solid #ffffff26;outline-offset:-1px;box-shadow:none}
 
 /* Phone cards stay in pairs while there is room for a readable name and portrait. */
 @media(max-width:650px){

@@ -30,7 +30,7 @@ const crown = s => s.crown ? `<span class="crown"><a class="crown-link" href="#a
 function placeTooltip(button){const tip=button.parentElement.querySelector('.tooltip'),r=button.getBoundingClientRect();tip.style.position='fixed';tip.style.left=Math.max(12,Math.min(window.innerWidth-252,r.left-60))+'px';tip.style.top=(r.bottom+120>window.innerHeight?Math.max(12,r.top-115):r.bottom+8)+'px';}
 document.addEventListener('pointerover',e=>{const b=e.target.closest('.crown-link');if(b)placeTooltip(b);});
 document.addEventListener('focusin',e=>{const b=e.target.closest('.crown-link');if(b)placeTooltip(b);});
-function seasonDeathResult(player){
+function seasonDeathResult(player,season){
   if(player.finalHearts==null)return escape(player.death||'N/A');
   const hearts=player.finalHearts;
   const full='<img src="'+window.UHC_ICONS['hardcore-heart-full']+'" alt="" width="18" height="18">';
@@ -38,14 +38,16 @@ function seasonDeathResult(player){
   const container=window.UHC_ICONS['hardcore-container'];
   const empty='<img class="season-empty-heart" src="'+container+'" alt="" width="18" height="18">';
   const capacity=Math.max(10,Math.ceil(hearts));
-  const label=hearts+' of '+capacity+' hearts remaining';
-  return '<span class="season-survivor-hearts" role="img" aria-label="'+label+'" title="'+label+'" style="--heart-container:url('+container+')">'+
+  const winnerKnown=season.winnerColor||window.UHC_PROFILES?.winnerSources?.find(source=>source.season===season.id)?.teams.length;
+  const nonwinner=winnerKnown&&!seasonWinningSurvivor(season,player);
+  const label=hearts+' of '+capacity+' hearts remaining'+(nonwinner?'; survived without a win':'');
+  return '<span class="season-survivor-hearts'+(nonwinner?' season-survivor-hearts--nonwinner':'')+'" role="img" aria-label="'+label+'" title="'+label+'" style="--heart-container:url('+container+')">'+
     full.repeat(Math.floor(hearts))+(hearts%1===0?'':half)+empty.repeat(capacity-Math.ceil(hearts))+'</span>';
 }
 function seasonPlayerRow(s,p){
  const team=s.teamSize===1?'':`<div class="season-team-label"><span class="team-name">${historyTeamLink(p.team,p.color,s.id)}</span>${p.moleFor?`<small class="mole-cover">Cover team: <b style="color:${colors[p.moleFor]||'#c7d2e5'}">${escape(p.moleFor)}</b></small>`:''}</div>`;
  const time=p.seconds==null&&!p.type&&!p.death?'':duration(p.seconds);
- return `<tr class="${p.color==='Mole'?'mole-row':''}" style="${p.color==='Mole'?molePaint(s.id):''}--team:${colors[p.color]||'#b3bda9'}"><td><div class="player-cell">${playerFace(p.name)}<button class="player-name" data-player="${escape(p.name)}">${escape(p.name)}</button>${p.debut?seasonAwardIcon('oak-sapling','Debut','First recorded appearance'):''}${!/^Disqualif/i.test(p.type||'')&&p.achievement==='Ironman'?seasonAwardIcon('iron-chestplate','Ironman','Last to take damage, or finished the match undamaged'):''}${p.achievement==='First Damage'?seasonAwardIcon('redstone','First Damage','First player to take damage this season'):''}${s.crown?.name===p.name?crown(s):''}${p.roamer?'<span class="badge roamer-badge">Roamer</span>':''}</div>${team?`<div class="mobile-season-team">${team}</div>`:''}</td>${team?`<td class="season-team-cell">${team}</td>`:''}<td class="death"><div class="season-result">${seasonDeathResult(p)}</div><small class="mobile-season-time ${p.seconds==null?'unknown':''}">${time}</small></td><td class="elapsed ${p.seconds==null?'unknown':''}">${time}</td></tr>`;
+ return `<tr class="${p.color==='Mole'?'mole-row':''}" style="${p.color==='Mole'?molePaint(s.id):''}--team:${colors[p.color]||'#b3bda9'}"><td><div class="player-cell">${playerFace(p.name)}<button class="player-name" data-player="${escape(p.name)}">${escape(p.name)}</button>${p.debut?seasonAwardIcon('oak-sapling','Debut','First recorded appearance'):''}${!/^Disqualif/i.test(p.type||'')&&p.achievement==='Ironman'?seasonAwardIcon('iron-chestplate','Ironman','Last to take damage, or finished the match undamaged'):''}${p.achievement==='First Damage'?seasonAwardIcon('redstone','First Damage','First player to take damage this season'):''}${s.crown?.name===p.name?crown(s):''}${p.roamer?'<span class="badge roamer-badge">Roamer</span>':''}</div>${team?`<div class="mobile-season-team">${team}</div>`:''}</td>${team?`<td class="season-team-cell">${team}</td>`:''}<td class="death"><div class="season-result">${seasonDeathResult(p,s)}</div><small class="mobile-season-time ${p.seconds==null?'unknown':''}">${time}</small></td><td class="elapsed ${p.seconds==null?'unknown':''}">${time}</td></tr>`;
 }
 function teamJoinRow(s,event){
  const label=event.kind==='formed'?'Team formed':event.kind==='roamer'?'Roamer joined':'Team joined';

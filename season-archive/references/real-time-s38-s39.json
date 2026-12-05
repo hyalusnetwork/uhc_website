@@ -1,0 +1,237 @@
+{
+  "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start inferred from simultaneous recipe grants at match initialization, approximately one-second precision.",
+  "seasons": {
+    "38": {
+      "startUtc": "2026-12-05T01:27:48Z",
+      "endUtc": "2026-12-05T02:27:54.234746088Z",
+      "seconds": 3606,
+      "gameSeconds": 2091,
+      "startEvidence": {
+        "kind": "bulk recipe grants at match initialization",
+        "participantFiles": 24,
+        "earliestUtc": "2026-12-05T01:27:48+00:00",
+        "latestUtc": "2026-12-05T01:27:49+00:00",
+        "precision": "approximately one second"
+      },
+      "deaths": {
+        "Caenum_": {
+          "gameSeconds": 2090,
+          "seconds": 3605,
+          "timestampUtc": "2026-12-05T02:27:53.301346431Z"
+        },
+        "LightningMaster9": {
+          "gameSeconds": 958,
+          "seconds": 1962,
+          "timestampUtc": "2026-12-05T02:00:29.713707732Z"
+        }
+      }
+    },
+    "39": {
+      "startUtc": "2026-12-05T02:59:30Z",
+      "endUtc": "2026-12-05T04:48:54.780197546Z",
+      "seconds": 6565,
+      "gameSeconds": 4922,
+      "startEvidence": {
+        "kind": "bulk recipe grants at match initialization",
+        "participantFiles": 21,
+        "earliestUtc": "2026-12-05T02:59:30+00:00",
+        "latestUtc": "2026-12-05T02:59:31+00:00",
+        "precision": "approximately one second"
+      },
+      "deaths": {
+        "ButterDuckys": {
+          "gameSeconds": 4277,
+          "seconds": 5920,
+          "timestampUtc": "2026-12-05T04:38:09.731426608Z"
+        },
+        "Pontoonman31": {
+          "gameSeconds": 4215,
+          "seconds": 5858,
+          "timestampUtc": "2026-12-05T04:37:07.597312531Z"
+        },
+        "Caenum_": {
+          "gameSeconds": 4678,
+          "seconds": 6321,
+          "timestampUtc": "2026-12-05T04:44:50.595543475Z"
+        },
+        "Lukeyvonswaggel": {
+          "gameSeconds": 4199,
+          "seconds": 5841,
+          "timestampUtc": "2026-12-05T04:36:51.146848842Z"
+        },
+        "skarnerlover69": {
+          "gameSeconds": 4231,
+          "seconds": 5873,
+          "timestampUtc": "2026-12-05T04:37:23.381607346Z"
+        },
+        "ButterToastfish": {
+          "gameSeconds": 4691,
+          "seconds": 6333,
+          "timestampUtc": "2026-12-05T04:45:03.244795524Z"
+        },
+        "Enzo_": {
+          "gameSeconds": 4085,
+          "seconds": 5727,
+          "timestampUtc": "2026-12-05T04:34:56.981288397Z"
+        },
+        "wolf401ofCA": {
+          "gameSeconds": 3411,
+          "seconds": 5053,
+          "timestampUtc": "2026-12-05T04:23:42.911456601Z"
+        },
+        "OyGod": {
+          "gameSeconds": 4110,
+          "seconds": 5753,
+          "timestampUtc": "2026-12-05T04:35:22.632408274Z"
+        },
+        "toastiertooth88": {
+          "gameSeconds": 4098,
+          "seconds": 5740,
+          "timestampUtc": "2026-12-05T04:35:10.150059080Z"
+        },
+        "Karova": {
+          "gameSeconds": 4038,
+          "seconds": 5681,
+          "timestampUtc": "2026-12-05T04:34:10.731717414Z"
+        },
+        "coleam": {
+          "gameSeconds": 4105,
+          "seconds": 5747,
+          "timestampUtc": "2026-12-05T04:35:16.849444685Z"
+        },
+        "Uncomfy_": {
+          "gameSeconds": 4922,
+          "seconds": 6565,
+          "timestampUtc": "2026-12-05T04:48:54.780197546Z"
+        },
+        "Arboly": {
+          "gameSeconds": 3291,
+          "seconds": 4933,
+          "timestampUtc": "2026-12-05T04:21:43.418066356Z"
+        },
+        "Happy_Guy555": {
+          "gameSeconds": 3366,
+          "seconds": 5008,
+          "timestampUtc": "2026-12-05T04:22:58.166612313Z"
+        },
+        "Dholepack": {
+          "gameSeconds": 2212,
+          "seconds": 3828,
+          "timestampUtc": "2026-12-05T04:03:18.001248091Z"
+        },
+        "KingPipPap": {
+          "gameSeconds": 3353,
+          "seconds": 4995,
+          "timestampUtc": "2026-12-05T04:22:44.977558331Z"
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "sheet": "Sheet1",
+      "cell": "F535",
+      "value": 0.022708333333333334
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F536",
+      "value": 0.04172453703703704
+    },
+    {
+      "sheet": "Sheet2",
+      "cell": "I39",
+      "value": 0.04173611111111111
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F559",
+      "value": 0.044305555555555556
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F560",
+      "value": 0.05709490740740741
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F561",
+      "value": 0.0578125
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F562",
+      "value": 0.057962962962962966
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F563",
+      "value": 0.0584837962962963
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F564",
+      "value": 0.06575231481481482
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F565",
+      "value": 0.06628472222222222
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F566",
+      "value": 0.06643518518518518
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F567",
+      "value": 0.0665162037037037
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F568",
+      "value": 0.06658564814814814
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F569",
+      "value": 0.06760416666666667
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F570",
+      "value": 0.06780092592592593
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F571",
+      "value": 0.06797453703703704
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F572",
+      "value": 0.06851851851851852
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F573",
+      "value": 0.07315972222222222
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F574",
+      "value": 0.0732986111111111
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "F575",
+      "value": 0.0759837962962963
+    },
+    {
+      "sheet": "Sheet2",
+      "cell": "I40",
+      "value": 0.0759837962962963
+    }
+  ]
+}

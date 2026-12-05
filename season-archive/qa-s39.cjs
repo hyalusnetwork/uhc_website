@@ -10,8 +10,8 @@ eval(harness+`
   for(const width of [390,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});
    const state=await evaluate("(()=>{document.querySelector('#season-39').scrollIntoView();const s=window.UHC_DATA.find(s=>s.id===39),card=document.querySelector('#season-39');return {rows:card.querySelectorAll('tbody tr').length,text:card.textContent,width:document.documentElement.scrollWidth,view:innerWidth,broken:[...card.querySelectorAll('img')].filter(i=>!i.complete||!i.naturalWidth).length,seconds:s.seconds,winner:s.winnerColor};})()");
-   assert.equal(state.rows,21);assert.equal(state.seconds,4922);assert.equal(state.winner,'Red');
-   assert(!state.text.includes('Winner:'));assert(state.text.includes('1:22:02'));assert(state.width<=state.view+1);
+   assert.equal(state.rows,21);assert.equal(state.seconds,6565);assert.equal(state.winner,'Red');
+   assert(!state.text.includes('Winner:'));assert(state.text.includes('1:49:25'));assert(state.width<=state.view+1);
    const order=await evaluate("[...document.querySelectorAll('#season-39 tbody tr .player-cell .player-name')].map(button=>button.textContent)");
    assert.deepEqual(order.slice(-3),['Nickitar','Misrok','THEEXV']);
    assert.equal(state.broken,0);

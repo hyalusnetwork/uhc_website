@@ -27,7 +27,7 @@
           "projectile": "Arrow",
           "distance": 66.73119214005573,
           "horizontal": 66.12149426951144,
-          "matchSeconds": 3291.6,
+          "matchSeconds": 4933.4,
           "timestampUtc": "2026-12-05T04:21:43.418066356Z",
           "launchServerTick": 87675,
           "hitServerTick": 87702,
@@ -45,7 +45,8 @@
           ],
           "damage": 1.2773986,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3291.6
         }
       ],
       "hits": [
@@ -55,7 +56,7 @@
           "projectile": "Arrow",
           "distance": 66.73119214005573,
           "horizontal": 66.12149426951144,
-          "matchSeconds": 3291.6,
+          "matchSeconds": 4933.4,
           "timestampUtc": "2026-12-05T04:21:43.418066356Z",
           "launchServerTick": 87675,
           "hitServerTick": 87702,
@@ -73,7 +74,8 @@
           ],
           "damage": 1.2773986,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3291.6
         },
         {
           "player": "Happy_Guy555",
@@ -81,7 +83,7 @@
           "projectile": "Arrow",
           "distance": 55.77298603270707,
           "horizontal": 55.449309923609846,
-          "matchSeconds": 3295.9,
+          "matchSeconds": 4937.7,
           "timestampUtc": "2026-12-05T04:21:47.720400406Z",
           "launchServerTick": 87767,
           "hitServerTick": 87788,
@@ -99,7 +101,8 @@
           ],
           "damage": 4.224,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3295.9
         },
         {
           "player": "THEEXV",
@@ -107,7 +110,7 @@
           "projectile": "Arrow",
           "distance": 55.051343080519636,
           "horizontal": 51.3242875439251,
-          "matchSeconds": 4208.65,
+          "matchSeconds": 5850.4,
           "timestampUtc": "2026-12-05T04:37:00.445915579Z",
           "launchServerTick": 106024,
           "hitServerTick": 106043,
@@ -125,7 +128,8 @@
           ],
           "damage": 1.3104,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4208.65
         },
         {
           "player": "Happy_Guy555",
@@ -133,7 +137,7 @@
           "projectile": "Arrow",
           "distance": 54.05577305800193,
           "horizontal": 53.59742593751244,
-          "matchSeconds": 3297.55,
+          "matchSeconds": 4939.4,
           "timestampUtc": "2026-12-05T04:21:49.368468626Z",
           "launchServerTick": 87801,
           "hitServerTick": 87821,
@@ -151,7 +155,8 @@
           ],
           "damage": 3.84,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3297.55
         },
         {
           "player": "Misrok",
@@ -159,7 +164,7 @@
           "projectile": "Arrow",
           "distance": 52.34649941756929,
           "horizontal": 52.34649941756929,
-          "matchSeconds": 3411.1,
+          "matchSeconds": 5052.9,
           "timestampUtc": "2026-12-05T04:23:42.911456601Z",
           "launchServerTick": 90073,
           "hitServerTick": 90092,
@@ -177,7 +182,8 @@
           ],
           "damage": 1.5372806,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3411.1
         },
         {
           "player": "Misrok",
@@ -185,7 +191,7 @@
           "projectile": "Arrow",
           "distance": 51.920598269168245,
           "horizontal": 51.920598269168245,
-          "matchSeconds": 3403.75,
+          "matchSeconds": 5045.6,
           "timestampUtc": "2026-12-05T04:23:35.560428396Z",
           "launchServerTick": 89925,
           "hitServerTick": 89945,
@@ -203,7 +209,8 @@
           ],
           "damage": 7.3113594,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3403.75
         },
         {
           "player": "Misrok",
@@ -211,7 +218,7 @@
           "projectile": "Arrow",
           "distance": 51.4886632121582,
           "horizontal": 51.4886632121582,
-          "matchSeconds": 3409.6,
+          "matchSeconds": 5051.4,
           "timestampUtc": "2026-12-05T04:23:41.409643638Z",
           "launchServerTick": 90043,
           "hitServerTick": 90062,
@@ -229,7 +236,8 @@
           ],
           "damage": 7.31136,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3409.6
         },
         {
           "player": "Uncomfy_",
@@ -237,7 +245,7 @@
           "projectile": "Arrow",
           "distance": 49.5392152689163,
           "horizontal": 43.197561061851026,
-          "matchSeconds": 3258.95,
+          "matchSeconds": 4900.8,
           "timestampUtc": "2026-12-05T04:21:10.769656045Z",
           "launchServerTick": 87032,
           "hitServerTick": 87049,
@@ -255,7 +263,8 @@
           ],
           "damage": 3.9983997,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3258.95
         },
         {
           "player": "ButterToastfish",
@@ -263,7 +272,7 @@
           "projectile": "Arrow",
           "distance": 46.81472350386174,
           "horizontal": 44.973529289383386,
-          "matchSeconds": 3281.2,
+          "matchSeconds": 4923.0,
           "timestampUtc": "2026-12-05T04:21:33.019147703Z",
           "launchServerTick": 87476,
           "hitServerTick": 87494,
@@ -281,7 +290,8 @@
           ],
           "damage": 4.5936003,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3281.2
         },
         {
           "player": "Nickitar",
@@ -289,7 +299,7 @@
           "projectile": "Arrow",
           "distance": 46.30916010120523,
           "horizontal": 46.010806834248314,
-          "matchSeconds": 3246.15,
+          "matchSeconds": 4888.0,
           "timestampUtc": "2026-12-05T04:20:57.969385835Z",
           "launchServerTick": 86776,
           "hitServerTick": 86793,
@@ -307,7 +317,8 @@
           ],
           "damage": 4.6376,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3246.15
         },
         {
           "player": "ButterToastfish",
@@ -315,7 +326,7 @@
           "projectile": "Arrow",
           "distance": 44.17233792871162,
           "horizontal": 42.511121345928935,
-          "matchSeconds": 3277.9,
+          "matchSeconds": 4919.7,
           "timestampUtc": "2026-12-05T04:21:29.717633174Z",
           "launchServerTick": 87411,
           "hitServerTick": 87428,
@@ -333,7 +344,8 @@
           ],
           "damage": 3.9424,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3277.9
         },
         {
           "player": "Misrok",
@@ -341,7 +353,7 @@
           "projectile": "Arrow",
           "distance": 43.5850629393702,
           "horizontal": 43.54294911795082,
-          "matchSeconds": 4256.6,
+          "matchSeconds": 5898.4,
           "timestampUtc": "2026-12-05T04:37:48.398061761Z",
           "launchServerTick": 106986,
           "hitServerTick": 107002,
@@ -359,7 +371,8 @@
           ],
           "damage": 3.2256002,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4256.6
         },
         {
           "player": "ButterToastfish",
@@ -367,7 +380,7 @@
           "projectile": "Arrow",
           "distance": 42.74915994139283,
           "horizontal": 41.79103582940707,
-          "matchSeconds": 3256.55,
+          "matchSeconds": 4898.4,
           "timestampUtc": "2026-12-05T04:21:08.371900741Z",
           "launchServerTick": 86985,
           "hitServerTick": 87001,
@@ -385,7 +398,8 @@
           ],
           "damage": 6.0016003,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3256.55
         },
         {
           "player": "ButterToastfish",
@@ -393,7 +407,7 @@
           "projectile": "Arrow",
           "distance": 41.83211670908471,
           "horizontal": 41.52574275706605,
-          "matchSeconds": 3252.3,
+          "matchSeconds": 4894.1,
           "timestampUtc": "2026-12-05T04:21:04.122874330Z",
           "launchServerTick": 86901,
           "hitServerTick": 86916,
@@ -411,7 +425,8 @@
           ],
           "damage": 7.5504,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3252.3
         },
         {
           "player": "Nickitar",
@@ -419,7 +434,7 @@
           "projectile": "Arrow",
           "distance": 37.87137907809365,
           "horizontal": 36.364832447471144,
-          "matchSeconds": 3256.85,
+          "matchSeconds": 4898.7,
           "timestampUtc": "2026-12-05T04:21:08.677892820Z",
           "launchServerTick": 86993,
           "hitServerTick": 87007,
@@ -437,7 +452,8 @@
           ],
           "damage": 0.36960006,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3256.85
         },
         {
           "player": "Misrok",
@@ -445,7 +461,7 @@
           "projectile": "Arrow",
           "distance": 35.76069093823757,
           "horizontal": 35.693529648305166,
-          "matchSeconds": 4262.2,
+          "matchSeconds": 5904.0,
           "timestampUtc": "2026-12-05T04:37:53.997888721Z",
           "launchServerTick": 107101,
           "hitServerTick": 107114,
@@ -463,7 +479,8 @@
           ],
           "damage": 4.6200004,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4262.2
         },
         {
           "player": "THEEXV",
@@ -471,7 +488,7 @@
           "projectile": "Arrow",
           "distance": 33.581820172737295,
           "horizontal": 32.93087071338227,
-          "matchSeconds": 4101.4,
+          "matchSeconds": 5743.2,
           "timestampUtc": "2026-12-05T04:35:13.198848842Z",
           "launchServerTick": 103886,
           "hitServerTick": 103898,
@@ -489,7 +506,8 @@
           ],
           "damage": 2.1952,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4101.4
         },
         {
           "player": "THEEXV",
@@ -497,7 +515,7 @@
           "projectile": "Arrow",
           "distance": 32.603321968800046,
           "horizontal": 29.19799855080887,
-          "matchSeconds": 4202.7,
+          "matchSeconds": 5844.5,
           "timestampUtc": "2026-12-05T04:36:54.496846192Z",
           "launchServerTick": 105912,
           "hitServerTick": 105924,
@@ -515,7 +533,8 @@
           ],
           "damage": 1.4976006,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4202.7
         },
         {
           "player": "Happy_Guy555",
@@ -523,7 +542,7 @@
           "projectile": "Arrow",
           "distance": 32.37545754116292,
           "horizontal": 31.987032544449058,
-          "matchSeconds": 3325.25,
+          "matchSeconds": 4967.1,
           "timestampUtc": "2026-12-05T04:22:17.070581179Z",
           "launchServerTick": 88364,
           "hitServerTick": 88375,
@@ -541,7 +560,8 @@
           ],
           "damage": 2.2674294,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3325.25
         },
         {
           "player": "ButterToastfish",
@@ -549,7 +569,7 @@
           "projectile": "Arrow",
           "distance": 32.2290387249104,
           "horizontal": 28.9536098568779,
-          "matchSeconds": 4195.45,
+          "matchSeconds": 5837.2,
           "timestampUtc": "2026-12-05T04:36:47.246548893Z",
           "launchServerTick": 105768,
           "hitServerTick": 105779,
@@ -567,7 +587,8 @@
           ],
           "damage": 2.5056,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4195.45
         },
         {
           "player": "Happy_Guy555",
@@ -575,7 +596,7 @@
           "projectile": "Arrow",
           "distance": 30.77230018614174,
           "horizontal": 30.363373639074084,
-          "matchSeconds": 3326.65,
+          "matchSeconds": 4968.5,
           "timestampUtc": "2026-12-05T04:22:18.470883400Z",
           "launchServerTick": 88391,
           "hitServerTick": 88403,
@@ -593,7 +614,8 @@
           ],
           "damage": 1.6969147,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3326.65
         },
         {
           "player": "Enzo_",
@@ -601,7 +623,7 @@
           "projectile": "Arrow",
           "distance": 30.661348657783975,
           "horizontal": 30.068560017303643,
-          "matchSeconds": 3353.15,
+          "matchSeconds": 4995.0,
           "timestampUtc": "2026-12-05T04:22:44.977558331Z",
           "launchServerTick": 88922,
           "hitServerTick": 88933,
@@ -619,7 +641,8 @@
           ],
           "damage": 0.13072538,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3353.15
         },
         {
           "player": "Enzo_",
@@ -627,7 +650,7 @@
           "projectile": "Arrow",
           "distance": 30.057351228510516,
           "horizontal": 29.658769670300046,
-          "matchSeconds": 3338.7,
+          "matchSeconds": 4980.5,
           "timestampUtc": "2026-12-05T04:22:30.521342335Z",
           "launchServerTick": 88633,
           "hitServerTick": 88644,
@@ -645,7 +668,8 @@
           ],
           "damage": 6.864,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3338.7
         },
         {
           "player": "THEEXV",
@@ -653,7 +677,7 @@
           "projectile": "Arrow",
           "distance": 29.80075118795762,
           "horizontal": 29.190491112116586,
-          "matchSeconds": 4098.35,
+          "matchSeconds": 5740.2,
           "timestampUtc": "2026-12-05T04:35:10.150059080Z",
           "launchServerTick": 103826,
           "hitServerTick": 103837,
@@ -671,7 +695,8 @@
           ],
           "damage": 0.38896978,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4098.35
         },
         {
           "player": "Enzo_",
@@ -679,7 +704,7 @@
           "projectile": "Arrow",
           "distance": 29.44277463702856,
           "horizontal": 28.938935414168714,
-          "matchSeconds": 3348.45,
+          "matchSeconds": 4990.3,
           "timestampUtc": "2026-12-05T04:22:40.266689268Z",
           "launchServerTick": 88829,
           "hitServerTick": 88839,
@@ -697,7 +722,8 @@
           ],
           "damage": 4.176,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3348.45
         },
         {
           "player": "ButterToastfish",
@@ -705,7 +731,7 @@
           "projectile": "Arrow",
           "distance": 27.023945830462566,
           "horizontal": 26.557365235425276,
-          "matchSeconds": 4093.85,
+          "matchSeconds": 5735.7,
           "timestampUtc": "2026-12-05T04:35:05.651040444Z",
           "launchServerTick": 103737,
           "hitServerTick": 103747,
@@ -723,7 +749,8 @@
           ],
           "damage": 5.488,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4093.85
         },
         {
           "player": "THEEXV",
@@ -731,7 +758,7 @@
           "projectile": "Arrow",
           "distance": 26.86370644832891,
           "horizontal": 22.343327818545106,
-          "matchSeconds": 4199.35,
+          "matchSeconds": 5841.1,
           "timestampUtc": "2026-12-05T04:36:51.146848842Z",
           "launchServerTick": 105848,
           "hitServerTick": 105857,
@@ -749,7 +776,8 @@
           ],
           "damage": 5.893,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4199.35
         },
         {
           "player": "Misrok",
@@ -757,7 +785,7 @@
           "projectile": "Arrow",
           "distance": 26.73029665632073,
           "horizontal": 26.70379576613027,
-          "matchSeconds": 4243.0,
+          "matchSeconds": 5884.8,
           "timestampUtc": "2026-12-05T04:37:34.800740363Z",
           "launchServerTick": 106721,
           "hitServerTick": 106730,
@@ -775,7 +803,8 @@
           ],
           "damage": 1.3728,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4243.0
         },
         {
           "player": "Nickitar",
@@ -783,7 +812,7 @@
           "projectile": "Arrow",
           "distance": 26.67755175660109,
           "horizontal": 23.73643404733042,
-          "matchSeconds": 4188.35,
+          "matchSeconds": 5830.1,
           "timestampUtc": "2026-12-05T04:36:40.147843721Z",
           "launchServerTick": 105628,
           "hitServerTick": 105637,
@@ -801,7 +830,8 @@
           ],
           "damage": 7.872,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4188.35
         },
         {
           "player": "Pontoonman31",
@@ -809,7 +839,7 @@
           "projectile": "Arrow",
           "distance": 26.48030866629998,
           "horizontal": 21.845241465927124,
-          "matchSeconds": 4195.3,
+          "matchSeconds": 5837.1,
           "timestampUtc": "2026-12-05T04:36:47.098021715Z",
           "launchServerTick": 105766,
           "hitServerTick": 105776,
@@ -827,7 +857,8 @@
           ],
           "damage": 2.121143,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4195.3
         },
         {
           "player": "Misrok",
@@ -835,7 +866,7 @@
           "projectile": "Arrow",
           "distance": 26.256284144912208,
           "horizontal": 26.19686997328263,
-          "matchSeconds": 4082.9,
+          "matchSeconds": 5724.7,
           "timestampUtc": "2026-12-05T04:34:54.701363127Z",
           "launchServerTick": 103520,
           "hitServerTick": 103528,
@@ -853,7 +884,8 @@
           ],
           "damage": 7.9242663,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4082.9
         },
         {
           "player": "THEEXV",
@@ -861,7 +893,7 @@
           "projectile": "Arrow",
           "distance": 25.636343789400584,
           "horizontal": 25.53769787120225,
-          "matchSeconds": 4094.65,
+          "matchSeconds": 5736.5,
           "timestampUtc": "2026-12-05T04:35:06.451154395Z",
           "launchServerTick": 103754,
           "hitServerTick": 103763,
@@ -879,7 +911,8 @@
           ],
           "damage": 1.9872001,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4094.65
         },
         {
           "player": "Misrok",
@@ -887,7 +920,7 @@
           "projectile": "Arrow",
           "distance": 25.169084449346755,
           "horizontal": 25.075701040808937,
-          "matchSeconds": 3366.35,
+          "matchSeconds": 5008.2,
           "timestampUtc": "2026-12-05T04:22:58.166612313Z",
           "launchServerTick": 89188,
           "hitServerTick": 89197,
@@ -905,7 +938,8 @@
           ],
           "damage": 2.9872377,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3366.35
         },
         {
           "player": "ButterDuckys",
@@ -913,7 +947,7 @@
           "projectile": "Arrow",
           "distance": 24.88854024434022,
           "horizontal": 19.860499376756437,
-          "matchSeconds": 4191.8,
+          "matchSeconds": 5833.6,
           "timestampUtc": "2026-12-05T04:36:43.597588869Z",
           "launchServerTick": 105697,
           "hitServerTick": 105706,
@@ -931,7 +965,8 @@
           ],
           "damage": 1.4811428,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4191.8
         },
         {
           "player": "Caenum_",
@@ -939,7 +974,7 @@
           "projectile": "Arrow",
           "distance": 23.96410545040952,
           "horizontal": 17.843306870512706,
-          "matchSeconds": 4195.3,
+          "matchSeconds": 5837.1,
           "timestampUtc": "2026-12-05T04:36:47.099317185Z",
           "launchServerTick": 105767,
           "hitServerTick": 105776,
@@ -957,7 +992,8 @@
           ],
           "damage": 2.7648,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4195.3
         },
         {
           "player": "OyGod",
@@ -965,7 +1001,7 @@
           "projectile": "Arrow",
           "distance": 23.570920238829494,
           "horizontal": 23.498699256657698,
-          "matchSeconds": 4091.5,
+          "matchSeconds": 5733.3,
           "timestampUtc": "2026-12-05T04:35:03.300360111Z",
           "launchServerTick": 103692,
           "hitServerTick": 103700,
@@ -983,7 +1019,8 @@
           ],
           "damage": 2.8799999,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4091.5
         },
         {
           "player": "Nickitar",
@@ -991,7 +1028,7 @@
           "projectile": "Arrow",
           "distance": 23.45055248082075,
           "horizontal": 23.14913458107933,
-          "matchSeconds": 3344.8,
+          "matchSeconds": 4986.6,
           "timestampUtc": "2026-12-05T04:22:36.624469182Z",
           "launchServerTick": 88758,
           "hitServerTick": 88766,
@@ -1009,7 +1046,8 @@
           ],
           "damage": 4.8,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 3344.8
         },
         {
           "player": "Misrok",
@@ -1017,7 +1055,7 @@
           "projectile": "Arrow",
           "distance": 23.426943097795746,
           "horizontal": 23.354276883623324,
-          "matchSeconds": 4081.85,
+          "matchSeconds": 5723.7,
           "timestampUtc": "2026-12-05T04:34:53.651971482Z",
           "launchServerTick": 103499,
           "hitServerTick": 103507,
@@ -1035,7 +1073,8 @@
           ],
           "damage": 6.010667,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4081.85
         },
         {
           "player": "Pontoonman31",
@@ -1043,7 +1082,7 @@
           "projectile": "Arrow",
           "distance": 23.200701902762148,
           "horizontal": 23.082906463013178,
-          "matchSeconds": 4033.65,
+          "matchSeconds": 5675.5,
           "timestampUtc": "2026-12-05T04:34:05.451924307Z",
           "launchServerTick": 102534,
           "hitServerTick": 102543,
@@ -1061,7 +1100,8 @@
           ],
           "damage": 1.8815994,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4033.65
         },
         {
           "player": "THEEXV",
@@ -1069,7 +1109,7 @@
           "projectile": "Arrow",
           "distance": 23.02159891438765,
           "horizontal": 18.99984254079319,
-          "matchSeconds": 4193.8,
+          "matchSeconds": 5835.6,
           "timestampUtc": "2026-12-05T04:36:45.598119892Z",
           "launchServerTick": 105738,
           "hitServerTick": 105746,
@@ -1087,7 +1127,8 @@
           ],
           "damage": 2.2272005,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4193.8
         },
         {
           "player": "Pontoonman31",
@@ -1095,7 +1136,7 @@
           "projectile": "Arrow",
           "distance": 22.398801751607174,
           "horizontal": 22.398651076799354,
-          "matchSeconds": 4036.05,
+          "matchSeconds": 5677.9,
           "timestampUtc": "2026-12-05T04:34:07.852214099Z",
           "launchServerTick": 102583,
           "hitServerTick": 102591,
@@ -1113,7 +1154,8 @@
           ],
           "damage": 0.57960033,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4036.05
         },
         {
           "player": "Misrok",
@@ -1121,7 +1163,7 @@
           "projectile": "Arrow",
           "distance": 21.41679929362572,
           "horizontal": 21.227161321885376,
-          "matchSeconds": 4090.8,
+          "matchSeconds": 5732.6,
           "timestampUtc": "2026-12-05T04:35:02.601856847Z",
           "launchServerTick": 103679,
           "hitServerTick": 103686,
@@ -1139,7 +1181,8 @@
           ],
           "damage": 3.312,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4090.8
         },
         {
           "player": "Lukeyvonswaggel",
@@ -1147,7 +1190,7 @@
           "projectile": "Arrow",
           "distance": 21.392196401588166,
           "horizontal": 21.388143560577298,
-          "matchSeconds": 4055.65,
+          "matchSeconds": 5697.4,
           "timestampUtc": "2026-12-05T04:34:27.449410632Z",
           "launchServerTick": 102975,
           "hitServerTick": 102983,
@@ -1165,7 +1208,8 @@
           ],
           "damage": 0.80640006,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4055.65
         },
         {
           "player": "Nickitar",
@@ -1173,7 +1217,7 @@
           "projectile": "Arrow",
           "distance": 19.334462284534034,
           "horizontal": 16.646802238395935,
-          "matchSeconds": 4055.95,
+          "matchSeconds": 5697.8,
           "timestampUtc": "2026-12-05T04:34:27.750736222Z",
           "launchServerTick": 102982,
           "hitServerTick": 102989,
@@ -1191,7 +1235,8 @@
           ],
           "damage": 3.8026667,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4055.95
         },
         {
           "player": "Misrok",
@@ -1199,7 +1244,7 @@
           "projectile": "Arrow",
           "distance": 18.86183336566776,
           "horizontal": 18.771503503017566,
-          "matchSeconds": 4095.2,
+          "matchSeconds": 5737.0,
           "timestampUtc": "2026-12-05T04:35:07.000984481Z",
           "launchServerTick": 103767,
           "hitServerTick": 103774,
@@ -1217,7 +1262,8 @@
           ],
           "damage": 2.5984,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4095.2
         },
         {
           "player": "Uncomfy_",
@@ -1225,7 +1271,7 @@
           "projectile": "Arrow",
           "distance": 17.849314034619237,
           "horizontal": 17.848970356115156,
-          "matchSeconds": 4031.4,
+          "matchSeconds": 5673.2,
           "timestampUtc": "2026-12-05T04:34:03.201340257Z",
           "launchServerTick": 102492,
           "hitServerTick": 102498,
@@ -1243,7 +1289,8 @@
           ],
           "damage": 3.6000004,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4031.4
         },
         {
           "player": "Nickitar",
@@ -1251,7 +1298,7 @@
           "projectile": "Arrow",
           "distance": 16.594290090754807,
           "horizontal": 16.473325821342915,
-          "matchSeconds": 2204.15,
+          "matchSeconds": 3818.9,
           "timestampUtc": "2026-12-05T04:03:08.884655258Z",
           "launchServerTick": 65946,
           "hitServerTick": 65953,
@@ -1269,7 +1316,8 @@
           ],
           "damage": 3.12,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 2204.15
         },
         {
           "player": "Misrok",
@@ -1277,7 +1325,7 @@
           "projectile": "Arrow",
           "distance": 16.335257361013017,
           "horizontal": 15.637745009496877,
-          "matchSeconds": 4099.3,
+          "matchSeconds": 5741.1,
           "timestampUtc": "2026-12-05T04:35:11.100027095Z",
           "launchServerTick": 103850,
           "hitServerTick": 103856,
@@ -1295,7 +1343,8 @@
           ],
           "damage": 7.2352,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4099.3
         },
         {
           "player": "coleam",
@@ -1303,7 +1352,7 @@
           "projectile": "Arrow",
           "distance": 13.012449762317003,
           "horizontal": 12.934738066697168,
-          "matchSeconds": 4012.0,
+          "matchSeconds": 5653.8,
           "timestampUtc": "2026-12-05T04:33:43.801732694Z",
           "launchServerTick": 102105,
           "hitServerTick": 102110,
@@ -1321,7 +1370,8 @@
           ],
           "damage": 2.4746666,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4012.0
         },
         {
           "player": "Nickitar",
@@ -1329,7 +1379,7 @@
           "projectile": "Arrow",
           "distance": 12.79277298655166,
           "horizontal": 12.79277298655166,
-          "matchSeconds": 4028.9,
+          "matchSeconds": 5670.7,
           "timestampUtc": "2026-12-05T04:34:00.701901252Z",
           "launchServerTick": 102443,
           "hitServerTick": 102448,
@@ -1347,7 +1397,8 @@
           ],
           "damage": 2.6112003,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4028.9
         },
         {
           "player": "coleam",
@@ -1355,7 +1406,7 @@
           "projectile": "Arrow",
           "distance": 11.230437323377323,
           "horizontal": 11.050915006202267,
-          "matchSeconds": 4013.3,
+          "matchSeconds": 5655.1,
           "timestampUtc": "2026-12-05T04:33:45.101400585Z",
           "launchServerTick": 102132,
           "hitServerTick": 102136,
@@ -1373,7 +1424,8 @@
           ],
           "damage": 2.0906668,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4013.3
         },
         {
           "player": "Misrok",
@@ -1381,7 +1433,7 @@
           "projectile": "Arrow",
           "distance": 9.692148766409247,
           "horizontal": 9.688632390775213,
-          "matchSeconds": 4101.6,
+          "matchSeconds": 5743.4,
           "timestampUtc": "2026-12-05T04:35:13.398773575Z",
           "launchServerTick": 103899,
           "hitServerTick": 103902,
@@ -1399,7 +1451,8 @@
           ],
           "damage": 3.9424005,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4101.6
         },
         {
           "player": "Misrok",
@@ -1407,7 +1460,7 @@
           "projectile": "Arrow",
           "distance": 9.374768325092496,
           "horizontal": 9.37475302447522,
-          "matchSeconds": 4215.8,
+          "matchSeconds": 5857.6,
           "timestampUtc": "2026-12-05T04:37:07.597312531Z",
           "launchServerTick": 106182,
           "hitServerTick": 106186,
@@ -1425,7 +1478,8 @@
           ],
           "damage": 1.9471972,
           "fatal": true,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4215.8
         },
         {
           "player": "Pontoonman31",
@@ -1433,7 +1487,7 @@
           "projectile": "Arrow",
           "distance": 8.893571834608638,
           "horizontal": 8.892615176503522,
-          "matchSeconds": 4043.4,
+          "matchSeconds": 5685.2,
           "timestampUtc": "2026-12-05T04:34:15.201027532Z",
           "launchServerTick": 102735,
           "hitServerTick": 102738,
@@ -1451,7 +1505,8 @@
           ],
           "damage": 1.5875998,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4043.4
         },
         {
           "player": "Misrok",
@@ -1459,7 +1514,7 @@
           "projectile": "Arrow",
           "distance": 7.351685479158904,
           "horizontal": 7.283356326891874,
-          "matchSeconds": 4206.3,
+          "matchSeconds": 5848.1,
           "timestampUtc": "2026-12-05T04:36:58.097512713Z",
           "launchServerTick": 105993,
           "hitServerTick": 105996,
@@ -1477,7 +1532,8 @@
           ],
           "damage": 5.184001,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4206.3
         },
         {
           "player": "Misrok",
@@ -1485,7 +1541,7 @@
           "projectile": "Arrow",
           "distance": 7.003806767900536,
           "horizontal": 6.991755505830639,
-          "matchSeconds": 4214.85,
+          "matchSeconds": 5856.6,
           "timestampUtc": "2026-12-05T04:37:06.646515159Z",
           "launchServerTick": 106163,
           "hitServerTick": 106167,
@@ -1503,7 +1559,8 @@
           ],
           "damage": 2.2272003,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4214.85
         },
         {
           "player": "Pontoonman31",
@@ -1511,7 +1568,7 @@
           "projectile": "Arrow",
           "distance": 6.480577229517401,
           "horizontal": 6.466519436962557,
-          "matchSeconds": 4214.55,
+          "matchSeconds": 5856.3,
           "timestampUtc": "2026-12-05T04:37:06.348177403Z",
           "launchServerTick": 106157,
           "hitServerTick": 106161,
@@ -1529,7 +1586,8 @@
           ],
           "damage": 1.4976,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4214.55
         },
         {
           "player": "ButterDuckys",
@@ -1537,7 +1595,7 @@
           "projectile": "Arrow",
           "distance": 4.453505080769789,
           "horizontal": 4.0412619700111705,
-          "matchSeconds": 4262.3,
+          "matchSeconds": 5904.1,
           "timestampUtc": "2026-12-05T04:37:54.096534576Z",
           "launchServerTick": 107112,
           "hitServerTick": 107116,
@@ -1555,7 +1613,8 @@
           ],
           "damage": 0.65828514,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4262.3
         },
         {
           "player": "Pontoonman31",
@@ -1563,7 +1622,7 @@
           "projectile": "Arrow",
           "distance": 2.485125051573014,
           "horizontal": 2.2750486856231835,
-          "matchSeconds": 4210.5,
+          "matchSeconds": 5852.3,
           "timestampUtc": "2026-12-05T04:37:02.298059106Z",
           "launchServerTick": 106078,
           "hitServerTick": 106080,
@@ -1581,9 +1640,11 @@
           ],
           "damage": 1.1999999,
           "fatal": false,
-          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv",
+          "gameSeconds": 4210.5
         }
       ]
     }
-  }
+  },
+  "timingBasis": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start inferred from simultaneous recipe grants at match initialization, approximately one-second precision."
 }

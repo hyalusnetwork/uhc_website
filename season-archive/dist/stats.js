@@ -7,13 +7,26 @@ const statsData=window.UHC_STATS;
 let outcomeView='count';
 let pveBySeason=false;
 let statsMode='graphs',statsTab='death-type',statsSort={column:null,direction:1};
-function playerFace(name){const key=profileIdentity(name);const src=window.UHC_FACES[key]||window.UHC_FACES[name]||window.UHC_FACES._default;return `<img src="${src}" class="face" alt="" width="25" height="25">`;}
+// Browser zoom and moving between monitors can change the physical pixel ratio.
+// Updating one CSS variable keeps dynamically added heads on the same pixel grid.
+(()=>{
+ let resolution;
+ const update=()=>{
+  const ratio=window.devicePixelRatio||1;
+  document.documentElement.style.setProperty('--player-face-unit',(8/ratio)+'px');
+  resolution?.removeEventListener('change',update);
+  resolution=matchMedia(`(resolution: ${ratio}dppx)`);
+  resolution.addEventListener('change',update);
+ };
+ update();window.addEventListener('resize',update,{passive:true});
+})();
+function playerFace(name,isPlayer=true){const key=profileIdentity(name);const src=window.UHC_FACES[key]||window.UHC_FACES[name]||window.UHC_FACES._default;return `<img src="${src}" class="face${isPlayer?' player-face':''}" alt="" width="24" height="24">`;}
 const statPlayer=name=>`${playerFace(name)}${profileByName(name)?`<a href="${profileHref(profileIdentity(name))}">${escape(name)}</a>`:`<span>${escape(name)}</span>`}`;
 const statCell=(value,kind)=>kind==='players'?(value.length?value.map(statPlayer).map(v=>`<span class="stat-person">${v}</span>`).join(' '):'Not recorded'):kind==='player'?`<span class="stat-person">${statPlayer(value)}</span>`:kind==='entity'?`<span class="stat-person">${pveIcon(value)}${escape(value)}</span>`:kind==='season'?`<a href="#season-${value}">S${value}</a>`:escape(value);
 function statsTableRows(){const table=statsData.tables.find(t=>t.id===statsTab);const query=$('stats-search').value.trim().toLowerCase();let rows=table.rows.filter(row=>row.flat().some(v=>String(v).toLowerCase().includes(query)));if(statsSort.column!=null){const c=statsSort.column;rows=[...rows].sort((a,b)=>statsSort.direction*(typeof a[c]==='number'?a[c]-b[c]:String(a[c]).localeCompare(String(b[c]),undefined,{numeric:true})));}return {table,rows};}
 function pveIcon(name){
  const key={TNT:'tnt',Warden:'warden','Fire Damage':'blaze-powder','Ender Pearl':'ender-pearl',Freezing:'ice-ball',Stalagmite:'pointed-dripstone','Zombie Villager':'zombie-villager-spawn-egg'}[name];
- return key?`<img class="face" src="${window.UHC_ICONS[key]}" alt="">`:window.UHC_FACES[name]?playerFace(name):'<span class="pve-cause-placeholder" aria-hidden="true">'+escape(name.slice(0,1))+'</span>';
+ return key?`<img class="face" src="${window.UHC_ICONS[key]}" alt="">`:window.UHC_FACES[name]?playerFace(name,false):'<span class="pve-cause-placeholder" aria-hidden="true">'+escape(name.slice(0,1))+'</span>';
 }
 function statsViewSwitch(before,after,label,checked,attribute){
  return `<div class="outcome-switch"><span class="outcome-mode-label ${checked?'':'selected'}">${before}</span><button type="button" class="ore-outcome-toggle" role="switch" aria-label="${label}" aria-checked="${checked}" ${attribute}><span class="ore-toggle-track" aria-hidden="true"><span class="ore-toggle-on"></span><span class="ore-toggle-off"></span></span><span class="ore-toggle-thumb" aria-hidden="true"></span></button><span class="outcome-mode-label ${checked?'selected':''}">${after}</span></div>`;

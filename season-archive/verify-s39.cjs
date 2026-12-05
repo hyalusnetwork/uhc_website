@@ -3,7 +3,7 @@ const window={};for(const file of ['data.js','profiles.js','stats-data.js','rank
 const season=window.UHC_DATA.find(s=>s.id===39),profiles=window.UHC_PROFILES;
 const report=JSON.parse(fs.readFileSync('season-39-report.json','utf8'));
 assert.equal(season.date,'2026-12-04');assert.equal(window.UHC_DATA.find(s=>s.id===38).date,season.date);
-assert.equal(season.players.length,21);assert.equal(season.seconds,4922);assert.equal(season.winnerColor,'Red');
+assert.equal(season.players.length,21);assert.equal(season.seconds,6565);assert.equal(season.winnerColor,'Red');
 assert.equal(season.hasRoamers,true);assert.equal(season.dragon,false);
 assert.equal(season.players.filter(p=>p.type==='PVP').length,15);
 assert.equal(season.players.filter(p=>p.type==='PVE').length,2);

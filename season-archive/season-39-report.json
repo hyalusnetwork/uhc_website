@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "winner": "Red",
   "reason": "Last opposing player eliminated",
-  "seconds": 4922,
+  "seconds": 6565,
   "elapsedTicks": 98459,
   "firstDamage": "Arboly",
   "ironman": "Caenum_",
@@ -14,7 +14,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 4277,
+      "seconds": 5920,
       "metrics": [
         98,
         208,
@@ -172,7 +172,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4277,
+      "timestampUtc": "2026-12-05T04:38:09.731426608Z"
     },
     "Pontoonman31": {
       "color": "Navy",
@@ -180,7 +182,7 @@
       "type": "PVP",
       "death": "was shot by Misrok",
       "result": "Misrok",
-      "seconds": 4215,
+      "seconds": 5858,
       "metrics": [
         21,
         17,
@@ -296,7 +298,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4215,
+      "timestampUtc": "2026-12-05T04:37:07.597312531Z"
     },
     "Caenum_": {
       "color": "Navy",
@@ -304,7 +308,7 @@
       "type": "PVE",
       "death": "left the confines of this world",
       "result": "World Border",
-      "seconds": 4678,
+      "seconds": 6321,
       "metrics": [
         0,
         0,
@@ -411,7 +415,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4678,
+      "timestampUtc": "2026-12-05T04:44:50.595543475Z"
     },
     "Lukeyvonswaggel": {
       "color": "Navy",
@@ -419,7 +425,7 @@
       "type": "PVP",
       "death": "was shot by THEEXV",
       "result": "THEEXV",
-      "seconds": 4199,
+      "seconds": 5841,
       "metrics": [
         0,
         7,
@@ -526,7 +532,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4199,
+      "timestampUtc": "2026-12-05T04:36:51.146848842Z"
     },
     "skarnerlover69": {
       "color": "Navy",
@@ -534,7 +542,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 4231,
+      "seconds": 5873,
       "metrics": [
         3,
         18,
@@ -674,7 +682,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4231,
+      "timestampUtc": "2026-12-05T04:37:23.381607346Z"
     },
     "Nickitar": {
       "color": "Red",
@@ -1018,7 +1028,7 @@
       "type": "PVE",
       "death": "left the confines of this world",
       "result": "World Border",
-      "seconds": 4691,
+      "seconds": 6333,
       "metrics": [
         6,
         48,
@@ -1186,7 +1196,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4691,
+      "timestampUtc": "2026-12-05T04:45:03.244795524Z"
     },
     "Enzo_": {
       "color": "Red",
@@ -1194,7 +1206,7 @@
       "type": "PVP",
       "death": "was slain by OyGod",
       "result": "OyGod",
-      "seconds": 4085,
+      "seconds": 5727,
       "metrics": [
         2,
         44,
@@ -1352,7 +1364,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4085,
+      "timestampUtc": "2026-12-05T04:34:56.981288397Z"
     },
     "Misrok": {
       "color": "Red",
@@ -1733,7 +1747,7 @@
       "type": "PVP",
       "death": "was shot by Misrok",
       "result": "Misrok",
-      "seconds": 3411,
+      "seconds": 5053,
       "metrics": [
         17,
         21,
@@ -1799,7 +1813,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 3411,
+      "timestampUtc": "2026-12-05T04:23:42.911456601Z"
     },
     "OyGod": {
       "color": "Pink",
@@ -1807,7 +1823,7 @@
       "type": "PVP",
       "death": "was slain by ButterToastfish",
       "result": "ButterToastfish",
-      "seconds": 4110,
+      "seconds": 5753,
       "metrics": [
         3,
         47,
@@ -1944,7 +1960,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4110,
+      "timestampUtc": "2026-12-05T04:35:22.632408274Z"
     },
     "toastiertooth88": {
       "color": "Pink",
@@ -1952,7 +1970,7 @@
       "type": "PVP",
       "death": "was shot by THEEXV",
       "result": "THEEXV",
-      "seconds": 4098,
+      "seconds": 5740,
       "metrics": [
         1,
         48,
@@ -2091,7 +2109,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4098,
+      "timestampUtc": "2026-12-05T04:35:10.150059080Z"
     },
     "Karova": {
       "color": "Pink",
@@ -2099,7 +2119,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 4038,
+      "seconds": 5681,
       "metrics": [
         30,
         132,
@@ -2199,7 +2219,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4038,
+      "timestampUtc": "2026-12-05T04:34:10.731717414Z"
     },
     "AdaTheLynn": {
       "color": "Pink",
@@ -2272,7 +2294,7 @@
       "type": "PVP",
       "death": "tried to swim in lava to escape Nickitar",
       "result": "Nickitar",
-      "seconds": 4105,
+      "seconds": 5747,
       "metrics": [
         56,
         154,
@@ -2404,7 +2426,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4105,
+      "timestampUtc": "2026-12-05T04:35:16.849444685Z"
     },
     "Uncomfy_": {
       "color": "Orange",
@@ -2412,7 +2436,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 4922,
+      "seconds": 6565,
       "metrics": [
         36,
         72,
@@ -2537,7 +2561,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 4922,
+      "timestampUtc": "2026-12-05T04:48:54.780197546Z"
     },
     "Arboly": {
       "color": "Orange",
@@ -2545,7 +2571,7 @@
       "type": "PVP",
       "death": "was shot by Nickitar",
       "result": "Nickitar",
-      "seconds": 3291,
+      "seconds": 4933,
       "metrics": [
         4,
         12,
@@ -2643,7 +2669,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 3291,
+      "timestampUtc": "2026-12-05T04:21:43.418066356Z"
     },
     "Happy_Guy555": {
       "color": "Orange",
@@ -2651,7 +2679,7 @@
       "type": "PVP",
       "death": "was shot by Misrok",
       "result": "Misrok",
-      "seconds": 3366,
+      "seconds": 5008,
       "metrics": [
         0,
         24,
@@ -2768,7 +2796,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 3366,
+      "timestampUtc": "2026-12-05T04:22:58.166612313Z"
     },
     "Dholepack": {
       "color": "Orange",
@@ -2776,7 +2806,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 2212,
+      "seconds": 3828,
       "metrics": [
         0,
         33,
@@ -2869,7 +2899,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 2212,
+      "timestampUtc": "2026-12-05T04:03:18.001248091Z"
     },
     "KingPipPap": {
       "color": "Orange",
@@ -2877,7 +2909,7 @@
       "type": "PVP",
       "death": "was shot by Enzo_",
       "result": "Enzo_",
-      "seconds": 3353,
+      "seconds": 4995,
       "metrics": [
         0,
         10,
@@ -2977,7 +3009,9 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "gameSeconds": 3353,
+      "timestampUtc": "2026-12-05T04:22:44.977558331Z"
     }
   },
   "objectives": {
@@ -2988,7 +3022,8 @@
   "notes": [
     "Results stop at Uncomfy_'s first death, the confirmed official end. Later play is excluded.",
     "AdaTheLynn disconnected; the exit time is not recorded. wolf401ofCA remained a roamer.",
-    "Mining uses the saved ore totals. Team names were not recorded."
+    "Mining uses the saved ore totals. Team names were not recorded.",
+    "Times show real elapsed time from match initialization, including downtime. Start is inferred from bulk recipe grants with approximately one-second precision."
   ],
   "source": {
     "archive": "b3c4b3c5-3cf4-45f9-be1e-decdf6ccc016.zip",
@@ -3006,5 +3041,21 @@
     ],
     "miningPolicy": "Use the saved ore totals, following the user clarification that there was no believed postgame mining. S39 snapshot timing remains documented."
   },
-  "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks."
+  "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks.",
+  "gameSeconds": 4922,
+  "timing": {
+    "startUtc": "2026-12-05T02:59:30Z",
+    "endUtc": "2026-12-05T04:48:54.780197546Z",
+    "seconds": 6565,
+    "gameSeconds": 4922,
+    "startEvidence": {
+      "kind": "bulk recipe grants at match initialization",
+      "participantFiles": 21,
+      "earliestUtc": "2026-12-05T02:59:30+00:00",
+      "latestUtc": "2026-12-05T02:59:31+00:00",
+      "precision": "approximately one second"
+    },
+    "basis": "real elapsed time",
+    "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start inferred from simultaneous recipe grants at match initialization, approximately one-second precision."
+  }
 }

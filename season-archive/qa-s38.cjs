@@ -10,15 +10,18 @@ eval(harness+`
   for(const width of [390,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});
    const state=await evaluate("(()=>{document.querySelector('#season-38').scrollIntoView();const s=window.UHC_DATA.find(s=>s.id===38),card=document.querySelector('#season-38');return {rows:card.querySelectorAll('tbody tr').length,text:card.textContent,width:document.documentElement.scrollWidth,view:innerWidth,broken:[...card.querySelectorAll('img')].filter(i=>!i.complete||!i.naturalWidth).length,seconds:s.seconds,winner:s.winnerColor};})()");
-   assert.equal(state.rows,25);assert.equal(state.seconds,2091);assert.equal(state.winner,'Turquoise');
+   assert.equal(state.rows,25);assert.equal(state.seconds,3606);assert.equal(state.winner,'Turquoise');
    const dragon=await evaluate("(()=>{const row=document.querySelector('#season-38 [data-boss-death=ender-dragon]');return {text:row?.textContent,index:[...row.parentElement.children].indexOf(row),killer:row.querySelector('a')?.getAttribute('href')};})()");
-   assert(dragon.text.includes('Ender Dragon')&&dragon.text.includes('was slain by Nickitar')&&dragon.text.includes('0:34:51'));
+   assert(dragon.text.includes('Ender Dragon')&&dragon.text.includes('was slain by Nickitar')&&dragon.text.includes('1:00:06'));
    assert.equal(dragon.index,2);assert.equal(dragon.killer,'#player-Nickitar');
-   assert(!state.text.includes('Winner:'));assert(state.text.includes('0:34:51'));assert(state.width<=state.view+1);
+   assert(!state.text.includes('Winner:'));assert(state.text.includes('1:00:06'));assert(state.width<=state.view+1);
    const order=await evaluate("[...document.querySelectorAll('#season-38 tbody tr .player-cell .player-name')].map(button=>button.textContent)");
    assert.deepEqual(order.slice(-3),['Nickitar','OyGod','Uncomfy_']);
    assert.deepEqual(order.slice(0,2),['LightningMaster9','Caenum_']);
    assert.equal(state.broken,0);
+   const heartStyles=await evaluate("[...document.querySelectorAll('#season-38 tbody tr')].filter(row=>row.querySelector('.season-survivor-hearts')).map(row=>{const hearts=row.querySelector('.season-survivor-hearts');return {name:row.querySelector('.player-name').textContent,filter:getComputedStyle(hearts).filter,label:hearts.getAttribute('aria-label')};})");
+   assert.equal(heartStyles.length,22);
+   for(const hearts of heartStyles){const winner=['Nickitar','OyGod','Uncomfy_'].includes(hearts.name);assert.equal(hearts.filter,winner?'none':'grayscale(1)');if(!winner)assert(hearts.label.includes('survived without a win'));}
    assert(await evaluate("['ButterToastfish','Pontoonman31'].every(name=>{const button=[...document.querySelectorAll('#season-38 .player-name')].find(b=>b.textContent===name);return button&&!button.closest('.player-cell').querySelector('img[alt=Debut]');})"));
    assert(state.text.includes('Brookings Gang'));
    assert.equal(await evaluate("document.querySelectorAll('#season-38 img[alt=Ironman]').length"),4);

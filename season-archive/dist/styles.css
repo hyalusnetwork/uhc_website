@@ -4,4 +4,5 @@
 
 .season-survivor-hearts{display:inline-flex;gap:1px;align-items:center;vertical-align:middle;white-space:nowrap}
 .season-survivor-hearts img{flex:none;image-rendering:pixelated}
+.season-survivor-hearts--nonwinner{filter:grayscale(1)}
 .season-survivor-hearts img:not(.season-empty-heart){background:var(--heart-container) center/100% 100% no-repeat}
