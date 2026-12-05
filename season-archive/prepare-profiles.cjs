@@ -35,6 +35,13 @@ for(const [canonical,alias] of [['Pontoonman31','pontoonman'],['ButterToastfish'
  else if(!String(cell.value).split(/[,\s]+/).includes(alias))cell.value+=', '+alias;
 }
 const output=buildProfiles(window.UHC_DATA,bios,specials);
+// Season badges use the same confirmed identities as profiles and statistics.
+const debutSeasons=new Map(output.allPlayers.map(player=>[player.name,Math.min(...player.history.map(game=>game.season))]));
+for(const season of window.UHC_DATA)for(const player of season.players){
+ const canonical=output.identities[player.name.toLowerCase()]||player.name;
+ player.debut=debutSeasons.get(canonical)===season.id;
+}
+fs.writeFileSync('dist/data.js','window.UHC_DATA = '+JSON.stringify(window.UHC_DATA)+';\n');
 const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(read);
 for(const report of modernReports)for(const [name,record] of Object.entries(report.players)){
  const person=output.allPlayers.find(p=>(output.identities[name.toLowerCase()]||name)===p.name);

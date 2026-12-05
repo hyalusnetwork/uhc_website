@@ -13,6 +13,7 @@ eval(harness+`
    assert.equal(state.rows,24);assert.equal(state.seconds,2091);assert.equal(state.winner,'Turquoise');
    assert(state.text.includes('Winner: Turquoise'));assert(state.text.includes('0:34:51'));assert(state.width<=state.view+1);
    assert.equal(state.broken,0);
+   assert(await evaluate("['ButterToastfish','Pontoonman31'].every(name=>{const button=[...document.querySelectorAll('#season-38 .player-name')].find(b=>b.textContent===name);return button&&!button.closest('.player-cell').querySelector('img[alt=Debut]');})"));
    assert(state.text.includes('Brookings Gang'));
    assert.equal(await evaluate("document.querySelectorAll('#season-38 img[alt=Ironman]').length"),4);
    await evaluate("document.querySelector('#season-38').scrollIntoView({behavior:'instant',block:'start'})");await pause(250);
