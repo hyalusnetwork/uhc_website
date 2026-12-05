@@ -13,7 +13,7 @@ function buildStats(seasons,data){
  add('first-blood','First Blood',[['Season','season'],['Victim','player'],['Killer','player'],['Death Time']],seasonRows(s=>edge(s,true).map(p=>[s.id,names(p.name),names(p.result),time(p.seconds)])));
  add('top-killer','Top Killer',[['Season','season'],['Top Killer(s)','players'],['Kills','number']],seasonRows(s=>{const ps=players.map(p=>({name:p.name,kills:p.history.find(h=>h.season===s.id)?.kills||0}));const max=Math.max(...ps.map(p=>p.kills));return [[s.id,max?ps.filter(p=>p.kills===max).map(p=>p.name):[],max]]}));
  add('final-boss','Final Boss',[['Season','season'],['Final Boss','player'],['Death Message'],['Killer','player'],['Death Time']],seasonRows(s=>edge(s,true,true).map(p=>[s.id,names(p.name),p.death,names(p.result),time(p.seconds)])));
- add('ironman','Ironman',[['Season','season'],['Player Name','players'],['Players Beat Out','number']],seasonRows(s=>[[s.id,s.players.filter(p=>!/^Disqualif/i.test(p.type||'')&&p.achievement==='Ironman').map(p=>names(p.name)),s.players.length-1]]));
+ add('ironman','Ironman',[['Season','season'],['Player Name','players'],['Players Beat Out','number']],seasonRows(s=>{const ironmen=s.players.filter(p=>!/^Disqualif/i.test(p.type||'')&&p.achievement==='Ironman');return [[s.id,ironmen.map(p=>names(p.name)),s.players.length-Math.max(1,ironmen.length)]];}));
  const rank=(field)=>players.filter(p=>p[field]>0).sort((a,b)=>b[field]-a[field]||a.name.localeCompare(b.name)).map(p=>[p.name,p[field]]);
  add('wins','All-Time Wins',[['Player Name','player'],['Wins','number']],rank('wins'));
  const pve={};seasons.forEach(s=>s.players.filter(p=>p.type==='PVE').forEach(p=>{const result=p.result||'Not recorded';pve[result]=(pve[result]||0)+1}));

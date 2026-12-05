@@ -10,14 +10,23 @@ assert.equal(season.players.filter(p=>p.type).length,2);
 assert.deepEqual(Array.from(season.players.filter(p=>p.type),p=>p.name).sort(),['Caenum_','LightningMaster9']);
 assert(season.players.every(p=>!p.seconds||p.seconds<=season.seconds));
 assert.equal(season.players.find(p=>p.name==='Pontoonman31').achievement,'First Damage');
-assert(!season.players.some(p=>p.achievement==='Ironman'));
+const ironmen=['ButterDuckys','Enzo_','Happy_Guy555','toastiertooth88'];
+assert.deepEqual(Array.from(season.players.filter(p=>p.achievement==='Ironman'),p=>p.name).sort(),ironmen.slice().sort());
+for(const name of ironmen){
+ const player=profiles.profiles.find(p=>p.name===(profiles.identities[name.toLowerCase()]||name));
+ if(!player){assert(window.UHC_STATS.tables.find(t=>t.id==='ironmen').rows.some(row=>row[0]===name&&row[1]>0));continue;}
+ assert(player.history.find(game=>game.season===38).iron);
+ assert(player.trophies.some(t=>t.key==='ironman'&&t.events.some(event=>event.season===38)));
+ assert(!player.trophies.some(t=>t.key==='perfect-ironman'&&t.events.some(event=>event.season===38)));
+}
 assert.equal(season.crown.name,'ButterDuckys');assert.equal(season.crown.acquired,false);
+assert(season.players.filter(p=>p.color==='Purple').every(p=>p.team==='Brookings Gang'));
 const winner=profiles.winnerSources.find(s=>s.season===38);
 assert.deepEqual(Array.from(winner.teams),['color:Turquoise']);assert.match(winner.method,/Recorded result/);
 const wins=window.UHC_STATS.tables.find(t=>t.id==='winners').rows.filter(r=>r[0]===38);
 assert.equal(wins.length,1);assert.equal(wins[0][1],'Turquoise');
 for(const person of profiles.profiles){
- assert(!person.trophies.some(t=>t.key==='major-miner'&&t.events.some(event=>event.season===38)));
+ if(person.name==='coleam')assert(person.trophies.some(t=>t.key==='major-miner'&&t.events.some(event=>event.season===38)));
  const game=person.history.find(g=>g.season===38);if(!game)continue;
  const source=season.players.find(p=>p.name===game.recordedName);
  assert.equal(game.win,source.color==='Turquoise');assert.equal(game.kills,0);assert.equal(game.teamKills,0);
@@ -37,7 +46,7 @@ const modern=window.UHC_PLAYER_RANKINGS.combinedGrades.modes.modern;
 assert.equal(modern.players.find(p=>p.name==='Nickitar').results.endCrystals.total,7);
 assert.equal(modern.players.find(p=>p.name==='Nickitar').results.blazeKills.total,2);
 assert.equal(modern.players.find(p=>p.name==='Dholepack').results.blazeKills.total,5);
-assert.equal(season.players.find(p=>p.name==='Arboly').metrics[0],null);
+assert.equal(season.players.find(p=>p.name==='Arboly').metrics[0],38);
 assert.equal(season.players.find(p=>p.name==='LightningMaster9').metrics[1],6);
 // A recorded dragon winner must override survivors from several teams.
 const {buildProfiles}=require('./profile-engine.cjs');
@@ -46,4 +55,8 @@ const result=buildProfiles([fixture],[],[]);
 assert.equal(result.allPlayers.find(p=>p.name==='A').history[0].win,false);
 assert.equal(result.allPlayers.find(p=>p.name==='B').history[0].win,true);
 assert.throws(()=>buildProfiles([{...fixture,winnerColor:'Missing'}],[],[]),/absent/);
+const perfect=buildProfiles([fixture],[],[{season:100,stat:'Perfect Ironman',name:'A'},{season:100,stat:'Perfect Ironman',name:'B'}]);
+assert(!perfect.allPlayers.find(p=>p.name==='A').trophies.some(t=>t.key==='perfect-ironman'));
+assert(perfect.allPlayers.find(p=>p.name==='B').trophies.some(t=>t.key==='perfect-ironman'));
+for(const player of profiles.profiles)for(const event of player.trophies.find(t=>t.key==='perfect-ironman')?.events||[])assert(player.history.find(game=>game.season===event.season).win);
 console.log('Passed S38 victory cutoff, deaths, survivors, Crown, First Damage, aliases, objective counts, unknown mining, damage reconciliation, and explicit winner precedence.');

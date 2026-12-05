@@ -162,7 +162,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 12,
+        "copper": 1,
+        "iron": 44,
+        "lapis": 17,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Pontoonman31": {
       "color": "Navy",
@@ -276,7 +286,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 40,
+        "copper": 3,
+        "iron": 43,
+        "lapis": 2,
+        "redstone": 4,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Caenum_": {
       "color": "Navy",
@@ -381,7 +401,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 16,
+        "copper": 2,
+        "iron": 8,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Lukeyvonswaggel": {
       "color": "Navy",
@@ -486,7 +516,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 43,
+        "copper": 21,
+        "iron": 59,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "skarnerlover69": {
       "color": "Navy",
@@ -624,7 +664,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 33,
+        "copper": 5,
+        "iron": 90,
+        "lapis": 3,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Nickitar": {
       "color": "Red",
@@ -634,8 +684,8 @@
       "result": null,
       "seconds": null,
       "metrics": [
-        null,
-        null,
+        56,
+        145,
         2,
         16,
         0,
@@ -950,7 +1000,17 @@
         "Leaping": 1,
         "Swiftness": 1
       },
-      "finalHearts": 1.0
+      "finalHearts": 1.0,
+      "otherOres": {
+        "coal": 26,
+        "copper": 0,
+        "iron": 119,
+        "lapis": 32,
+        "redstone": 12,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "ButterToastfish": {
       "color": "Red",
@@ -1116,7 +1176,17 @@
       "potions": {
         "Water Breathing": 1
       },
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 4,
+        "copper": 0,
+        "iron": 19,
+        "lapis": 11,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Enzo_": {
       "color": "Red",
@@ -1272,7 +1342,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 15,
+        "copper": 2,
+        "iron": 71,
+        "lapis": 12,
+        "redstone": 21,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Misrok": {
       "color": "Red",
@@ -1282,8 +1362,8 @@
       "result": null,
       "seconds": null,
       "metrics": [
-        null,
-        null,
+        22,
+        28,
         0,
         8,
         0,
@@ -1496,7 +1576,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 9.5
+      "finalHearts": 9.5,
+      "otherOres": {
+        "coal": 58,
+        "copper": 0,
+        "iron": 90,
+        "lapis": 15,
+        "redstone": 34,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "THEEXV": {
       "color": "Red",
@@ -1506,8 +1596,8 @@
       "result": null,
       "seconds": null,
       "metrics": [
-        null,
-        null,
+        20,
+        25,
         0,
         2,
         0,
@@ -1625,7 +1715,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 9.5
+      "finalHearts": 9.5,
+      "otherOres": {
+        "coal": 23,
+        "copper": 0,
+        "iron": 56,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "wolf401ofCA": {
       "color": null,
@@ -1689,7 +1789,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 78,
+        "copper": 0,
+        "iron": 61,
+        "lapis": 11,
+        "redstone": 9,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "OyGod": {
       "color": "Pink",
@@ -1824,7 +1934,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 26,
+        "copper": 1,
+        "iron": 55,
+        "lapis": 5,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "toastiertooth88": {
       "color": "Pink",
@@ -1961,7 +2081,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 60,
+        "copper": 0,
+        "iron": 46,
+        "lapis": 4,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Karova": {
       "color": "Pink",
@@ -2059,7 +2189,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 63,
+        "copper": 0,
+        "iron": 75,
+        "lapis": 7,
+        "redstone": 28,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "AdaTheLynn": {
       "color": "Pink",
@@ -2114,7 +2254,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 21,
+        "copper": 0,
+        "iron": 40,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "coleam": {
       "color": "Pink",
@@ -2244,7 +2394,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 44,
+        "copper": 0,
+        "iron": 95,
+        "lapis": 12,
+        "redstone": 32,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Uncomfy_": {
       "color": "Orange",
@@ -2254,8 +2414,8 @@
       "result": "Nickitar",
       "seconds": 4922,
       "metrics": [
-        null,
-        null,
+        36,
+        72,
         0,
         7,
         0,
@@ -2367,7 +2527,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 13,
+        "copper": 3,
+        "iron": 53,
+        "lapis": 9,
+        "redstone": 21,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Arboly": {
       "color": "Orange",
@@ -2463,7 +2633,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 14,
+        "copper": 0,
+        "iron": 47,
+        "lapis": 2,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Happy_Guy555": {
       "color": "Orange",
@@ -2578,7 +2758,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 50,
+        "copper": 0,
+        "iron": 44,
+        "lapis": 10,
+        "redstone": 4,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Dholepack": {
       "color": "Orange",
@@ -2669,7 +2859,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 11,
+        "copper": 0,
+        "iron": 47,
+        "lapis": 11,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "KingPipPap": {
       "color": "Orange",
@@ -2767,7 +2967,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 28,
+        "copper": 0,
+        "iron": 0,
+        "lapis": 11,
+        "redstone": 16,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     }
   },
   "objectives": {
@@ -2778,7 +2988,7 @@
   "notes": [
     "Results stop at Uncomfy_'s first death, the confirmed official end. Later play is excluded.",
     "AdaTheLynn disconnected; the exit time is not recorded. wolf401ofCA remained a roamer.",
-    "Mining counters for players still active at the last world save are unavailable at match end. Team names were not recorded."
+    "Mining uses the saved ore totals. Team names were not recorded."
   ],
   "source": {
     "archive": "b3c4b3c5-3cf4-45f9-be1e-decdf6ccc016.zip",
@@ -2793,6 +3003,8 @@
       "wolf401ofCA remained a roamer",
       "Played December 4, 2026",
       "Toastfish renamed ButterToastfish; pontoonman renamed Pontoonman31, also in S38"
-    ]
-  }
+    ],
+    "miningPolicy": "Use the saved ore totals, following the user clarification that there was no believed postgame mining. S39 snapshot timing remains documented."
+  },
+  "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks."
 }

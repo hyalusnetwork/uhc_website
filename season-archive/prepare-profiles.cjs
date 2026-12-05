@@ -41,6 +41,7 @@ for(const report of modernReports)for(const [name,record] of Object.entries(repo
  const game=person?.history.find(h=>h.season===report.season);
  if(!game)throw Error('Modern report player missing: S'+report.season+' '+name);
  game.damage=record.damage;
+ if(record.otherOres)game.otherOres=record.otherOres;
  if(Object.keys(record.potions||{}).length)game.potionBreakdown=record.potions;
 }
 const damage=read('season-37-damage.json');

@@ -49,7 +49,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 10.0
+      "finalHearts": 10,
+      "otherOres": {
+        "coal": 8,
+        "copper": 0,
+        "iron": 0,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Arboly": {
       "color": "Yellow",
@@ -57,8 +67,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        38,
+        44,
         0,
         2,
         0,
@@ -76,7 +86,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -88,7 +98,7 @@
             {
               "name": "Falling",
               "red": 6.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -98,11 +108,21 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 4.0,
+        "regained": 4,
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 7.5
+      "finalHearts": 7.5,
+      "otherOres": {
+        "coal": 23,
+        "copper": 3,
+        "iron": 45,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Pontoonman31": {
       "color": "Yellow",
@@ -110,8 +130,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        11,
+        26,
         0,
         0,
         0,
@@ -121,7 +141,7 @@
         "red": {
           "dealt": 0,
           "taken": 0,
-          "pve": 1.0,
+          "pve": 1,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -129,7 +149,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -140,8 +160,8 @@
           "pve": [
             {
               "name": "Sweet Berry Bush",
-              "red": 1.0,
-              "yellow": 0.0,
+              "red": 1,
+              "yellow": 0,
               "sources": [
                 "sweet_berry_bush"
               ]
@@ -155,7 +175,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 9.0
+      "finalHearts": 9,
+      "otherOres": {
+        "coal": 94,
+        "copper": 0,
+        "iron": 70,
+        "lapis": 22,
+        "redstone": 1,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "wolf401ofCA": {
       "color": "Yellow",
@@ -163,8 +193,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        8,
+        22,
         0,
         0,
         0,
@@ -182,7 +212,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -194,7 +224,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -208,7 +238,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 9.5
+      "finalHearts": 9.5,
+      "otherOres": {
+        "coal": 66,
+        "copper": 0,
+        "iron": 49,
+        "lapis": 28,
+        "redstone": 7,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Enzo_": {
       "color": "Navy",
@@ -217,7 +257,7 @@
       "result": null,
       "metrics": [
         0,
-        null,
+        12,
         0,
         0,
         0,
@@ -252,7 +292,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 10.0
+      "finalHearts": 10,
+      "otherOres": {
+        "coal": 20,
+        "copper": 2,
+        "iron": 60,
+        "lapis": 3,
+        "redstone": 17,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "HunterB4ll": {
       "color": "Navy",
@@ -260,8 +310,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        7,
+        44,
         0,
         2,
         0,
@@ -291,7 +341,7 @@
             {
               "name": "Falling",
               "red": 6.2000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -315,14 +365,14 @@
             {
               "name": "Zombie",
               "red": 0.6625004,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
             },
             {
               "name": "Silverfish",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.29000002,
               "sources": [
                 "mob_attack"
@@ -333,11 +383,21 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 4.0,
+        "regained": 4,
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 5.0
+      "finalHearts": 5,
+      "otherOres": {
+        "coal": 41,
+        "copper": 1,
+        "iron": 41,
+        "lapis": 0,
+        "redstone": 2,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Misrok": {
       "color": "Navy",
@@ -345,8 +405,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        30,
+        53,
         0,
         0,
         0,
@@ -364,7 +424,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -376,7 +436,7 @@
             {
               "name": "Falling",
               "red": 1.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -384,7 +444,7 @@
             {
               "name": "Spider",
               "red": 0.35200025,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -398,7 +458,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 8.5
+      "finalHearts": 8.5,
+      "otherOres": {
+        "coal": 20,
+        "copper": 3,
+        "iron": 73,
+        "lapis": 35,
+        "redstone": 42,
+        "emerald": 1,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "THEEXV": {
       "color": "Navy",
@@ -406,8 +476,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        9,
+        23,
         0,
         0,
         0,
@@ -425,7 +495,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -437,7 +507,7 @@
             {
               "name": "Skeleton",
               "red": 1.77249905,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -451,7 +521,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 8.5
+      "finalHearts": 8.5,
+      "otherOres": {
+        "coal": 67,
+        "copper": 0,
+        "iron": 48,
+        "lapis": 0,
+        "redstone": 16,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Nickitar": {
       "color": "Turquoise",
@@ -459,8 +539,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        10,
+        46,
         0,
         1,
         0,
@@ -478,7 +558,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -490,7 +570,7 @@
             {
               "name": "Ender Dragon",
               "red": 6.3360004,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -498,7 +578,7 @@
             {
               "name": "Falling",
               "red": 1.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -506,7 +586,7 @@
             {
               "name": "Skeleton",
               "red": 0.612,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -516,11 +596,21 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 2.0,
+        "regained": 2,
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 4.0
+      "finalHearts": 4,
+      "otherOres": {
+        "coal": 19,
+        "copper": 0,
+        "iron": 65,
+        "lapis": 12,
+        "redstone": 33,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "OyGod": {
       "color": "Turquoise",
@@ -529,7 +619,7 @@
       "result": null,
       "metrics": [
         0,
-        null,
+        22,
         0,
         1,
         0,
@@ -547,7 +637,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -559,7 +649,7 @@
             {
               "name": "Enderman",
               "red": 7.6860005000000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -573,7 +663,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 4.5
+      "finalHearts": 4.5,
+      "otherOres": {
+        "coal": 31,
+        "copper": 0,
+        "iron": 42,
+        "lapis": 10,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Uncomfy_": {
       "color": "Turquoise",
@@ -600,7 +700,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -612,7 +712,7 @@
             {
               "name": "Skeleton",
               "red": 4.66200035,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -620,7 +720,7 @@
             {
               "name": "Enderman",
               "red": 2.8182,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -628,7 +728,7 @@
             {
               "name": "Spider",
               "red": 1.9200001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -636,7 +736,7 @@
             {
               "name": "Ender Dragon",
               "red": 1.815,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -644,7 +744,7 @@
             {
               "name": "Zombie",
               "red": 1.2125001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -658,7 +758,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 4.0
+      "finalHearts": 4,
+      "otherOres": {
+        "coal": 0,
+        "copper": 5,
+        "iron": 2,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Caenum_": {
       "color": "Turquoise",
@@ -685,7 +795,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -697,7 +807,7 @@
             {
               "name": "Creeper",
               "red": 7.5906885,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_explosion"
               ]
@@ -705,7 +815,7 @@
             {
               "name": "Enderman",
               "red": 5.969311,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -713,7 +823,7 @@
             {
               "name": "Falling",
               "red": 0.44000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -723,11 +833,21 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 4.0,
+        "regained": 4,
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 35,
+        "copper": 0,
+        "iron": 17,
+        "lapis": 2,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Sllipp": {
       "color": "Purple",
@@ -735,8 +855,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        15,
+        22,
         0,
         0,
         0,
@@ -754,7 +874,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -766,7 +886,7 @@
             {
               "name": "Creeper",
               "red": 1.23919294,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_explosion"
               ]
@@ -774,7 +894,7 @@
             {
               "name": "Zombie",
               "red": 0.5625,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -782,7 +902,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -796,7 +916,18 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 8.0
+      "finalHearts": 8,
+      "otherOres": {
+        "coal": 59,
+        "copper": 30,
+        "iron": 26,
+        "lapis": 1,
+        "redstone": 1,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      },
+      "team": "Brookings Gang"
     },
     "ButterToastfish": {
       "color": "Purple",
@@ -804,8 +935,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        10,
+        41,
         0,
         1,
         0,
@@ -823,7 +954,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 2.0,
+          "pve": 2,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -843,7 +974,7 @@
             {
               "name": "Creeper",
               "red": 1.26729395,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_explosion"
               ]
@@ -865,7 +996,18 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 10.0
+      "finalHearts": 10,
+      "otherOres": {
+        "coal": 20,
+        "copper": 4,
+        "iron": 84,
+        "lapis": 17,
+        "redstone": 6,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      },
+      "team": "Brookings Gang"
     },
     "Happy_Guy555": {
       "color": "Purple",
@@ -873,8 +1015,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        8,
+        10,
         0,
         0,
         0,
@@ -909,7 +1051,18 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 10.0
+      "finalHearts": 10,
+      "otherOres": {
+        "coal": 24,
+        "copper": 19,
+        "iron": 14,
+        "lapis": 0,
+        "redstone": 20,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      },
+      "team": "Brookings Gang"
     },
     "KingPipPap": {
       "color": "Purple",
@@ -917,8 +1070,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        12,
+        22,
         0,
         0,
         0,
@@ -936,7 +1089,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -948,7 +1101,7 @@
             {
               "name": "Skeleton",
               "red": 3.55968,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -956,7 +1109,7 @@
             {
               "name": "Spider",
               "red": 0.7027197,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -964,7 +1117,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -978,7 +1131,18 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 5.5
+      "finalHearts": 5.5,
+      "otherOres": {
+        "coal": 13,
+        "copper": 37,
+        "iron": 63,
+        "lapis": 1,
+        "redstone": 16,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      },
+      "team": "Brookings Gang"
     },
     "Karova": {
       "color": "Maroon",
@@ -986,8 +1150,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        5,
+        48,
         0,
         0,
         0,
@@ -997,7 +1161,7 @@
         "red": {
           "dealt": 0,
           "taken": 0,
-          "pve": 1.0,
+          "pve": 1,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1005,7 +1169,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1016,8 +1180,8 @@
           "pve": [
             {
               "name": "magic",
-              "red": 1.0,
-              "yellow": 0.0,
+              "red": 1,
+              "yellow": 0,
               "sources": [
                 "magic"
               ]
@@ -1031,7 +1195,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 9.0
+      "finalHearts": 9,
+      "otherOres": {
+        "coal": 14,
+        "copper": 6,
+        "iron": 61,
+        "lapis": 5,
+        "redstone": 5,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "AdaTheLynn": {
       "color": "Maroon",
@@ -1039,7 +1213,7 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
+        11,
         0,
         0,
         0,
@@ -1058,7 +1232,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1070,7 +1244,7 @@
             {
               "name": "stalagmite",
               "red": 0.9200001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "stalagmite"
               ]
@@ -1078,7 +1252,7 @@
             {
               "name": "Zombie",
               "red": 0.7475004,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1086,7 +1260,7 @@
             {
               "name": "Falling",
               "red": 0.46000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1100,7 +1274,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 8.0
+      "finalHearts": 8,
+      "otherOres": {
+        "coal": 19,
+        "copper": 0,
+        "iron": 45,
+        "lapis": 4,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "LightningMaster9": {
       "color": "Maroon",
@@ -1119,7 +1303,7 @@
         "red": {
           "dealt": 0,
           "taken": 0,
-          "pve": 10.0,
+          "pve": 10,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1127,7 +1311,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1139,15 +1323,15 @@
             {
               "name": "Falling",
               "red": 5.25,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
             },
             {
               "name": "Drowning",
-              "red": 3.0,
-              "yellow": 0.0,
+              "red": 3,
+              "yellow": 0,
               "sources": [
                 "drown"
               ]
@@ -1155,7 +1339,7 @@
             {
               "name": "Zombie",
               "red": 1.6875,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1163,7 +1347,7 @@
             {
               "name": "Suffocation",
               "red": 0.0625,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "in_wall"
               ]
@@ -1177,7 +1361,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": null
+      "finalHearts": null,
+      "otherOres": {
+        "coal": 9,
+        "copper": 0,
+        "iron": 33,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "skarnerlover69": {
       "color": "Maroon",
@@ -1204,7 +1398,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1215,8 +1409,8 @@
           "pve": [
             {
               "name": "Falling",
-              "red": 5.0,
-              "yellow": 0.0,
+              "red": 5,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1224,7 +1418,7 @@
             {
               "name": "Skeleton",
               "red": 1.224,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1232,7 +1426,7 @@
             {
               "name": "Zombie",
               "red": 0.8125,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1246,7 +1440,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 3.0
+      "finalHearts": 3,
+      "otherOres": {
+        "coal": 30,
+        "copper": 14,
+        "iron": 19,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "toastiertooth88": {
       "color": "Orange",
@@ -1255,7 +1459,7 @@
       "result": null,
       "metrics": [
         0,
-        null,
+        2,
         1,
         0,
         0,
@@ -1292,7 +1496,17 @@
       "potions": {
         "Swiftness": 1
       },
-      "finalHearts": 10.0
+      "finalHearts": 10,
+      "otherOres": {
+        "coal": 10,
+        "copper": 0,
+        "iron": 9,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Dholepack": {
       "color": "Orange",
@@ -1301,7 +1515,7 @@
       "result": null,
       "metrics": [
         0,
-        0,
+        61,
         4,
         0,
         0,
@@ -1319,7 +1533,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1331,7 +1545,7 @@
             {
               "name": "Spider",
               "red": 0.57960035,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1339,7 +1553,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1347,7 +1561,7 @@
             {
               "name": "Suffocation",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "in_wall"
               ]
@@ -1355,7 +1569,7 @@
             {
               "name": "Skeleton",
               "red": 0.39000035,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1372,7 +1586,17 @@
         "Mundane": 3,
         "Swiftness": 1
       },
-      "finalHearts": 8.5
+      "finalHearts": 8.5,
+      "otherOres": {
+        "coal": 9,
+        "copper": 0,
+        "iron": 35,
+        "lapis": 10,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "Lukeyvonswaggel": {
       "color": "Orange",
@@ -1399,7 +1623,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1411,7 +1635,7 @@
             {
               "name": "Skeleton",
               "red": 0.69000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1419,7 +1643,7 @@
             {
               "name": "Zombie",
               "red": 0.5625,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1427,7 +1651,7 @@
             {
               "name": "stalagmite",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "stalagmite"
               ]
@@ -1435,7 +1659,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1451,7 +1675,17 @@
       "potions": {
         "Swiftness": 1
       },
-      "finalHearts": 8.0
+      "finalHearts": 8,
+      "otherOres": {
+        "coal": 84,
+        "copper": 6,
+        "iron": 83,
+        "lapis": 0,
+        "redstone": 0,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     },
     "coleam": {
       "color": "Orange",
@@ -1459,8 +1693,8 @@
       "seconds": null,
       "result": null,
       "metrics": [
-        null,
-        null,
+        27,
+        85,
         0,
         0,
         0,
@@ -1478,7 +1712,7 @@
         "yellow": {
           "dealt": 0,
           "taken": 0,
-          "pve": 0.0,
+          "pve": 0,
           "pvpEnvironment": 0,
           "friendlyDealt": 0,
           "friendlyTaken": 0
@@ -1490,7 +1724,7 @@
             {
               "name": "Skeleton",
               "red": 1.10999968,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1498,7 +1732,7 @@
             {
               "name": "stalagmite",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "stalagmite"
               ]
@@ -1512,7 +1746,17 @@
         "regainedLowerBound": false
       },
       "potions": {},
-      "finalHearts": 8.5
+      "finalHearts": 8.5,
+      "otherOres": {
+        "coal": 42,
+        "copper": 2,
+        "iron": 58,
+        "lapis": 16,
+        "redstone": 70,
+        "emerald": 0,
+        "nether_quartz": 0,
+        "ancient_debris": 0
+      }
     }
   },
   "objectives": {
@@ -1648,10 +1892,25 @@
     "thirdSessionElapsedOffset": 9990,
     "notes": [
       "Results stop at the recorded dragon victory, as requested. Pregame arena and post-victory actions are excluded.",
-      "Three players remained Ironman-eligible at victory. No single Ironman award was recorded.",
-      "Nonzero mining counters for players alive at victory cannot be separated from later mining and remain unavailable. Verified zero counts and the two pre-victory deaths retain their mining counts.",
-      "Team names are not recorded in the supplied save. Team colors identify the six rosters.",
+      "Four finishers had zero recorded regular or absorption damage and receive Ironman: ButterDuckys, Enzo_, Happy_Guy555 and toastiertooth88. None won, so none receives Perfect Ironman.",
+      "Purple Team is Brookings Gang (user-confirmed). Other team names are not recorded.",
       "Health, item consumption, pearls, blaze kills, dragon damage, and crystal destruction are bounded by the victory event."
-    ]
+    ],
+    "miningReconciliation": "Dholepack lifetime statistics include five extra diamond and five extra iron ores absent from the reset match counters. The match counters take precedence for those ores.",
+    "miningPolicy": "Use the saved ore totals, following the user clarification that there was no believed postgame mining. S39 snapshot timing remains documented."
+  },
+  "ironmen": [
+    "ButterDuckys",
+    "Enzo_",
+    "Happy_Guy555",
+    "toastiertooth88"
+  ],
+  "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks.",
+  "notes": [
+    "Results stop at the recorded dragon victory. Later combat is excluded.",
+    "Mining uses the saved ore totals. Purple Team was Brookings Gang; the other team names are not recorded."
+  ],
+  "teamNames": {
+    "Purple": "Brookings Gang"
   }
 }

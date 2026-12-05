@@ -27,14 +27,14 @@ for(const person of profiles.profiles){
  assert.equal(game.win,record.color==='Red');
  if(record.name==='Nickitar')assert.equal(game.kills,7);
  if(record.type)assert.equal(record.finalHearts,undefined);else assert(record.finalHearts>0);
- assert(!person.trophies.some(t=>t.key==='major-miner'&&t.events.some(e=>e.season===39)));
+ if(person.name==='coleam')assert(person.trophies.some(t=>t.key==='major-miner'&&t.events.some(e=>e.season===39)));
 }
 for(const part of ['red','yellow']){
  const sum=field=>Object.values(report.players).reduce((n,p)=>n+p.damage[part][field],0);
  assert(Math.abs(sum('dealt')-sum('taken'))<1e-8);assert(Math.abs(sum('friendlyDealt')-sum('friendlyTaken'))<1e-8);
  for(const player of Object.values(report.players))for(const field of Object.keys(player.damage[part]))assert(Math.abs(player.damage[part][field]-player.damage.breakdown[field].reduce((n,e)=>n+e[part],0))<1e-8);
 }
-assert(report.players.Nickitar.metrics[0]===null);assert(report.players.Caenum_.metrics[0]===0);
+assert(Number.isInteger(report.players.Nickitar.metrics[0]));assert(report.players.Caenum_.metrics[0]===0);
 assert(report.players.coleam.damage.breakdown.pvpEnvironment.some(entry=>entry.name==='Lava'&&entry.red>0));
 assert(window.UHC_PLAYER_RANKINGS.seasonGrades.seasons.includes(39));
 assert.deepEqual(Array.from(profiles.winnerSources.find(s=>s.season===39).teams),['color:Red']);

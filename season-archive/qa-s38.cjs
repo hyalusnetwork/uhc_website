@@ -13,13 +13,15 @@ eval(harness+`
    assert.equal(state.rows,24);assert.equal(state.seconds,2091);assert.equal(state.winner,'Turquoise');
    assert(state.text.includes('Winner: Turquoise'));assert(state.text.includes('0:34:51'));assert(state.width<=state.view+1);
    assert.equal(state.broken,0);
+   assert(state.text.includes('Brookings Gang'));
+   assert.equal(await evaluate("document.querySelectorAll('#season-38 img[alt=Ironman]').length"),4);
    await evaluate("document.querySelector('#season-38').scrollIntoView({behavior:'instant',block:'start'})");await pause(250);
    const png=await send('Page.captureScreenshot',{format:'png'});
    fs.writeFileSync('E:/Games/Minecraft/UHC/analysis/s38-import/site-'+(file.startsWith('dist')?'hosted':'offline')+'-'+width+'.png',Buffer.from(png.data,'base64'));
   }
   await evaluate("document.querySelector('#season-38 [data-season-menu=info]').click()");
   const info=await evaluate("document.querySelector('#season-menu-dialog').textContent");
-  assert(info.includes('Turquoise Team (Ender Dragon defeated)'));assert(info.includes('Later play is excluded'));
+  assert(info.includes('Turquoise Team (Ender Dragon defeated)'));assert(info.includes('Later combat is excluded'));
   await evaluate("document.querySelector('#season-menu-dialog').close()");
   console.log(file+': S38 desktop/mobile roster, winner, duration, images, overflow and information dialog passed.');
  }
