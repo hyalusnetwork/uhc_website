@@ -27,9 +27,12 @@ for(const person of profiles.profiles){
  }
  assert.equal(source.finalHearts??null,detail.finalHearts);
 }
-assert.equal(profiles.identities.pontoonman31,'pontoonman');
+assert.equal(profiles.identities.pontoonman31,'Pontoonman31');
+assert.equal(profiles.identities.pontoonman,'Pontoonman31');
+assert.equal(profiles.identities.toastfish,'ButterToastfish');
 assert.equal(profiles.identities.lukeyvonswaggel,'Lukeyvonswaggle');
-assert.deepEqual(Array.from(window.UHC_PLAYER_RANKINGS.seasonGrades.seasons),[37,38]);
+assert(window.UHC_PLAYER_RANKINGS.seasonGrades.seasons.includes(37));
+assert(window.UHC_PLAYER_RANKINGS.seasonGrades.seasons.includes(38));
 const modern=window.UHC_PLAYER_RANKINGS.combinedGrades.modes.modern;
 assert.equal(modern.players.find(p=>p.name==='Nickitar').results.endCrystals.total,7);
 assert.equal(modern.players.find(p=>p.name==='Nickitar').results.blazeKills.total,2);

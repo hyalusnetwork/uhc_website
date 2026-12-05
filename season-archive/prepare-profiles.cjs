@@ -27,7 +27,7 @@ const tulltullAliases=tulltull.cells.find(c=>String(c.value).startsWith('Formerl
 if(!tulltullAliases)tulltull.cells.push({value:'Formerly Known As: Nocturn2'});
 else if(!/\bNocturn2\b/i.test(tulltullAliases.value))tulltullAliases.value+=', Nocturn2';
 // These report names already map to the same historical players in the S37 import.
-for(const [canonical,alias] of [['pontoonman','Pontoonman31'],['Lukeyvonswaggle','Lukeyvonswaggel']]){
+for(const [canonical,alias] of [['Pontoonman31','pontoonman'],['ButterToastfish','Toastfish'],['Lukeyvonswaggle','Lukeyvonswaggel']]){
  let bio=bios.find(b=>b.name.toLowerCase()===canonical.toLowerCase());
  if(!bio){bio={name:canonical,cells:[]};bios.push(bio);}
  const cell=bio.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));

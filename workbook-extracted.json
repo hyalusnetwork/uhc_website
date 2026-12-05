@@ -47234,29 +47234,44 @@
         "row": "559",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A559",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Dholepack",
+            "cell": "B559",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C559",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by Nickitar",
             "cell": "D559",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E559",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.02560185185185185",
+            "cell": "F559",
+            "style": "19"
+          },
+          {
+            "value": "Orange",
+            "cell": "G559",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F559",
-            "style": "9"
+            "cell": "H559",
+            "style": "1"
           },
           {
             "value": null,
@@ -47269,34 +47284,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "K559",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "33",
             "cell": "L559",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M559",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "4",
             "cell": "N559",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O559",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P559",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47304,32 +47319,47 @@
         "row": "560",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A560",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Arboly",
+            "cell": "B560",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C560",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by Nickitar",
             "cell": "D560",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E560",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "0.03809027777777778",
             "cell": "F560",
-            "style": "9"
+            "style": "19"
+          },
+          {
+            "value": "Orange",
+            "cell": "G560",
+            "style": "1"
           },
           {
             "value": null,
+            "cell": "H560",
+            "style": "1"
+          },
+          {
+            "value": "First Damage",
             "cell": "I560",
             "style": "11"
           },
@@ -47339,34 +47369,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "4",
             "cell": "K560",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "12",
             "cell": "L560",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M560",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "N560",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O560",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P560",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47374,29 +47404,44 @@
         "row": "561",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A561",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "KingPipPap",
+            "cell": "B561",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C561",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by Enzo_",
             "cell": "D561",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Enzo_",
             "cell": "E561",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.03880787037037037",
+            "cell": "F561",
+            "style": "19"
+          },
+          {
+            "value": "Orange",
+            "cell": "G561",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F561",
-            "style": "9"
+            "cell": "H561",
+            "style": "1"
           },
           {
             "value": null,
@@ -47409,34 +47454,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "K561",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "10",
             "cell": "L561",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M561",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "1",
             "cell": "N561",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O561",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P561",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47444,29 +47489,44 @@
         "row": "562",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A562",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Happy_Guy555",
+            "cell": "B562",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C562",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by Misrok",
             "cell": "D562",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Misrok",
             "cell": "E562",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.03895833333333333",
+            "cell": "F562",
+            "style": "19"
+          },
+          {
+            "value": "Orange",
+            "cell": "G562",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F562",
-            "style": "9"
+            "cell": "H562",
+            "style": "1"
           },
           {
             "value": null,
@@ -47479,34 +47539,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "K562",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "24",
             "cell": "L562",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M562",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "1",
             "cell": "N562",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O562",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P562",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47514,29 +47574,44 @@
         "row": "563",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A563",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "wolf401ofCA",
+            "cell": "B563",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C563",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by Misrok",
             "cell": "D563",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Misrok",
             "cell": "E563",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.03947916666666667",
+            "cell": "F563",
+            "style": "19"
           },
           {
             "value": null,
-            "cell": "F563",
-            "style": "9"
+            "cell": "G563",
+            "style": "1"
+          },
+          {
+            "value": null,
+            "cell": "H563",
+            "style": "1"
           },
           {
             "value": null,
@@ -47549,34 +47624,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "17",
             "cell": "K563",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "21",
             "cell": "L563",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M563",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "N563",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O563",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P563",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47584,29 +47659,44 @@
         "row": "564",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A564",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Karova",
+            "cell": "B564",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C564",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by Nickitar",
             "cell": "D564",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E564",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.04673611111111111",
+            "cell": "F564",
+            "style": "19"
+          },
+          {
+            "value": "Pink",
+            "cell": "G564",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F564",
-            "style": "9"
+            "cell": "H564",
+            "style": "1"
           },
           {
             "value": null,
@@ -47619,34 +47709,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "30",
             "cell": "K564",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "132",
             "cell": "L564",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M564",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "4",
             "cell": "N564",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O564",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P564",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47654,29 +47744,44 @@
         "row": "565",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A565",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Enzo_",
+            "cell": "B565",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C565",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by OyGod",
             "cell": "D565",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "OyGod",
             "cell": "E565",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.047280092592592596",
+            "cell": "F565",
+            "style": "19"
+          },
+          {
+            "value": "Red",
+            "cell": "G565",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F565",
-            "style": "9"
+            "cell": "H565",
+            "style": "1"
           },
           {
             "value": null,
@@ -47689,34 +47794,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "K565",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "44",
             "cell": "L565",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M565",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "N565",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O565",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P565",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47724,29 +47829,44 @@
         "row": "566",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A566",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "toastiertooth88",
+            "cell": "B566",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C566",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by THEEXV",
             "cell": "D566",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "THEEXV",
             "cell": "E566",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.04743055555555555",
+            "cell": "F566",
+            "style": "19"
+          },
+          {
+            "value": "Pink",
+            "cell": "G566",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F566",
-            "style": "9"
+            "cell": "H566",
+            "style": "1"
           },
           {
             "value": null,
@@ -47759,34 +47879,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "1",
             "cell": "K566",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "48",
             "cell": "L566",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M566",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "9",
             "cell": "N566",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O566",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P566",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47794,29 +47914,44 @@
         "row": "567",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A567",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "coleam",
+            "cell": "B567",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C567",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "tried to swim in lava to escape Nickitar",
             "cell": "D567",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E567",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.047511574074074074",
+            "cell": "F567",
+            "style": "19"
+          },
+          {
+            "value": "Pink",
+            "cell": "G567",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F567",
-            "style": "9"
+            "cell": "H567",
+            "style": "1"
           },
           {
             "value": null,
@@ -47829,34 +47964,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "56",
             "cell": "K567",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "154",
             "cell": "L567",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M567",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "3",
             "cell": "N567",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O567",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P567",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47864,29 +47999,44 @@
         "row": "568",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A568",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "OyGod",
+            "cell": "B568",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C568",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by ButterToastfish",
             "cell": "D568",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "ButterToastfish",
             "cell": "E568",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.04756944444444444",
+            "cell": "F568",
+            "style": "19"
+          },
+          {
+            "value": "Pink",
+            "cell": "G568",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F568",
-            "style": "9"
+            "cell": "H568",
+            "style": "1"
           },
           {
             "value": null,
@@ -47899,34 +48049,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "3",
             "cell": "K568",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "47",
             "cell": "L568",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M568",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "4",
             "cell": "N568",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O568",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P568",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -47934,29 +48084,44 @@
         "row": "569",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A569",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Lukeyvonswaggel",
+            "cell": "B569",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C569",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by THEEXV",
             "cell": "D569",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "THEEXV",
             "cell": "E569",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.04859953703703704",
+            "cell": "F569",
+            "style": "19"
+          },
+          {
+            "value": "Navy",
+            "cell": "G569",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F569",
-            "style": "9"
+            "cell": "H569",
+            "style": "1"
           },
           {
             "value": null,
@@ -47969,34 +48134,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "K569",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "7",
             "cell": "L569",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M569",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "1",
             "cell": "N569",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O569",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P569",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48004,29 +48169,44 @@
         "row": "570",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A570",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Pontoonman31",
+            "cell": "B570",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C570",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was shot by Misrok",
             "cell": "D570",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Misrok",
             "cell": "E570",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.04878472222222222",
+            "cell": "F570",
+            "style": "19"
+          },
+          {
+            "value": "Navy",
+            "cell": "G570",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F570",
-            "style": "9"
+            "cell": "H570",
+            "style": "1"
           },
           {
             "value": null,
@@ -48039,34 +48219,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "21",
             "cell": "K570",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "17",
             "cell": "L570",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M570",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "1",
             "cell": "N570",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O570",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P570",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48074,29 +48254,44 @@
         "row": "571",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A571",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "skarnerlover69",
+            "cell": "B571",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C571",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by Nickitar",
             "cell": "D571",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E571",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.048969907407407406",
+            "cell": "F571",
+            "style": "19"
+          },
+          {
+            "value": "Navy",
+            "cell": "G571",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F571",
-            "style": "9"
+            "cell": "H571",
+            "style": "1"
           },
           {
             "value": null,
@@ -48109,34 +48304,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "3",
             "cell": "K571",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "18",
             "cell": "L571",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M571",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "N571",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O571",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P571",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48144,29 +48339,44 @@
         "row": "572",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A572",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "ButterDuckys",
+            "cell": "B572",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C572",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by Nickitar",
             "cell": "D572",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E572",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.04950231481481481",
+            "cell": "F572",
+            "style": "19"
+          },
+          {
+            "value": "Navy",
+            "cell": "G572",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F572",
-            "style": "9"
+            "cell": "H572",
+            "style": "1"
           },
           {
             "value": null,
@@ -48179,34 +48389,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "98",
             "cell": "K572",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "208",
             "cell": "L572",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M572",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "N572",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O572",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P572",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48214,32 +48424,47 @@
         "row": "573",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A573",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Caenum_",
+            "cell": "B573",
+            "style": "1"
+          },
+          {
+            "value": "PVE",
             "cell": "C573",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "left the confines of this world",
             "cell": "D573",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "World Border",
             "cell": "E573",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "0.05414351851851852",
             "cell": "F573",
-            "style": "9"
+            "style": "19"
+          },
+          {
+            "value": "Navy",
+            "cell": "G573",
+            "style": "1"
           },
           {
             "value": null,
+            "cell": "H573",
+            "style": "1"
+          },
+          {
+            "value": "Ironman",
             "cell": "I573",
             "style": "11"
           },
@@ -48249,34 +48474,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "K573",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "L573",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M573",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "N573",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O573",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P573",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48284,29 +48509,44 @@
         "row": "574",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A574",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "ButterToastfish",
+            "cell": "B574",
+            "style": "1"
+          },
+          {
+            "value": "PVE",
             "cell": "C574",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "left the confines of this world",
             "cell": "D574",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "World Border",
             "cell": "E574",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.054293981481481485",
+            "cell": "F574",
+            "style": "19"
+          },
+          {
+            "value": "Red",
+            "cell": "G574",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F574",
-            "style": "9"
+            "cell": "H574",
+            "style": "1"
           },
           {
             "value": null,
@@ -48319,34 +48559,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "6",
             "cell": "K574",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "48",
             "cell": "L574",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "1",
             "cell": "M574",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "6",
             "cell": "N574",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O574",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P574",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48354,29 +48594,44 @@
         "row": "575",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A575",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "Uncomfy_",
+            "cell": "B575",
+            "style": "1"
+          },
+          {
+            "value": "PVP",
             "cell": "C575",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "was slain by Nickitar",
             "cell": "D575",
-            "style": "9"
+            "style": "1"
           },
           {
-            "value": null,
+            "value": "Nickitar",
             "cell": "E575",
-            "style": "9"
+            "style": "1"
+          },
+          {
+            "value": "0.05696759259259259",
+            "cell": "F575",
+            "style": "19"
+          },
+          {
+            "value": "Orange",
+            "cell": "G575",
+            "style": "1"
           },
           {
             "value": null,
-            "cell": "F575",
-            "style": "9"
+            "cell": "H575",
+            "style": "1"
           },
           {
             "value": null,
@@ -48391,32 +48646,32 @@
           {
             "value": null,
             "cell": "K575",
-            "style": "11"
+            "style": "8"
           },
           {
             "value": null,
             "cell": "L575",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M575",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "7",
             "cell": "N575",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O575",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P575",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48424,29 +48679,44 @@
         "row": "576",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A576",
-            "style": "20"
+            "style": "2"
           },
           {
-            "value": null,
+            "value": "AdaTheLynn",
+            "cell": "B576",
+            "style": "1"
+          },
+          {
+            "value": "Disconnect",
             "cell": "C576",
             "style": "8"
           },
           {
-            "value": null,
+            "value": "disconnected",
             "cell": "D576",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "E576",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "F576",
-            "style": "9"
+            "style": "19"
+          },
+          {
+            "value": "Pink",
+            "cell": "G576",
+            "style": "1"
+          },
+          {
+            "value": null,
+            "cell": "H576",
+            "style": "1"
           },
           {
             "value": null,
@@ -48459,34 +48729,34 @@
             "style": "11"
           },
           {
-            "value": null,
+            "value": "3",
             "cell": "K576",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "L576",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M576",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "N576",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O576",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P576",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48494,9 +48764,14 @@
         "row": "577",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A577",
-            "style": "20"
+            "style": "2"
+          },
+          {
+            "value": "Nickitar",
+            "cell": "B577",
+            "style": "1"
           },
           {
             "value": null,
@@ -48506,17 +48781,27 @@
           {
             "value": null,
             "cell": "D577",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "E577",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "F577",
-            "style": "9"
+            "style": "19"
+          },
+          {
+            "value": "Red",
+            "cell": "G577",
+            "style": "1"
+          },
+          {
+            "value": null,
+            "cell": "H577",
+            "style": "1"
           },
           {
             "value": null,
@@ -48531,32 +48816,32 @@
           {
             "value": null,
             "cell": "K577",
-            "style": "11"
+            "style": "8"
           },
           {
             "value": null,
             "cell": "L577",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "M577",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "16",
             "cell": "N577",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O577",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P577",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48564,9 +48849,14 @@
         "row": "578",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A578",
-            "style": "20"
+            "style": "2"
+          },
+          {
+            "value": "Misrok",
+            "cell": "B578",
+            "style": "1"
           },
           {
             "value": null,
@@ -48576,17 +48866,27 @@
           {
             "value": null,
             "cell": "D578",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "E578",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "F578",
-            "style": "9"
+            "style": "19"
+          },
+          {
+            "value": "Red",
+            "cell": "G578",
+            "style": "1"
+          },
+          {
+            "value": null,
+            "cell": "H578",
+            "style": "1"
           },
           {
             "value": null,
@@ -48601,32 +48901,32 @@
           {
             "value": null,
             "cell": "K578",
-            "style": "11"
+            "style": "8"
           },
           {
             "value": null,
             "cell": "L578",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M578",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "8",
             "cell": "N578",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O578",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P578",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -48634,9 +48934,14 @@
         "row": "579",
         "cells": [
           {
-            "value": null,
+            "value": "39",
             "cell": "A579",
-            "style": "20"
+            "style": "2"
+          },
+          {
+            "value": "THEEXV",
+            "cell": "B579",
+            "style": "1"
           },
           {
             "value": null,
@@ -48646,17 +48951,27 @@
           {
             "value": null,
             "cell": "D579",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "E579",
-            "style": "9"
+            "style": "1"
           },
           {
             "value": null,
             "cell": "F579",
-            "style": "9"
+            "style": "19"
+          },
+          {
+            "value": "Red",
+            "cell": "G579",
+            "style": "1"
+          },
+          {
+            "value": null,
+            "cell": "H579",
+            "style": "1"
           },
           {
             "value": null,
@@ -48671,32 +48986,32 @@
           {
             "value": null,
             "cell": "K579",
-            "style": "11"
+            "style": "8"
           },
           {
             "value": null,
             "cell": "L579",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "M579",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "2",
             "cell": "N579",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "O579",
-            "style": "11"
+            "style": "8"
           },
           {
-            "value": null,
+            "value": "0",
             "cell": "P579",
-            "style": "11"
+            "style": "8"
           }
         ]
       },
@@ -79772,9 +80087,54 @@
         "row": "40",
         "cells": [
           {
-            "value": null,
+            "value": "39",
+            "cell": "A40",
+            "style": "1"
+          },
+          {
+            "value": "46360",
             "cell": "B40",
-            "style": "17"
+            "style": "5"
+          },
+          {
+            "value": "5",
+            "cell": "C40",
+            "style": "1"
+          },
+          {
+            "value": "Normal",
+            "cell": "D40",
+            "style": "8"
+          },
+          {
+            "value": "0",
+            "cell": "E40",
+            "style": "9"
+          },
+          {
+            "value": "1",
+            "cell": "F40",
+            "style": "9"
+          },
+          {
+            "value": "26.3",
+            "cell": "G40",
+            "style": "1"
+          },
+          {
+            "value": "Red",
+            "cell": "H40",
+            "style": "8"
+          },
+          {
+            "value": "0.05696759259259259",
+            "cell": "I40",
+            "style": "19"
+          },
+          {
+            "value": "Last opposing player eliminated",
+            "cell": "J40",
+            "style": "8"
           }
         ]
       },
@@ -90302,6 +90662,31 @@
           {
             "value": "Not Taken - Did Not Die",
             "cell": "D39",
+            "style": "4"
+          }
+        ]
+      },
+      {
+        "row": "40",
+        "cells": [
+          {
+            "value": "Season 39",
+            "cell": "A40",
+            "style": "1"
+          },
+          {
+            "value": "ButterDuckys",
+            "cell": "B40",
+            "style": "1"
+          },
+          {
+            "value": "Nickitar",
+            "cell": "C40",
+            "style": "1"
+          },
+          {
+            "value": "ButterDuckys was slain by Nickitar",
+            "cell": "D40",
             "style": "4"
           }
         ]

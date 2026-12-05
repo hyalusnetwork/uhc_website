@@ -1,0 +1,2798 @@
+{
+  "season": 39,
+  "date": "2026-12-04",
+  "winner": "Red",
+  "reason": "Last opposing player eliminated",
+  "seconds": 4922,
+  "elapsedTicks": 98459,
+  "firstDamage": "Arboly",
+  "ironman": "Caenum_",
+  "players": {
+    "ButterDuckys": {
+      "color": "Navy",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by Nickitar",
+      "result": "Nickitar",
+      "seconds": 4277,
+      "metrics": [
+        98,
+        208,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 4.856991775,
+          "taken": 11.2774992,
+          "pve": 2.2825007349999997,
+          "pvpEnvironment": 0.44000005,
+          "friendlyDealt": 0.90719985,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 2.65680122,
+          "taken": 3.1375999749999997,
+          "pve": 0.42240003,
+          "pvpEnvironment": 0.4400000298023225,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 2.104000105,
+              "yellow": 1.71737275,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 1.84579182,
+              "yellow": 0.93942847,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "skarnerlover69",
+              "red": 0.90719985,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 9.215199,
+              "yellow": 1.13759996,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 2.0623002,
+              "yellow": 0.934099915,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 0.0,
+              "yellow": 1.0659001,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 0.7000002849999999,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.5625,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.52000045,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Stalagmite",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "stalagmite"
+              ]
+            },
+            {
+              "name": "Lava",
+              "red": 0.0,
+              "yellow": 0.42240003,
+              "sources": [
+                "lava"
+              ]
+            }
+          ],
+          "pvpEnvironment": [
+            {
+              "name": "Fire Damage",
+              "red": 0.44000005,
+              "yellow": 0.4400000298023225,
+              "sources": [
+                "on_fire"
+              ]
+            }
+          ],
+          "friendlyDealt": [
+            {
+              "name": "skarnerlover69",
+              "red": 0.90719985,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "friendlyTaken": []
+        },
+        "regained": 4.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Pontoonman31": {
+      "color": "Navy",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was shot by Misrok",
+      "result": "Misrok",
+      "seconds": 4215,
+      "metrics": [
+        21,
+        17,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 2.024399765,
+          "taken": 10.0,
+          "pve": 1.21000004,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 2.40937145,
+          "taken": 0.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Uncomfy_",
+              "red": 2.024399765,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 0.0,
+              "yellow": 1.34879995,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 0.0,
+              "yellow": 1.0605715,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Misrok",
+              "red": 7.086399549999999,
+              "yellow": 0.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Uncomfy_",
+              "red": 1.8000002,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 1.11360025,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 1.0,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Creeper",
+              "red": 0.21000004,
+              "yellow": 0.0,
+              "sources": [
+                "player_explosion"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 1.21000004,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Caenum_": {
+      "color": "Navy",
+      "roamer": false,
+      "type": "PVE",
+      "death": "left the confines of this world",
+      "result": "World Border",
+      "seconds": 4678,
+      "metrics": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 5.2004839,
+          "pve": 8.799516635,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 1.3824,
+          "taken": 0.0,
+          "pve": 2.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 0.0,
+              "yellow": 1.3824,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "ButterToastfish",
+              "red": 1.91503345,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 1.6128001,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 1.01745035,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 0.6552,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 8.08,
+              "yellow": 2.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "World Border",
+              "red": 0.719516635,
+              "yellow": 0.0,
+              "sources": [
+                "outside_border"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 4.0000005,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Lukeyvonswaggel": {
+      "color": "Navy",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was shot by THEEXV",
+      "result": "THEEXV",
+      "seconds": 4199,
+      "metrics": [
+        0,
+        7,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 6.8825,
+          "pve": 5.117499800000001,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.40320003,
+          "taken": 0.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Uncomfy_",
+              "red": 0.0,
+              "yellow": 0.40320003,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 3.936,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 2.9465,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 2.19000005,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.9874997,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.44000005,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 2.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "skarnerlover69": {
+      "color": "Navy",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by Nickitar",
+      "result": "Nickitar",
+      "seconds": 4231,
+      "metrics": [
+        3,
+        18,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.61921785,
+          "taken": 7.3049993505,
+          "pve": 6.695000199999999,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.90719985
+        },
+        "yellow": {
+          "dealt": 0.399827242,
+          "taken": 4.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 0.61921785,
+              "yellow": 0.399827242,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 6.396199235,
+              "yellow": 2.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 0.0,
+              "yellow": 1.2528,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "ButterDuckys",
+              "red": 0.90719985,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 0.0016002655,
+              "yellow": 0.7472,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Drowning",
+              "red": 2.88000015,
+              "yellow": 0.0,
+              "sources": [
+                "drown"
+              ]
+            },
+            {
+              "name": "Stalagmite",
+              "red": 1.5,
+              "yellow": 0.0,
+              "sources": [
+                "stalagmite"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.125,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.69000005,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Suffocation",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "in_wall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": [
+            {
+              "name": "ButterDuckys",
+              "red": 0.90719985,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ]
+        },
+        "regained": 3.999999525,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Nickitar": {
+      "color": "Red",
+      "roamer": false,
+      "type": null,
+      "death": null,
+      "result": null,
+      "seconds": null,
+      "metrics": [
+        null,
+        null,
+        2,
+        16,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 75.3476182615,
+          "taken": 24.050556965,
+          "pve": 12.0973005,
+          "pvpEnvironment": 0.4000001,
+          "friendlyDealt": 0.99160005,
+          "friendlyTaken": 1.2880001
+        },
+        "yellow": {
+          "dealt": 18.63459976,
+          "taken": 11.499600067,
+          "pve": 3.401649849,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.171200035,
+          "friendlyTaken": 1.448
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Uncomfy_",
+              "red": 13.25,
+              "yellow": 4.0,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "coleam",
+              "red": 10.6004885,
+              "yellow": 4.479399765,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Karova",
+              "red": 11.2107504965,
+              "yellow": 3.3064,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterDuckys",
+              "red": 9.215199,
+              "yellow": 1.13759996,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 8.15892225,
+              "yellow": 1.54,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "skarnerlover69",
+              "red": 6.396199235,
+              "yellow": 2.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Dholepack",
+              "red": 7.4461756,
+              "yellow": 0.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Lukeyvonswaggel",
+              "red": 3.936,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "KingPipPap",
+              "red": 0.4000001,
+              "yellow": 2.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "toastiertooth88",
+              "red": 1.90133335,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 0.99160005,
+              "yellow": 0.171200035,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Caenum_",
+              "red": 1.01745035,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Arboly",
+              "red": 0.82349933,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Uncomfy_",
+              "red": 11.29519985,
+              "yellow": 4.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 5.5011385950000005,
+              "yellow": 2.000000025,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterDuckys",
+              "red": 2.104000105,
+              "yellow": 1.71737275,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 1.2880001,
+              "yellow": 1.448,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Dholepack",
+              "red": 1.6500005649999998,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "coleam",
+              "red": 1.5929999000000001,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Caenum_",
+              "red": 0.0,
+              "yellow": 1.3824,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "skarnerlover69",
+              "red": 0.61921785,
+              "yellow": 0.399827242,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "toastiertooth88",
+              "red": 0.0,
+              "yellow": 0.55200005,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 4.8964009,
+              "yellow": 0.423599719,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Magic",
+              "red": 5.0,
+              "yellow": 0.0,
+              "sources": [
+                "magic"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.25,
+              "yellow": 0.28125,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Drowning",
+              "red": 0.0,
+              "yellow": 1.44,
+              "sources": [
+                "drown"
+              ]
+            },
+            {
+              "name": "Lava",
+              "red": 0.0,
+              "yellow": 1.0368001,
+              "sources": [
+                "lava"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.748399735,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.0,
+              "yellow": 0.22000003,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Drowned",
+              "red": 0.202499865,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [
+            {
+              "name": "Fire Damage",
+              "red": 0.4000001,
+              "yellow": 0.0,
+              "sources": [
+                "on_fire"
+              ]
+            }
+          ],
+          "friendlyDealt": [
+            {
+              "name": "Misrok",
+              "red": 0.99160005,
+              "yellow": 0.171200035,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "friendlyTaken": [
+            {
+              "name": "Misrok",
+              "red": 1.2880001,
+              "yellow": 1.448,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ]
+        },
+        "regained": 27.501857785,
+        "regainedLowerBound": false
+      },
+      "potions": {
+        "Leaping": 1,
+        "Swiftness": 1
+      },
+      "finalHearts": 1.0
+    },
+    "ButterToastfish": {
+      "color": "Red",
+      "roamer": false,
+      "type": "PVE",
+      "death": "left the confines of this world",
+      "result": "World Border",
+      "seconds": 4691,
+      "metrics": [
+        6,
+        48,
+        1,
+        6,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 13.344362399999998,
+          "taken": 8.05074407,
+          "pve": 11.062500061441797,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 1.81028555
+        },
+        "yellow": {
+          "dealt": 5.558700099999999,
+          "taken": 1.99999997,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Arboly",
+              "red": 9.8040003,
+              "yellow": 1.24,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "OyGod",
+              "red": 1.62532865,
+              "yellow": 2.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Caenum_",
+              "red": 1.91503345,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "skarnerlover69",
+              "red": 0.0,
+              "yellow": 1.2528,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "ButterDuckys",
+              "red": 0.0,
+              "yellow": 1.0659001,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "ButterDuckys",
+              "red": 1.84579182,
+              "yellow": 0.93942847,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "coleam",
+              "red": 2.2826667,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 2.112,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 1.81028555,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Pontoonman31",
+              "red": 0.0,
+              "yellow": 1.0605715,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "World Border",
+              "red": 10.0000000614418,
+              "yellow": 0.0,
+              "sources": [
+                "outside_border"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.5625,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": [
+            {
+              "name": "Misrok",
+              "red": 1.81028555,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ]
+        },
+        "regained": 9.11324408,
+        "regainedLowerBound": false
+      },
+      "potions": {
+        "Water Breathing": 1
+      },
+      "finalHearts": null
+    },
+    "Enzo_": {
+      "color": "Red",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by OyGod",
+      "result": "OyGod",
+      "seconds": 4085,
+      "metrics": [
+        2,
+        44,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 14.20599214,
+          "taken": 9.941000595,
+          "pve": 2.7389993500000003,
+          "pvpEnvironment": 1.3200001499999998,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 0.61237145,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "KingPipPap",
+              "red": 6.64999989,
+              "yellow": 0.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "toastiertooth88",
+              "red": 2.7109337,
+              "yellow": 0.0,
+              "sources": [
+                "spear"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 2.34745895,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "OyGod",
+              "red": 1.73600005,
+              "yellow": 0.0,
+              "sources": [
+                "spear"
+              ]
+            },
+            {
+              "name": "coleam",
+              "red": 0.76159955,
+              "yellow": 0.0,
+              "sources": [
+                "spear"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "OyGod",
+              "red": 5.341672969999999,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "coleam",
+              "red": 2.13949015,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 1.98217205,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "KingPipPap",
+              "red": 0.0,
+              "yellow": 0.61237145,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "toastiertooth88",
+              "red": 0.477665425,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 2.1999998,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.53899955,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [
+            {
+              "name": "Fire Damage",
+              "red": 1.3200001499999998,
+              "yellow": 0.0,
+              "sources": [
+                "on_fire"
+              ]
+            }
+          ],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 4.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Misrok": {
+      "color": "Red",
+      "roamer": false,
+      "type": null,
+      "death": null,
+      "result": null,
+      "seconds": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        8,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 39.75874145000001,
+          "taken": 4.046162655000001,
+          "pve": 11.491251109999999,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 3.0982856500000002,
+          "friendlyTaken": 0.99160005
+        },
+        "yellow": {
+          "dealt": 8.382099915000001,
+          "taken": 5.439999995,
+          "pve": 1.520000115,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 1.448,
+          "friendlyTaken": 0.171200035
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "OyGod",
+              "red": 9.701870549999999,
+              "yellow": 4.0,
+              "sources": [
+                "arrow",
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "toastiertooth88",
+              "red": 6.62346655,
+              "yellow": 2.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "wolf401ofCA",
+              "red": 8.08,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Pontoonman31",
+              "red": 7.086399549999999,
+              "yellow": 0.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterDuckys",
+              "red": 2.0623002,
+              "yellow": 0.934099915,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 1.2880001,
+              "yellow": 1.448,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 1.81028555,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Caenum_",
+              "red": 1.6128001,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 1.49361885,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "OyGod",
+              "red": 3.0545626050000005,
+              "yellow": 2.00000001,
+              "sources": [
+                "arrow",
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Happy_Guy555",
+              "red": 0.0,
+              "yellow": 1.92,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Pontoonman31",
+              "red": 0.0,
+              "yellow": 1.34879995,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 0.99160005,
+              "yellow": 0.171200035,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Drowning",
+              "red": 7.680000399999999,
+              "yellow": 0.0,
+              "sources": [
+                "drown"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 1.39999965,
+              "yellow": 1.520000115,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.9075002649999999,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.84375,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.660000795,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [
+            {
+              "name": "Nickitar",
+              "red": 1.2880001,
+              "yellow": 1.448,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 1.81028555,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "friendlyTaken": [
+            {
+              "name": "Nickitar",
+              "red": 0.99160005,
+              "yellow": 0.171200035,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ]
+        },
+        "regained": 14.8112507,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 9.5
+    },
+    "THEEXV": {
+      "color": "Red",
+      "roamer": false,
+      "type": null,
+      "death": null,
+      "result": null,
+      "seconds": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 7.0025854554999984,
+          "taken": 0.40320015,
+          "pve": 4.56791685,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.7472,
+          "taken": 0.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Lukeyvonswaggel",
+              "red": 2.9465,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "toastiertooth88",
+              "red": 1.18808494,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Pontoonman31",
+              "red": 1.11360025,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "OyGod",
+              "red": 1.0976,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "skarnerlover69",
+              "red": 0.0016002655,
+              "yellow": 0.7472,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Caenum_",
+              "red": 0.6552,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "toastiertooth88",
+              "red": 0.40320015,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 2.940000525,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Drowning",
+              "red": 1.0,
+              "yellow": 0.0,
+              "sources": [
+                "drown"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.627916325,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 4.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 9.5
+    },
+    "wolf401ofCA": {
+      "color": null,
+      "roamer": true,
+      "type": "PVP",
+      "death": "was shot by Misrok",
+      "result": "Misrok",
+      "seconds": 3411,
+      "metrics": [
+        17,
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 8.08,
+          "pve": 1.9200001,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 0.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [
+            {
+              "name": "Misrok",
+              "red": 8.08,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 1.9200001,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "OyGod": {
+      "color": "Pink",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by ButterToastfish",
+      "result": "ButterToastfish",
+      "seconds": 4110,
+      "metrics": [
+        3,
+        47,
+        0,
+        4,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 8.396235575,
+          "taken": 14.160799250000002,
+          "pve": 3.839200965,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 2.00000001,
+          "taken": 6.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Enzo_",
+              "red": 5.341672969999999,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 3.0545626050000005,
+              "yellow": 2.00000001,
+              "sources": [
+                "arrow",
+                "mob_attack",
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Misrok",
+              "red": 9.701870549999999,
+              "yellow": 4.0,
+              "sources": [
+                "arrow",
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 1.62532865,
+              "yellow": 2.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 1.73600005,
+              "yellow": 0.0,
+              "sources": [
+                "spear"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 1.0976,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Lava",
+              "red": 1.9200001,
+              "yellow": 0.0,
+              "sources": [
+                "lava"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.2960004500000002,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Creeper",
+              "red": 0.123200415,
+              "yellow": 0.0,
+              "sources": [
+                "player_explosion"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 8.00000025,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "toastiertooth88": {
+      "color": "Pink",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was shot by THEEXV",
+      "result": "THEEXV",
+      "seconds": 4098,
+      "metrics": [
+        1,
+        48,
+        0,
+        9,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.880865575,
+          "taken": 12.42381854,
+          "pve": 14.576181400000001,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.55200005,
+          "taken": 2.0,
+          "pve": 2.44000005,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 0.0,
+              "yellow": 0.55200005,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 0.477665425,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 0.40320015,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Misrok",
+              "red": 6.62346655,
+              "yellow": 2.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 2.7109337,
+              "yellow": 0.0,
+              "sources": [
+                "spear"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 1.90133335,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "THEEXV",
+              "red": 1.18808494,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Creeper",
+              "red": 8.0461814,
+              "yellow": 2.0,
+              "sources": [
+                "player_explosion"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 3.83999995,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 2.25,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.44000005,
+              "yellow": 0.44000005,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 17.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Karova": {
+      "color": "Pink",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by Nickitar",
+      "result": "Nickitar",
+      "seconds": 4038,
+      "metrics": [
+        30,
+        132,
+        0,
+        4,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 11.2107504965,
+          "pve": 4.869249835000001,
+          "pvpEnvironment": 0.9200001,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 3.3064,
+          "pve": 1.15360012,
+          "pvpEnvironment": 0.46000005,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 11.2107504965,
+              "yellow": 3.3064,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 3.0,
+              "yellow": 0.9200001,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 1.37999965,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Lava",
+              "red": 0.208000185,
+              "yellow": 0.23360002,
+              "sources": [
+                "lava"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.28125,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [
+            {
+              "name": "Fire Damage",
+              "red": 0.9200001,
+              "yellow": 0.46000005,
+              "sources": [
+                "on_fire"
+              ]
+            }
+          ],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 7.00000045,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "AdaTheLynn": {
+      "color": "Pink",
+      "roamer": false,
+      "type": "Disconnect",
+      "death": "disconnected",
+      "result": null,
+      "seconds": null,
+      "metrics": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 0.0,
+          "pve": 1.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 0.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 1.0,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "coleam": {
+      "color": "Pink",
+      "roamer": false,
+      "type": "PVP",
+      "death": "tried to swim in lava to escape Nickitar",
+      "result": "Nickitar",
+      "seconds": 4105,
+      "metrics": [
+        56,
+        154,
+        0,
+        3,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 6.015156750000001,
+          "taken": 11.36208805,
+          "pve": 3.7059999500000007,
+          "pvpEnvironment": 0.9319118000000001,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 4.479399765,
+          "pve": 1.1806002000000002,
+          "pvpEnvironment": 0.340000035,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "ButterToastfish",
+              "red": 2.2826667,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 2.13949015,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 1.5929999000000001,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 10.6004885,
+              "yellow": 4.479399765,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 0.76159955,
+              "yellow": 0.0,
+              "sources": [
+                "spear"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Lava",
+              "red": 3.4162002500000006,
+              "yellow": 0.5006002,
+              "sources": [
+                "lava"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.0,
+              "yellow": 0.68,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.2897997,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pvpEnvironment": [
+            {
+              "name": "Fire Damage",
+              "red": 0.6799998,
+              "yellow": 0.340000035,
+              "sources": [
+                "on_fire"
+              ]
+            },
+            {
+              "name": "Lava",
+              "red": 0.251912,
+              "yellow": 0.0,
+              "sources": [
+                "lava"
+              ]
+            }
+          ],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 5.99999975,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Uncomfy_": {
+      "color": "Orange",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by Nickitar",
+      "result": "Nickitar",
+      "seconds": 4922,
+      "metrics": [
+        null,
+        null,
+        0,
+        7,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 13.095200049999999,
+          "taken": 15.274399765,
+          "pve": 8.262335799999999,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 4.0,
+          "taken": 4.40320003,
+          "pve": 0.420000075,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 11.29519985,
+              "yellow": 4.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Pontoonman31",
+              "red": 1.8000002,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 13.25,
+              "yellow": 4.0,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Pontoonman31",
+              "red": 2.024399765,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Lukeyvonswaggel",
+              "red": 0.0,
+              "yellow": 0.40320003,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 5.1800003,
+              "yellow": 0.420000075,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.46071435,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 1.15857125,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Enderman",
+              "red": 0.4630499,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 13.536735535,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Arboly": {
+      "color": "Orange",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was shot by Nickitar",
+      "result": "Nickitar",
+      "seconds": 3291,
+      "metrics": [
+        4,
+        12,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 10.62749963,
+          "pve": 3.3725004199999997,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 1.24,
+          "pve": 1.7599999999999998,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [
+            {
+              "name": "ButterToastfish",
+              "red": 9.8040003,
+              "yellow": 1.24,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 0.82349933,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 2.0,
+              "yellow": 1.26,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Suffocation",
+              "red": 0.5,
+              "yellow": 0.5,
+              "sources": [
+                "in_wall"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.5625,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Silverfish",
+              "red": 0.31000042,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 3.99999988,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Happy_Guy555": {
+      "color": "Orange",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was shot by Misrok",
+      "result": "Misrok",
+      "seconds": 3366,
+      "metrics": [
+        0,
+        24,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 9.595310645000001,
+          "taken": 12.00000005,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 3.920000025,
+          "taken": 1.54,
+          "pve": 0.46000005,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 5.5011385950000005,
+              "yellow": 2.000000025,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "ButterToastfish",
+              "red": 2.112,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 1.98217205,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 0.0,
+              "yellow": 1.92,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 8.15892225,
+              "yellow": 1.54,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Enzo_",
+              "red": 2.34745895,
+              "yellow": 0.0,
+              "sources": [
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Misrok",
+              "red": 1.49361885,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 0.0,
+              "yellow": 0.46000005,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 2.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Dholepack": {
+      "color": "Orange",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was slain by Nickitar",
+      "result": "Nickitar",
+      "seconds": 2212,
+      "metrics": [
+        0,
+        33,
+        0,
+        4,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 1.6500005649999998,
+          "taken": 7.4461756,
+          "pve": 10.55382454,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.0,
+          "taken": 0.0,
+          "pve": 0.5,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Nickitar",
+              "red": 1.6500005649999998,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack",
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Nickitar",
+              "red": 7.4461756,
+              "yellow": 0.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Iron Golem",
+              "red": 7.4026245,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 2.46000004,
+              "yellow": 0.5,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.6912,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 8.00000025,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "KingPipPap": {
+      "color": "Orange",
+      "roamer": false,
+      "type": "PVP",
+      "death": "was shot by Enzo_",
+      "result": "Enzo_",
+      "seconds": 3353,
+      "metrics": [
+        0,
+        10,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0.0,
+          "taken": 7.04999999,
+          "pve": 4.95,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "yellow": {
+          "dealt": 0.61237145,
+          "taken": 2.0,
+          "pve": 0.0,
+          "pvpEnvironment": 0.0,
+          "friendlyDealt": 0.0,
+          "friendlyTaken": 0.0
+        },
+        "breakdown": {
+          "dealt": [
+            {
+              "name": "Enzo_",
+              "red": 0.0,
+              "yellow": 0.61237145,
+              "sources": [
+                "player_attack"
+              ]
+            }
+          ],
+          "taken": [
+            {
+              "name": "Enzo_",
+              "red": 6.64999989,
+              "yellow": 0.0,
+              "sources": [
+                "arrow",
+                "player_attack"
+              ]
+            },
+            {
+              "name": "Nickitar",
+              "red": 0.4000001,
+              "yellow": 2.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 2.2,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 1.5,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.25,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 2.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    }
+  },
+  "objectives": {
+    "nether": false,
+    "end": false,
+    "players": {}
+  },
+  "notes": [
+    "Results stop at Uncomfy_'s first death, the confirmed official end. Later play is excluded.",
+    "AdaTheLynn disconnected; the exit time is not recorded. wolf401ofCA remained a roamer.",
+    "Mining counters for players still active at the last world save are unavailable at match end. Team names were not recorded."
+  ],
+  "source": {
+    "archive": "b3c4b3c5-3cf4-45f9-be1e-decdf6ccc016.zip",
+    "endUtc": "2026-12-05T04:48:54.780197546Z",
+    "startServerTick": 21870,
+    "endServerTick": 120329,
+    "savedServerTick": 120000,
+    "worldTimeOffset": 7662,
+    "userConfirmed": [
+      "Official end: Uncomfy_ first death",
+      "AdaTheLynn disconnected",
+      "wolf401ofCA remained a roamer",
+      "Played December 4, 2026",
+      "Toastfish renamed ButterToastfish; pontoonman renamed Pontoonman31, also in S38"
+    ]
+  }
+}

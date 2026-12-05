@@ -40,6 +40,8 @@ const manifest=JSON.parse(fs.readFileSync('face-manifest.json','utf8'));
 const faceMap=Object.fromEntries(Object.entries(manifest.mapping).map(([name,file])=>[name,'data:image/webp;base64,'+fs.readFileSync('dist/faces/'+file).toString('base64')]));
 faceMap._default=face;
 if(faceMap.arecue)faceMap.Happy_Guy555=faceMap.arecue;
+if(faceMap.Toastfish)faceMap.ButterToastfish=faceMap.Toastfish;
+if(faceMap.pontoonman)faceMap.Pontoonman31=faceMap.pontoonman;
 const faceScript='window.UHC_FACES = '+JSON.stringify(faceMap)+';';fs.writeFileSync('dist/faces.js',faceScript);
 const statsData=fs.readFileSync('dist/stats-data.js','utf8'),stats=fs.readFileSync('dist/stats.js','utf8');
 const rankingsData=fs.readFileSync('dist/rankings-data.js','utf8'),rankings=fs.readFileSync('dist/rankings.js','utf8');
