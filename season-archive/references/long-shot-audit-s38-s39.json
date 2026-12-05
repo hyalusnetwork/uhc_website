@@ -1,0 +1,1589 @@
+{
+  "method": "Straight-line 3D distance from recorded shooter position at release to recorded victim position at damage. These are entity positions, not a reconstructed projectile collision coordinate.",
+  "seasons": {
+    "38": {
+      "counts": {
+        "damagingPlayerProjectileHits": 0,
+        "friendlyHitsExcluded": 0,
+        "qualifyingEnemyHits": 0,
+        "missingLaunches": 0,
+        "verifiedLaunches": 0
+      },
+      "winners": [],
+      "hits": []
+    },
+    "39": {
+      "counts": {
+        "damagingPlayerProjectileHits": 61,
+        "friendlyHitsExcluded": 2,
+        "qualifyingEnemyHits": 59,
+        "missingLaunches": 0,
+        "verifiedLaunches": 59
+      },
+      "winners": [
+        {
+          "player": "Nickitar",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 66.73119214005573,
+          "horizontal": 66.12149426951144,
+          "matchSeconds": 3291.6,
+          "timestampUtc": "2026-12-05T04:21:43.418066356Z",
+          "launchServerTick": 87675,
+          "hitServerTick": 87702,
+          "shotId": "68ad66db-ecd8-4f63-bbc5-fce69c435486",
+          "projectileUuid": "947fee44-a649-48fb-bcf4-4daf77d3e0ed",
+          "launchPosition": [
+            -66.60817603872404,
+            92.0,
+            53.554976186787826
+          ],
+          "victimPosition": [
+            -122.5779133845975,
+            101.0,
+            18.349287642648083
+          ],
+          "damage": 1.2773986,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        }
+      ],
+      "hits": [
+        {
+          "player": "Nickitar",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 66.73119214005573,
+          "horizontal": 66.12149426951144,
+          "matchSeconds": 3291.6,
+          "timestampUtc": "2026-12-05T04:21:43.418066356Z",
+          "launchServerTick": 87675,
+          "hitServerTick": 87702,
+          "shotId": "68ad66db-ecd8-4f63-bbc5-fce69c435486",
+          "projectileUuid": "947fee44-a649-48fb-bcf4-4daf77d3e0ed",
+          "launchPosition": [
+            -66.60817603872404,
+            92.0,
+            53.554976186787826
+          ],
+          "victimPosition": [
+            -122.5779133845975,
+            101.0,
+            18.349287642648083
+          ],
+          "damage": 1.2773986,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Happy_Guy555",
+          "target": "ButterToastfish",
+          "projectile": "Arrow",
+          "distance": 55.77298603270707,
+          "horizontal": 55.449309923609846,
+          "matchSeconds": 3295.9,
+          "timestampUtc": "2026-12-05T04:21:47.720400406Z",
+          "launchServerTick": 87767,
+          "hitServerTick": 87788,
+          "shotId": "625a744a-f704-4f40-a1ec-29e51ce016c4",
+          "projectileUuid": "79eb1122-f46c-4f0a-92e5-286539224d6d",
+          "launchPosition": [
+            -77.86483931783988,
+            94.0,
+            6.652750595016343
+          ],
+          "victimPosition": [
+            -104.14883022147528,
+            88.0,
+            55.476697518448795
+          ],
+          "damage": 4.224,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "Caenum_",
+          "projectile": "Arrow",
+          "distance": 55.051343080519636,
+          "horizontal": 51.3242875439251,
+          "matchSeconds": 4208.65,
+          "timestampUtc": "2026-12-05T04:37:00.445915579Z",
+          "launchServerTick": 106024,
+          "hitServerTick": 106043,
+          "shotId": "1d4e9ce1-fbdb-4126-878c-d4b25bee66e6",
+          "projectileUuid": "b0a362b8-de89-4d77-9449-7aaf120a922f",
+          "launchPosition": [
+            746.3098879191679,
+            79.0,
+            -554.0905651231133
+          ],
+          "victimPosition": [
+            730.6884973516233,
+            59.088498723662966,
+            -505.20135722783505
+          ],
+          "damage": 1.3104,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Happy_Guy555",
+          "target": "Misrok",
+          "projectile": "Arrow",
+          "distance": 54.05577305800193,
+          "horizontal": 53.59742593751244,
+          "matchSeconds": 3297.55,
+          "timestampUtc": "2026-12-05T04:21:49.368468626Z",
+          "launchServerTick": 87801,
+          "hitServerTick": 87821,
+          "shotId": "9492c6fa-cf3a-437d-bedc-77c62cdb4f66",
+          "projectileUuid": "fc544bb0-90df-4205-8573-2604d5e2da5a",
+          "launchPosition": [
+            -77.2616884983345,
+            94.02442408821369,
+            6.6755621583846745
+          ],
+          "victimPosition": [
+            -104.37980536595397,
+            87.0,
+            52.90641554312399
+          ],
+          "damage": 3.84,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "wolf401ofCA",
+          "projectile": "Arrow",
+          "distance": 52.34649941756929,
+          "horizontal": 52.34649941756929,
+          "matchSeconds": 3411.1,
+          "timestampUtc": "2026-12-05T04:23:42.911456601Z",
+          "launchServerTick": 90073,
+          "hitServerTick": 90092,
+          "shotId": "34ccd9dd-81bd-4899-997a-a82dbc884621",
+          "projectileUuid": "21b3e182-830a-47aa-8ee6-86bee51ad08e",
+          "launchPosition": [
+            -44.30000001192093,
+            123.0,
+            -40.27458643021229
+          ],
+          "victimPosition": [
+            -1.8489207668471783,
+            123.0,
+            -9.646790685137011
+          ],
+          "damage": 1.5372806,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "wolf401ofCA",
+          "projectile": "Arrow",
+          "distance": 51.920598269168245,
+          "horizontal": 51.920598269168245,
+          "matchSeconds": 3403.75,
+          "timestampUtc": "2026-12-05T04:23:35.560428396Z",
+          "launchServerTick": 89925,
+          "hitServerTick": 89945,
+          "shotId": "ccfad1bc-7c4b-4533-88f9-3350b8b0342c",
+          "projectileUuid": "44bd29ce-1712-47a7-a818-ea45231224bb",
+          "launchPosition": [
+            -46.03314237082766,
+            123.0,
+            -40.510135816641345
+          ],
+          "victimPosition": [
+            -3.4703221133526236,
+            123.0,
+            -10.775394244563929
+          ],
+          "damage": 7.3113594,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "wolf401ofCA",
+          "projectile": "Arrow",
+          "distance": 51.4886632121582,
+          "horizontal": 51.4886632121582,
+          "matchSeconds": 3409.6,
+          "timestampUtc": "2026-12-05T04:23:41.409643638Z",
+          "launchServerTick": 90043,
+          "hitServerTick": 90062,
+          "shotId": "f3e2e4d7-f173-4605-a82d-6de289f1ef72",
+          "projectileUuid": "bfc71a0a-1ae3-4b46-b9e7-380e4251122f",
+          "launchPosition": [
+            -44.49277762820646,
+            123.0,
+            -40.229129930037054
+          ],
+          "victimPosition": [
+            -2.6556183208211124,
+            123.0,
+            -10.216890085874923
+          ],
+          "damage": 7.31136,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Uncomfy_",
+          "target": "Nickitar",
+          "projectile": "Arrow",
+          "distance": 49.5392152689163,
+          "horizontal": 43.197561061851026,
+          "matchSeconds": 3258.95,
+          "timestampUtc": "2026-12-05T04:21:10.769656045Z",
+          "launchServerTick": 87032,
+          "hitServerTick": 87049,
+          "shotId": "be523936-691e-4419-8d13-e139f3bafddf",
+          "projectileUuid": "4fb626c6-5dc9-4c75-b7ea-e75787c1d520",
+          "launchPosition": [
+            -115.43125442869047,
+            112.25220334025373,
+            12.8612695492641
+          ],
+          "victimPosition": [
+            -106.04328668742511,
+            88.00133597911214,
+            55.02636581835032
+          ],
+          "damage": 3.9983997,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterToastfish",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 46.81472350386174,
+          "horizontal": 44.973529289383386,
+          "matchSeconds": 3281.2,
+          "timestampUtc": "2026-12-05T04:21:33.019147703Z",
+          "launchServerTick": 87476,
+          "hitServerTick": 87494,
+          "shotId": "451c2ea2-704d-4275-82fd-c928b0780d8e",
+          "projectileUuid": "8a8baf71-b825-42ee-a988-7f1a64181815",
+          "launchPosition": [
+            -104.46632491838955,
+            88.0,
+            59.411451338722905
+          ],
+          "victimPosition": [
+            -122.69999998807907,
+            101.0,
+            18.30000001192093
+          ],
+          "damage": 4.5936003,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "Happy_Guy555",
+          "projectile": "Arrow",
+          "distance": 46.30916010120523,
+          "horizontal": 46.010806834248314,
+          "matchSeconds": 3246.15,
+          "timestampUtc": "2026-12-05T04:20:57.969385835Z",
+          "launchServerTick": 86776,
+          "hitServerTick": 86793,
+          "shotId": "2c5b0e83-2833-4ef9-941d-398835fdc867",
+          "projectileUuid": "38c48966-9689-4a8c-bd1e-eae21c129283",
+          "launchPosition": [
+            -106.77936235494415,
+            87.0,
+            61.47653651510113
+          ],
+          "victimPosition": [
+            -103.69999998807907,
+            92.24823434504857,
+            15.568891476915537
+          ],
+          "damage": 4.6376,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterToastfish",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 44.17233792871162,
+          "horizontal": 42.511121345928935,
+          "matchSeconds": 3277.9,
+          "timestampUtc": "2026-12-05T04:21:29.717633174Z",
+          "launchServerTick": 87411,
+          "hitServerTick": 87428,
+          "shotId": "86b45132-608c-48ee-9c46-e3539442a950",
+          "projectileUuid": "265822af-30fd-4507-93ea-c6c2dcb4aab4",
+          "launchPosition": [
+            -106.07652588061016,
+            87.0,
+            58.21774797706942
+          ],
+          "victimPosition": [
+            -120.69736154342979,
+            99.0,
+            18.30000001192093
+          ],
+          "damage": 3.9424,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "Caenum_",
+          "projectile": "Arrow",
+          "distance": 43.5850629393702,
+          "horizontal": 43.54294911795082,
+          "matchSeconds": 4256.6,
+          "timestampUtc": "2026-12-05T04:37:48.398061761Z",
+          "launchServerTick": 106986,
+          "hitServerTick": 107002,
+          "shotId": "56b897a9-d41b-46ff-b6eb-95a7058d1294",
+          "projectileUuid": "41a4aa2f-09c7-41d3-9719-5836221f02f0",
+          "launchPosition": [
+            643.7589866417794,
+            63.08445998726011,
+            -471.82155846516605
+          ],
+          "victimPosition": [
+            620.3668463691789,
+            65.0,
+            -435.0955977376992
+          ],
+          "damage": 3.2256002,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterToastfish",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 42.74915994139283,
+          "horizontal": 41.79103582940707,
+          "matchSeconds": 3256.55,
+          "timestampUtc": "2026-12-05T04:21:08.371900741Z",
+          "launchServerTick": 86985,
+          "hitServerTick": 87001,
+          "shotId": "8760c225-2bf7-4d8d-8f12-d4d0f61ecaa3",
+          "projectileUuid": "bbef4cb2-4712-4d8a-b47d-5255deac952a",
+          "launchPosition": [
+            -102.65258976547013,
+            88.0,
+            57.52981093515231
+          ],
+          "victimPosition": [
+            -109.47852317632139,
+            97.0,
+            16.30000001192093
+          ],
+          "damage": 6.0016003,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterToastfish",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 41.83211670908471,
+          "horizontal": 41.52574275706605,
+          "matchSeconds": 3252.3,
+          "timestampUtc": "2026-12-05T04:21:04.122874330Z",
+          "launchServerTick": 86901,
+          "hitServerTick": 86916,
+          "shotId": "fd346694-8340-4224-9896-b99e8400cbe7",
+          "projectileUuid": "402081fe-14e2-41fb-aa59-21a87897046c",
+          "launchPosition": [
+            -102.6545903989137,
+            88.0,
+            57.8523267039008
+          ],
+          "victimPosition": [
+            -104.46358686366045,
+            93.05358059562332,
+            16.366005544793943
+          ],
+          "damage": 7.5504,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "Arboly",
+          "projectile": "Arrow",
+          "distance": 37.87137907809365,
+          "horizontal": 36.364832447471144,
+          "matchSeconds": 3256.85,
+          "timestampUtc": "2026-12-05T04:21:08.677892820Z",
+          "launchServerTick": 86993,
+          "hitServerTick": 87007,
+          "shotId": "52fe6ede-2fa2-49ec-9421-89f67caefe71",
+          "projectileUuid": "4a252d44-1386-40e6-af56-b7bb99a32075",
+          "launchPosition": [
+            -105.33103848147289,
+            87.0,
+            52.43990152919854
+          ],
+          "victimPosition": [
+            -109.369423957641,
+            97.57545811508982,
+            16.30000001192093
+          ],
+          "damage": 0.36960006,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "ButterDuckys",
+          "projectile": "Arrow",
+          "distance": 35.76069093823757,
+          "horizontal": 35.693529648305166,
+          "matchSeconds": 4262.2,
+          "timestampUtc": "2026-12-05T04:37:53.997888721Z",
+          "launchServerTick": 107101,
+          "hitServerTick": 107114,
+          "shotId": "cb3e84ae-5a66-4290-b861-636ad96e5286",
+          "projectileUuid": "75272d19-7b83-4cd2-862b-bb0ffecd28fd",
+          "launchPosition": [
+            641.2833639838493,
+            62.809347671193166,
+            -469.5717876739577
+          ],
+          "victimPosition": [
+            614.3000000119209,
+            65.0,
+            -446.2067255616312
+          ],
+          "damage": 4.6200004,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "OyGod",
+          "projectile": "Arrow",
+          "distance": 33.581820172737295,
+          "horizontal": 32.93087071338227,
+          "matchSeconds": 4101.4,
+          "timestampUtc": "2026-12-05T04:35:13.198848842Z",
+          "launchServerTick": 103886,
+          "hitServerTick": 103898,
+          "shotId": "0780dcaf-7e2c-416c-82a9-18bc9e9016ca",
+          "projectileUuid": "738d8493-7a3a-4c5c-98a8-2c2af355ca6e",
+          "launchPosition": [
+            792.7176347516869,
+            110.0,
+            -648.5822353882568
+          ],
+          "victimPosition": [
+            813.4727052598381,
+            103.41999998688698,
+            -623.0152783119215
+          ],
+          "damage": 2.1952,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "skarnerlover69",
+          "projectile": "Arrow",
+          "distance": 32.603321968800046,
+          "horizontal": 29.19799855080887,
+          "matchSeconds": 4202.7,
+          "timestampUtc": "2026-12-05T04:36:54.496846192Z",
+          "launchServerTick": 105912,
+          "hitServerTick": 105924,
+          "shotId": "e8694785-5bc0-4883-b5a8-32c077d498b3",
+          "projectileUuid": "5959fa02-0bb9-47b8-8819-01883cb04770",
+          "launchPosition": [
+            744.5335861014161,
+            78.0,
+            -555.3683403999172
+          ],
+          "victimPosition": [
+            728.6143256832362,
+            63.49298500627359,
+            -530.8918155830399
+          ],
+          "damage": 1.4976006,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Happy_Guy555",
+          "target": "Enzo_",
+          "projectile": "Arrow",
+          "distance": 32.37545754116292,
+          "horizontal": 31.987032544449058,
+          "matchSeconds": 3325.25,
+          "timestampUtc": "2026-12-05T04:22:17.070581179Z",
+          "launchServerTick": 88364,
+          "hitServerTick": 88375,
+          "shotId": "6ed9b82c-50e4-407c-bb15-de0d281ccce3",
+          "projectileUuid": "a0b30154-ed3e-40c5-ad16-c599bdf462ef",
+          "launchPosition": [
+            -93.33736875713001,
+            114.0,
+            -16.632766577147226
+          ],
+          "victimPosition": [
+            -116.77259157690543,
+            119.0,
+            5.137869205647925
+          ],
+          "damage": 2.2674294,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterToastfish",
+          "target": "skarnerlover69",
+          "projectile": "Arrow",
+          "distance": 32.2290387249104,
+          "horizontal": 28.9536098568779,
+          "matchSeconds": 4195.45,
+          "timestampUtc": "2026-12-05T04:36:47.246548893Z",
+          "launchServerTick": 105768,
+          "hitServerTick": 105779,
+          "shotId": "e739a5e0-a164-40a7-bad5-874ee392c453",
+          "projectileUuid": "ceeae6a7-9a49-40c8-b041-9dc3bb941f71",
+          "launchPosition": [
+            749.1457768779442,
+            80.0,
+            -555.0196465216321
+          ],
+          "victimPosition": [
+            733.9428003071437,
+            65.84375002384186,
+            -530.3786029736817
+          ],
+          "damage": 2.5056,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Happy_Guy555",
+          "target": "Enzo_",
+          "projectile": "Arrow",
+          "distance": 30.77230018614174,
+          "horizontal": 30.363373639074084,
+          "matchSeconds": 3326.65,
+          "timestampUtc": "2026-12-05T04:22:18.470883400Z",
+          "launchServerTick": 88391,
+          "hitServerTick": 88403,
+          "shotId": "b48bc4ae-4b79-442a-a90a-d43ad34dc354",
+          "projectileUuid": "9f69674b-8bb7-4665-a5dd-c6c869c88b07",
+          "launchPosition": [
+            -97.7926554443955,
+            114.0,
+            -15.648508732220876
+          ],
+          "victimPosition": [
+            -118.80649103450797,
+            119.0,
+            6.268452109504917
+          ],
+          "damage": 1.6969147,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Enzo_",
+          "target": "KingPipPap",
+          "projectile": "Arrow",
+          "distance": 30.661348657783975,
+          "horizontal": 30.068560017303643,
+          "matchSeconds": 3353.15,
+          "timestampUtc": "2026-12-05T04:22:44.977558331Z",
+          "launchServerTick": 88922,
+          "hitServerTick": 88933,
+          "shotId": "0002a912-81b0-491e-9266-e0887ca32028",
+          "projectileUuid": "57c75bf1-9f8e-4e5d-9d12-60f7253fb649",
+          "launchPosition": [
+            -116.11072112958689,
+            114.0,
+            -25.914071660471226
+          ],
+          "victimPosition": [
+            -107.7661227421052,
+            108.0,
+            -54.80154263433512
+          ],
+          "damage": 0.13072538,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Enzo_",
+          "target": "KingPipPap",
+          "projectile": "Arrow",
+          "distance": 30.057351228510516,
+          "horizontal": 29.658769670300046,
+          "matchSeconds": 3338.7,
+          "timestampUtc": "2026-12-05T04:22:30.521342335Z",
+          "launchServerTick": 88633,
+          "hitServerTick": 88644,
+          "shotId": "e66c1be3-db65-4f5f-8e9d-06dbd3c98a2f",
+          "projectileUuid": "6a505501-7173-4b66-89a7-81f543b9751c",
+          "launchPosition": [
+            -117.32880518463399,
+            119.0,
+            4.9350657371806355
+          ],
+          "victimPosition": [
+            -102.56423627133016,
+            114.1212968405392,
+            -20.787494849981208
+          ],
+          "damage": 6.864,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "toastiertooth88",
+          "projectile": "Arrow",
+          "distance": 29.80075118795762,
+          "horizontal": 29.190491112116586,
+          "matchSeconds": 4098.35,
+          "timestampUtc": "2026-12-05T04:35:10.150059080Z",
+          "launchServerTick": 103826,
+          "hitServerTick": 103837,
+          "shotId": "4fe0cd3e-6746-495f-9ea3-3c973953daa6",
+          "projectileUuid": "e6e1f2e7-d55e-4623-98bf-57d5bcdcc897",
+          "launchPosition": [
+            788.7650547339891,
+            110.0,
+            -650.5166885110615
+          ],
+          "victimPosition": [
+            812.007137837558,
+            104.0,
+            -632.8562710648811
+          ],
+          "damage": 0.38896978,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Enzo_",
+          "target": "KingPipPap",
+          "projectile": "Arrow",
+          "distance": 29.44277463702856,
+          "horizontal": 28.938935414168714,
+          "matchSeconds": 3348.45,
+          "timestampUtc": "2026-12-05T04:22:40.266689268Z",
+          "launchServerTick": 88829,
+          "hitServerTick": 88839,
+          "shotId": "9a90627e-a2a5-4a19-9204-a29182682e51",
+          "projectileUuid": "ff782cbe-d8a7-4198-b322-afee41ed6602",
+          "launchPosition": [
+            -112.45671604322405,
+            115.17675927506424,
+            -18.028861085292032
+          ],
+          "victimPosition": [
+            -104.774794749865,
+            109.7531999805212,
+            -45.92957914322138
+          ],
+          "damage": 4.176,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterToastfish",
+          "target": "OyGod",
+          "projectile": "Arrow",
+          "distance": 27.023945830462566,
+          "horizontal": 26.557365235425276,
+          "matchSeconds": 4093.85,
+          "timestampUtc": "2026-12-05T04:35:05.651040444Z",
+          "launchServerTick": 103737,
+          "hitServerTick": 103747,
+          "shotId": "cb2bd383-bf08-447f-b1ea-503e20a3e2b9",
+          "projectileUuid": "40f563ea-0719-4b1b-ace1-6524f7be01b7",
+          "launchPosition": [
+            793.9719786289954,
+            115.0,
+            -674.9172830608234
+          ],
+          "victimPosition": [
+            809.5395132934713,
+            110.0,
+            -653.4011144260938
+          ],
+          "damage": 5.488,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "Lukeyvonswaggel",
+          "projectile": "Arrow",
+          "distance": 26.86370644832891,
+          "horizontal": 22.343327818545106,
+          "matchSeconds": 4199.35,
+          "timestampUtc": "2026-12-05T04:36:51.146848842Z",
+          "launchServerTick": 105848,
+          "hitServerTick": 105857,
+          "shotId": "daca4d8b-11c2-4e12-8e5a-9e09022da722",
+          "projectileUuid": "2ebc89b7-5766-4919-b5dc-0dfe73bd1a2d",
+          "launchPosition": [
+            743.8853279667161,
+            78.0,
+            -555.7827001864174
+          ],
+          "victimPosition": [
+            731.3125,
+            63.08576431274413,
+            -537.3125
+          ],
+          "damage": 5.893,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "ButterDuckys",
+          "projectile": "Arrow",
+          "distance": 26.73029665632073,
+          "horizontal": 26.70379576613027,
+          "matchSeconds": 4243.0,
+          "timestampUtc": "2026-12-05T04:37:34.800740363Z",
+          "launchServerTick": 106721,
+          "hitServerTick": 106730,
+          "shotId": "aba40197-3610-49a6-8bb9-fa2b1e742eb5",
+          "projectileUuid": "49766b22-3ecf-46fe-96a9-c3d9cb11a79b",
+          "launchPosition": [
+            690.8360991163681,
+            61.67073880309289,
+            -500.0887561205136
+          ],
+          "victimPosition": [
+            670.0300707779434,
+            62.86071822128223,
+            -483.3495239666822
+          ],
+          "damage": 1.3728,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "Lukeyvonswaggel",
+          "projectile": "Arrow",
+          "distance": 26.67755175660109,
+          "horizontal": 23.73643404733042,
+          "matchSeconds": 4188.35,
+          "timestampUtc": "2026-12-05T04:36:40.147843721Z",
+          "launchServerTick": 105628,
+          "hitServerTick": 105637,
+          "shotId": "fdba315f-67a3-4be8-92cb-c960f28e0bb7",
+          "projectileUuid": "345d2dfb-e365-4670-8ec2-a1865ea15454",
+          "launchPosition": [
+            742.8948742324367,
+            79.17675927506424,
+            -559.7117935205486
+          ],
+          "victimPosition": [
+            742.3100364010273,
+            67.0,
+            -535.9825654253445
+          ],
+          "damage": 7.872,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Pontoonman31",
+          "target": "ButterToastfish",
+          "projectile": "Arrow",
+          "distance": 26.48030866629998,
+          "horizontal": 21.845241465927124,
+          "matchSeconds": 4195.3,
+          "timestampUtc": "2026-12-05T04:36:47.098021715Z",
+          "launchServerTick": 105766,
+          "hitServerTick": 105776,
+          "shotId": "3720e0a2-a2e8-4906-adaf-3bd0daf82ed9",
+          "projectileUuid": "7bde9a2c-d794-4b45-b6c8-c2be9f20bd6d",
+          "launchPosition": [
+            731.7779949612443,
+            66.0,
+            -542.3507398606152
+          ],
+          "victimPosition": [
+            748.8593823449205,
+            80.96636804164123,
+            -555.9684041153048
+          ],
+          "damage": 2.121143,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "toastiertooth88",
+          "projectile": "Arrow",
+          "distance": 26.256284144912208,
+          "horizontal": 26.19686997328263,
+          "matchSeconds": 4082.9,
+          "timestampUtc": "2026-12-05T04:34:54.701363127Z",
+          "launchServerTick": 103520,
+          "hitServerTick": 103528,
+          "shotId": "d30e190d-0387-4f4a-bf8b-8905f4860762",
+          "projectileUuid": "55bec3d1-8ca7-4b25-9aba-9916017fed96",
+          "launchPosition": [
+            772.1890687861129,
+            112.76535002231599,
+            -673.2952601733231
+          ],
+          "victimPosition": [
+            794.4275240447696,
+            111.0,
+            -659.4487044967008
+          ],
+          "damage": 7.9242663,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "toastiertooth88",
+          "projectile": "Arrow",
+          "distance": 25.636343789400584,
+          "horizontal": 25.53769787120225,
+          "matchSeconds": 4094.65,
+          "timestampUtc": "2026-12-05T04:35:06.451154395Z",
+          "launchServerTick": 103754,
+          "hitServerTick": 103763,
+          "shotId": "3d6a26d4-6d14-4a27-b2ca-715fc6827da3",
+          "projectileUuid": "110898c1-9903-42ef-bfae-1b5d22dac3e5",
+          "launchPosition": [
+            786.2145602779686,
+            110.0,
+            -654.4525586726854
+          ],
+          "victimPosition": [
+            807.49502852945,
+            107.7531999805212,
+            -640.3346380198944
+          ],
+          "damage": 1.9872001,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "Happy_Guy555",
+          "projectile": "Arrow",
+          "distance": 25.169084449346755,
+          "horizontal": 25.075701040808937,
+          "matchSeconds": 3366.35,
+          "timestampUtc": "2026-12-05T04:22:58.166612313Z",
+          "launchServerTick": 89188,
+          "hitServerTick": 89197,
+          "shotId": "9dfb04b2-01fe-402a-b78c-40ee344cbbe6",
+          "projectileUuid": "35912e45-f261-49f2-9799-513bcb306908",
+          "launchPosition": [
+            -109.25693136720732,
+            108.0,
+            -50.26784995449471
+          ],
+          "victimPosition": [
+            -98.2482774501033,
+            110.16610926093821,
+            -72.79783711874886
+          ],
+          "damage": 2.9872377,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterDuckys",
+          "target": "ButterToastfish",
+          "projectile": "Arrow",
+          "distance": 24.88854024434022,
+          "horizontal": 19.860499376756437,
+          "matchSeconds": 4191.8,
+          "timestampUtc": "2026-12-05T04:36:43.597588869Z",
+          "launchServerTick": 105697,
+          "hitServerTick": 105706,
+          "shotId": "db9dadaa-32ee-4067-8d3c-a9b885d99a17",
+          "projectileUuid": "c1167a03-a57e-4235-8cd2-841440521228",
+          "launchPosition": [
+            748.9265905782433,
+            65.0,
+            -532.9699294819974
+          ],
+          "victimPosition": [
+            748.8393448953533,
+            80.0,
+            -552.8302372259615
+          ],
+          "damage": 1.4811428,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Caenum_",
+          "target": "Nickitar",
+          "projectile": "Arrow",
+          "distance": 23.96410545040952,
+          "horizontal": 17.843306870512706,
+          "matchSeconds": 4195.3,
+          "timestampUtc": "2026-12-05T04:36:47.099317185Z",
+          "launchServerTick": 105767,
+          "hitServerTick": 105776,
+          "shotId": "27a6aca2-f82b-4384-a89f-d3b8b97dd2e1",
+          "projectileUuid": "1dd60c32-73fe-4020-856c-264a2a1e9779",
+          "launchPosition": [
+            742.8695437997521,
+            63.003289401784464,
+            -527.741879999431
+          ],
+          "victimPosition": [
+            752.0423816111232,
+            79.0,
+            -543.0468676361972
+          ],
+          "damage": 2.7648,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "OyGod",
+          "target": "Misrok",
+          "projectile": "Arrow",
+          "distance": 23.570920238829494,
+          "horizontal": 23.498699256657698,
+          "matchSeconds": 4091.5,
+          "timestampUtc": "2026-12-05T04:35:03.300360111Z",
+          "launchServerTick": 103692,
+          "hitServerTick": 103700,
+          "shotId": "4e436f33-1517-4d40-ae95-546e36250d44",
+          "projectileUuid": "9f979abe-243a-4035-b5fe-1fad18d4f45e",
+          "launchPosition": [
+            809.0746063087181,
+            110.0,
+            -652.3186603186915
+          ],
+          "victimPosition": [
+            787.2333606875582,
+            111.84375002384186,
+            -660.9875043287661
+          ],
+          "damage": 2.8799999,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "KingPipPap",
+          "projectile": "Arrow",
+          "distance": 23.45055248082075,
+          "horizontal": 23.14913458107933,
+          "matchSeconds": 3344.8,
+          "timestampUtc": "2026-12-05T04:22:36.624469182Z",
+          "launchServerTick": 88758,
+          "hitServerTick": 88766,
+          "shotId": "8183bfc2-b51c-449b-9d57-80c26d0e3761",
+          "projectileUuid": "df7e6571-154b-4913-b55c-5eeae223e434",
+          "launchPosition": [
+            -86.66012939131471,
+            113.0,
+            -20.178238330210743
+          ],
+          "victimPosition": [
+            -101.88616751795443,
+            109.25220334025373,
+            -37.615273480116144
+          ],
+          "damage": 4.8,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "toastiertooth88",
+          "projectile": "Arrow",
+          "distance": 23.426943097795746,
+          "horizontal": 23.354276883623324,
+          "matchSeconds": 4081.85,
+          "timestampUtc": "2026-12-05T04:34:53.651971482Z",
+          "launchServerTick": 103499,
+          "hitServerTick": 103507,
+          "shotId": "4112697c-1f0c-49e8-aa7d-512e815a5903",
+          "projectileUuid": "24992be5-b96f-4207-ab82-84ae20909003",
+          "launchPosition": [
+            769.7761547975717,
+            112.84375002384186,
+            -674.8359281063559
+          ],
+          "victimPosition": [
+            789.2657927503343,
+            111.0,
+            -661.9682841406884
+          ],
+          "damage": 6.010667,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Pontoonman31",
+          "target": "Uncomfy_",
+          "projectile": "Arrow",
+          "distance": 23.200701902762148,
+          "horizontal": 23.082906463013178,
+          "matchSeconds": 4033.65,
+          "timestampUtc": "2026-12-05T04:34:05.451924307Z",
+          "launchServerTick": 102534,
+          "hitServerTick": 102543,
+          "shotId": "97057fd6-95c8-4ac7-943e-0044f86d9d59",
+          "projectileUuid": "0d139cf7-c74a-4c21-8f69-7597afb0122d",
+          "launchPosition": [
+            746.2783396670118,
+            62.0,
+            -163.10446609221162
+          ],
+          "victimPosition": [
+            768.8032388127133,
+            64.33495139148881,
+            -168.14921477338405
+          ],
+          "damage": 1.8815994,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "THEEXV",
+          "target": "Pontoonman31",
+          "projectile": "Arrow",
+          "distance": 23.02159891438765,
+          "horizontal": 18.99984254079319,
+          "matchSeconds": 4193.8,
+          "timestampUtc": "2026-12-05T04:36:45.598119892Z",
+          "launchServerTick": 105738,
+          "hitServerTick": 105746,
+          "shotId": "5e28e19c-64b4-4e78-80aa-feba0c886212",
+          "projectileUuid": "d24c1b6b-7d68-47c6-aa8e-8f21b4438f09",
+          "launchPosition": [
+            745.8412168042524,
+            79.0,
+            -556.2744988453003
+          ],
+          "victimPosition": [
+            732.996977150695,
+            66.0,
+            -542.273801566346
+          ],
+          "damage": 2.2272005,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Pontoonman31",
+          "target": "Uncomfy_",
+          "projectile": "Arrow",
+          "distance": 22.398801751607174,
+          "horizontal": 22.398651076799354,
+          "matchSeconds": 4036.05,
+          "timestampUtc": "2026-12-05T04:34:07.852214099Z",
+          "launchServerTick": 102583,
+          "hitServerTick": 102591,
+          "shotId": "227a13f2-c973-49ec-a091-6ebbe4e323bd",
+          "projectileUuid": "ef5eb423-be2a-40d5-b7fa-bd4af568f14d",
+          "launchPosition": [
+            746.1031738528626,
+            62.0,
+            -164.52182026460363
+          ],
+          "victimPosition": [
+            768.0036725658215,
+            62.08215745611704,
+            -169.21945011207893
+          ],
+          "damage": 0.57960033,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "toastiertooth88",
+          "projectile": "Arrow",
+          "distance": 21.41679929362572,
+          "horizontal": 21.227161321885376,
+          "matchSeconds": 4090.8,
+          "timestampUtc": "2026-12-05T04:35:02.601856847Z",
+          "launchServerTick": 103679,
+          "hitServerTick": 103686,
+          "shotId": "755ef123-b300-42a7-afef-eeb97b069439",
+          "projectileUuid": "49ba611a-caa4-47fd-b9bc-fe27e7d35102",
+          "launchPosition": [
+            789.8686664041074,
+            111.84375002384186,
+            -661.5172323085687
+          ],
+          "victimPosition": [
+            806.2665412442209,
+            109.0,
+            -648.0375409725877
+          ],
+          "damage": 3.312,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Lukeyvonswaggel",
+          "target": "Uncomfy_",
+          "projectile": "Arrow",
+          "distance": 21.392196401588166,
+          "horizontal": 21.388143560577298,
+          "matchSeconds": 4055.65,
+          "timestampUtc": "2026-12-05T04:34:27.449410632Z",
+          "launchServerTick": 102975,
+          "hitServerTick": 102983,
+          "shotId": "a98bed47-6e3e-423e-9fb6-a8c2bf9d19c0",
+          "projectileUuid": "e24f456d-d500-47d3-a951-48911ff38fa1",
+          "launchPosition": [
+            765.480809140237,
+            62.11076431274414,
+            -149.5613386201814
+          ],
+          "victimPosition": [
+            753.7480394704028,
+            62.5271558547541,
+            -167.44414602960347
+          ],
+          "damage": 0.80640006,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "toastiertooth88",
+          "projectile": "Arrow",
+          "distance": 19.334462284534034,
+          "horizontal": 16.646802238395935,
+          "matchSeconds": 4055.95,
+          "timestampUtc": "2026-12-05T04:34:27.750736222Z",
+          "launchServerTick": 102982,
+          "hitServerTick": 102989,
+          "shotId": "03f1f1e9-39af-4266-9fdc-15bef1eceee6",
+          "projectileUuid": "e193e94f-71af-445c-a15e-183c3c0dc041",
+          "launchPosition": [
+            736.0011115638304,
+            84.16610926093821,
+            -647.6999999880791
+          ],
+          "victimPosition": [
+            737.6589419831163,
+            94.0,
+            -664.2640460839203
+          ],
+          "damage": 3.8026667,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "OyGod",
+          "projectile": "Arrow",
+          "distance": 18.86183336566776,
+          "horizontal": 18.771503503017566,
+          "matchSeconds": 4095.2,
+          "timestampUtc": "2026-12-05T04:35:07.000984481Z",
+          "launchServerTick": 103767,
+          "hitServerTick": 103774,
+          "shotId": "edaaae56-ad41-404d-85cb-bceb118bc803",
+          "projectileUuid": "a7ab05f9-9eb3-487f-a28a-08cfb68ac285",
+          "launchPosition": [
+            792.5084392753375,
+            111.84375002384186,
+            -659.566006721801
+          ],
+          "victimPosition": [
+            809.0418322527871,
+            110.0,
+            -650.6768976316266
+          ],
+          "damage": 2.5984,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Uncomfy_",
+          "target": "Pontoonman31",
+          "projectile": "Arrow",
+          "distance": 17.849314034619237,
+          "horizontal": 17.848970356115156,
+          "matchSeconds": 4031.4,
+          "timestampUtc": "2026-12-05T04:34:03.201340257Z",
+          "launchServerTick": 102492,
+          "hitServerTick": 102498,
+          "shotId": "a2530697-7acc-497e-8240-43d9f36bf0da",
+          "projectileUuid": "4ca2b94c-7ddc-4d6d-80ea-7f228984d653",
+          "launchPosition": [
+            759.7760181340044,
+            62.11076431274413,
+            -177.350387800721
+          ],
+          "victimPosition": [
+            748.1890121273078,
+            62.0,
+            -163.7736785317466
+          ],
+          "damage": 3.6000004,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "Dholepack",
+          "projectile": "Arrow",
+          "distance": 16.594290090754807,
+          "horizontal": 16.473325821342915,
+          "matchSeconds": 2204.15,
+          "timestampUtc": "2026-12-05T04:03:08.884655258Z",
+          "launchServerTick": 65946,
+          "hitServerTick": 65953,
+          "shotId": "76c4ba72-2f0f-410a-a310-514abff4e304",
+          "projectileUuid": "7dc2ec83-5a88-4935-ad84-b4621c726e2e",
+          "launchPosition": [
+            -300.9230662705424,
+            67.0,
+            523.3250290480189
+          ],
+          "victimPosition": [
+            -291.35690645241806,
+            65.0,
+            509.9138751099632
+          ],
+          "damage": 3.12,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "OyGod",
+          "projectile": "Arrow",
+          "distance": 16.335257361013017,
+          "horizontal": 15.637745009496877,
+          "matchSeconds": 4099.3,
+          "timestampUtc": "2026-12-05T04:35:11.100027095Z",
+          "launchServerTick": 103850,
+          "hitServerTick": 103856,
+          "shotId": "be26d8ae-ccfa-4b0e-a532-6c53820e0d6e",
+          "projectileUuid": "50354fe7-1b58-4a98-98c0-f590116da724",
+          "launchPosition": [
+            809.2169804632399,
+            110.84375002384186,
+            -649.5283861639629
+          ],
+          "victimPosition": [
+            814.1690855919484,
+            106.1212968405392,
+            -634.6954591508523
+          ],
+          "damage": 7.2352,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "coleam",
+          "target": "ButterToastfish",
+          "projectile": "Arrow",
+          "distance": 13.012449762317003,
+          "horizontal": 12.934738066697168,
+          "matchSeconds": 4012.0,
+          "timestampUtc": "2026-12-05T04:33:43.801732694Z",
+          "launchServerTick": 102105,
+          "hitServerTick": 102110,
+          "shotId": "8a59d2ba-c0e7-4e65-8845-346fbfd016fe",
+          "projectileUuid": "761dcdf9-bca2-4381-bba3-f0e290d0f92e",
+          "launchPosition": [
+            696.3154230812696,
+            70.0,
+            -645.4117346387338
+          ],
+          "victimPosition": [
+            706.9862125185149,
+            71.41999998688698,
+            -652.7221177778066
+          ],
+          "damage": 2.4746666,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Nickitar",
+          "target": "Karova",
+          "projectile": "Arrow",
+          "distance": 12.79277298655166,
+          "horizontal": 12.79277298655166,
+          "matchSeconds": 4028.9,
+          "timestampUtc": "2026-12-05T04:34:00.701901252Z",
+          "launchServerTick": 102443,
+          "hitServerTick": 102448,
+          "shotId": "d4ae9b6c-21ae-414d-b55a-73e38d291d87",
+          "projectileUuid": "d72bb6ed-87b8-4d5a-9c16-851e6cedf22c",
+          "launchPosition": [
+            681.7544383919807,
+            71.0,
+            -597.186948676731
+          ],
+          "victimPosition": [
+            690.5647409084222,
+            71.0,
+            -587.911518214794
+          ],
+          "damage": 2.6112003,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "coleam",
+          "target": "ButterToastfish",
+          "projectile": "Arrow",
+          "distance": 11.230437323377323,
+          "horizontal": 11.050915006202267,
+          "matchSeconds": 4013.3,
+          "timestampUtc": "2026-12-05T04:33:45.101400585Z",
+          "launchServerTick": 102132,
+          "hitServerTick": 102136,
+          "shotId": "51f9e0c6-c15d-44f3-b725-4ce742c95b4e",
+          "projectileUuid": "e3ac8116-6df4-4335-aa1b-bd416a24ee5f",
+          "launchPosition": [
+            701.3908208837179,
+            70.0,
+            -649.616429078956
+          ],
+          "victimPosition": [
+            711.1631128260727,
+            72.0,
+            -654.7763741046024
+          ],
+          "damage": 2.0906668,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "OyGod",
+          "projectile": "Arrow",
+          "distance": 9.692148766409247,
+          "horizontal": 9.688632390775213,
+          "matchSeconds": 4101.6,
+          "timestampUtc": "2026-12-05T04:35:13.398773575Z",
+          "launchServerTick": 103899,
+          "hitServerTick": 103902,
+          "shotId": "0c5cb069-3056-4323-8776-9e10eaa3b6f8",
+          "projectileUuid": "198554d9-23f8-4311-a0c2-71d49abf69f1",
+          "launchPosition": [
+            813.4219388635694,
+            104.84375002384186,
+            -631.5499857295486
+          ],
+          "victimPosition": [
+            813.8825696614725,
+            104.58269426996996,
+            -621.8723095171719
+          ],
+          "damage": 3.9424005,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "Pontoonman31",
+          "projectile": "Arrow",
+          "distance": 9.374768325092496,
+          "horizontal": 9.37475302447522,
+          "matchSeconds": 4215.8,
+          "timestampUtc": "2026-12-05T04:37:07.597312531Z",
+          "launchServerTick": 106182,
+          "hitServerTick": 106186,
+          "shotId": "679618e6-cb5b-4f19-9dc0-c2478e15907e",
+          "projectileUuid": "71c05bc5-4918-47ec-971e-2ac802b0e3a4",
+          "launchPosition": [
+            708.4031353836835,
+            63.0,
+            -546.178859023639
+          ],
+          "victimPosition": [
+            702.7679880074216,
+            62.98306248984432,
+            -538.6867893284402
+          ],
+          "damage": 1.9471972,
+          "fatal": true,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Pontoonman31",
+          "target": "Uncomfy_",
+          "projectile": "Arrow",
+          "distance": 8.893571834608638,
+          "horizontal": 8.892615176503522,
+          "matchSeconds": 4043.4,
+          "timestampUtc": "2026-12-05T04:34:15.201027532Z",
+          "launchServerTick": 102735,
+          "hitServerTick": 102738,
+          "shotId": "24a8883a-5309-4a01-a8d7-d16b2a106617",
+          "projectileUuid": "7d02a8ed-a511-4d9e-9174-70f21c3940cc",
+          "launchPosition": [
+            748.3654492574996,
+            62.0,
+            -165.76382032064808
+          ],
+          "victimPosition": [
+            756.6388955875607,
+            61.8695572924105,
+            -169.02398757110916
+          ],
+          "damage": 1.5875998,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "Pontoonman31",
+          "projectile": "Arrow",
+          "distance": 7.351685479158904,
+          "horizontal": 7.283356326891874,
+          "matchSeconds": 4206.3,
+          "timestampUtc": "2026-12-05T04:36:58.097512713Z",
+          "launchServerTick": 105993,
+          "hitServerTick": 105996,
+          "shotId": "32ca110b-6516-45f1-a6a7-bd8fafff0c20",
+          "projectileUuid": "4727cb73-0c9f-49c0-8af6-ec5e42de13e2",
+          "launchPosition": [
+            730.9243278448722,
+            66.0,
+            -543.3727683417599
+          ],
+          "victimPosition": [
+            723.7629218696824,
+            67.0,
+            -544.6999999880791
+          ],
+          "damage": 5.184001,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Misrok",
+          "target": "Pontoonman31",
+          "projectile": "Arrow",
+          "distance": 7.003806767900536,
+          "horizontal": 6.991755505830639,
+          "matchSeconds": 4214.85,
+          "timestampUtc": "2026-12-05T04:37:06.646515159Z",
+          "launchServerTick": 106163,
+          "hitServerTick": 106167,
+          "shotId": "5a07886f-7851-4a26-a29a-032638abf9dc",
+          "projectileUuid": "202b01e1-815a-4033-957e-0b30bfb0439b",
+          "launchPosition": [
+            707.6809170428284,
+            63.0,
+            -546.2211432686348
+          ],
+          "victimPosition": [
+            703.8442893785124,
+            62.58931254124785,
+            -540.3760655772163
+          ],
+          "damage": 2.2272003,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Pontoonman31",
+          "target": "Misrok",
+          "projectile": "Arrow",
+          "distance": 6.480577229517401,
+          "horizontal": 6.466519436962557,
+          "matchSeconds": 4214.55,
+          "timestampUtc": "2026-12-05T04:37:06.348177403Z",
+          "launchServerTick": 106157,
+          "hitServerTick": 106161,
+          "shotId": "3eb111d8-7eda-4cd3-b3a2-27b3c6284d19",
+          "projectileUuid": "5388e245-0609-4216-b95b-0a3ac84b72f5",
+          "launchPosition": [
+            704.1464906769849,
+            62.57337651362719,
+            -540.8067856580968
+          ],
+          "victimPosition": [
+            707.6136678807139,
+            63.0,
+            -546.2652246168611
+          ],
+          "damage": 1.4976,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "ButterDuckys",
+          "target": "ButterToastfish",
+          "projectile": "Arrow",
+          "distance": 4.453505080769789,
+          "horizontal": 4.0412619700111705,
+          "matchSeconds": 4262.3,
+          "timestampUtc": "2026-12-05T04:37:54.096534576Z",
+          "launchServerTick": 107112,
+          "hitServerTick": 107116,
+          "shotId": "ea141406-4ccc-4f98-8c2c-8dd3619b4300",
+          "projectileUuid": "40bc1256-084d-4d7c-a990-e24d1410effe",
+          "launchPosition": [
+            614.3000000119209,
+            65.0,
+            -445.9946070771274
+          ],
+          "victimPosition": [
+            617.2362260883147,
+            63.128661122569255,
+            -448.7713632310891
+          ],
+          "damage": 0.65828514,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        },
+        {
+          "player": "Pontoonman31",
+          "target": "Misrok",
+          "projectile": "Arrow",
+          "distance": 2.485125051573014,
+          "horizontal": 2.2750486856231835,
+          "matchSeconds": 4210.5,
+          "timestampUtc": "2026-12-05T04:37:02.298059106Z",
+          "launchServerTick": 106078,
+          "hitServerTick": 106080,
+          "shotId": "6cd58e7b-7ab2-4371-b225-92be263bd067",
+          "projectileUuid": "d504aa55-4435-4f76-908e-0af92881d407",
+          "launchPosition": [
+            715.4503289376232,
+            63.0,
+            -544.4166527693451
+          ],
+          "victimPosition": [
+            717.7252678319454,
+            64.0,
+            -544.439003363429
+          ],
+          "damage": 1.1999999,
+          "fatal": false,
+          "log": "damage-20261205-030110-077-2fa1fb8d.csv"
+        }
+      ]
+    }
+  }
+}

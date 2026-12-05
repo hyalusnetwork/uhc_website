@@ -8,5 +8,16 @@
     "estimated": true,
     "source": "analysis/s37-longest-arrow/outputs/S37-longest-arrow-report.txt",
     "coverage": "Longest identifiable shot among hits with recorded launches; other hits have unknown distances."
+  },
+  {
+    "season": 39,
+    "player": "Nickitar",
+    "target": "Arboly",
+    "projectile": "Arrow",
+    "distance": 66.73119214005573,
+    "estimated": false,
+    "distanceMethod": "Recorded shooter release position to victim position at hit (3D).",
+    "source": "references/long-shot-audit-s38-s39.json",
+    "coverage": "All 59 damaging enemy projectile hits in the official match window have matched, verified launch records."
   }
 ]
