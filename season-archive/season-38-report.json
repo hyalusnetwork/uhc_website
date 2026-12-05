@@ -1925,5 +1925,15 @@
   ],
   "teamNames": {
     "Purple": "Brookings Gang"
-  }
+  },
+  "bossDeaths": [
+    {
+      "id": "ender-dragon",
+      "name": "Ender Dragon",
+      "killer": "Nickitar",
+      "seconds": 2091,
+      "elapsedTicks": 41829,
+      "timestampUtc": "2026-12-05T02:27:54.234746088Z"
+    }
+  ]
 }

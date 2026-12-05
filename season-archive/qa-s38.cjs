@@ -10,7 +10,10 @@ eval(harness+`
   for(const width of [390,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});
    const state=await evaluate("(()=>{document.querySelector('#season-38').scrollIntoView();const s=window.UHC_DATA.find(s=>s.id===38),card=document.querySelector('#season-38');return {rows:card.querySelectorAll('tbody tr').length,text:card.textContent,width:document.documentElement.scrollWidth,view:innerWidth,broken:[...card.querySelectorAll('img')].filter(i=>!i.complete||!i.naturalWidth).length,seconds:s.seconds,winner:s.winnerColor};})()");
-   assert.equal(state.rows,24);assert.equal(state.seconds,2091);assert.equal(state.winner,'Turquoise');
+   assert.equal(state.rows,25);assert.equal(state.seconds,2091);assert.equal(state.winner,'Turquoise');
+   const dragon=await evaluate("(()=>{const row=document.querySelector('#season-38 [data-boss-death=ender-dragon]');return {text:row?.textContent,index:[...row.parentElement.children].indexOf(row),killer:row.querySelector('a')?.getAttribute('href')};})()");
+   assert(dragon.text.includes('Ender Dragon')&&dragon.text.includes('was slain by Nickitar')&&dragon.text.includes('0:34:51'));
+   assert.equal(dragon.index,2);assert.equal(dragon.killer,'#player-Nickitar');
    assert(!state.text.includes('Winner:'));assert(state.text.includes('0:34:51'));assert(state.width<=state.view+1);
    const order=await evaluate("[...document.querySelectorAll('#season-38 tbody tr .player-cell .player-name')].map(button=>button.textContent)");
    assert.deepEqual(order.slice(-3),['Nickitar','OyGod','Uncomfy_']);

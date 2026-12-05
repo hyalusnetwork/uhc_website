@@ -1,5 +1,7 @@
 # UHC Season Archive
 
+S38 includes an Ender Dragon death row at 0:34:51, credited to Nickitar from the fatal damage log. It appears after Caenum_'s 0:34:50 death and before the surviving players. Boss deaths are separate match events, so they do not add a participant or PVP/PVE player death. Surviving winners remain at the bottom.
+
 Season headers omit the winner label. Results tables place living winners after all other player rows, preserving the order within each group. Dead winning teammates retain their elimination position. Header portraits follow the same display order. Recorded winners remain available to statistics and the season information dialog.
 
 Long Shot is audited for S38 and S39 in `references/long-shot-audit-s38-s39.json`. S38 has no qualifying PVP projectile hits and receives no award. S39 has 61 damaging player projectile hits before the official end: two friendly hits are excluded, and all 59 enemy hits have matching launch records. Nickitar's bow hit on Arboly at 54:51.6 wins: 66.73119214005573 blocks in 3D (66.12149426951144 horizontally). The logger measures from the shooter's recorded release position to the victim's recorded position at damage; this is not a reconstructed arrow collision point. The winner is imported through `references/long-shots.json`, preserving the existing S37 entry. Run `node verify-long-shots-s38-s39.cjs` after refresh.

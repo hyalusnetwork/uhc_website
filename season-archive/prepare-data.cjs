@@ -52,6 +52,15 @@ const seasons = namedRows(2).map(r => {
   if(report)for(const player of roster){const detail=report.players[player.name];if(!detail)throw Error('Missing modern report player: '+player.name);if(detail.finalHearts!=null&&!player.type&&!player.death)player.finalHearts=detail.finalHearts;if(detail.roamer)player.roamer=true;}
   return {id,date:new Date(Date.UTC(1899,11,30)+Number(r.Date)*86400000).toISOString().slice(0,10),teamSize:Number(r['Team Size']),mode,hasRoamers,dragon:Number(r['Ender Dragon'])===1,version:id===22&&String(version)==='1.1'?'1.10':version,seconds:recordedSeconds??Math.max(0,...roster.map(p=>p.seconds||0)),players:roster,crown,teamJoins:events,...(winnerColor?{winnerColor,victoryReason:r['Victory Reason']||'Recorded victory',recordedEnd:true}:{}),...(report?{notes:report.notes||['Results stop at the recorded dragon victory. Later play is excluded.','Nonzero mining totals for players alive at victory are unavailable. Team names were not recorded.']}:{} )};
 });
+for(const report of modernReports){
+ if(!report.bossDeaths?.length)continue;
+ const season=seasons.find(season=>season.id===report.season);
+ if(!season||new Set(report.bossDeaths.map(event=>event.id)).size!==report.bossDeaths.length)throw Error('Invalid boss death events for S'+report.season);
+ for(const event of report.bossDeaths){
+  if(!event.id||!event.name||!Number.isInteger(event.seconds)||event.seconds<0||event.seconds>season.seconds||!season.players.some(player=>player.name===event.killer))throw Error('Invalid boss death event for S'+report.season);
+ }
+ season.bossDeaths=report.bossDeaths;
+}
 if(teamJoins.some(e=>!seasons.some(s=>s.id===e.season)))throw Error('Team-joining event references an unknown season');
 if(!seasons.length||new Set(seasons.map(s=>s.id)).size!==seasons.length||players.some(p=>!seasons.some(s=>s.id===p.season))) throw Error('Source reconciliation failed: missing or duplicate season metadata');
 for (const [id, heartsByPlayer] of Object.entries(survivorHearts)) {
