@@ -50,6 +50,15 @@ assert.equal(season.players.find(p=>p.name==='Arboly').metrics[0],38);
 assert.equal(season.players.find(p=>p.name==='LightningMaster9').metrics[1],6);
 // A recorded dragon winner must override survivors from several teams.
 const {buildProfiles}=require('./profile-engine.cjs');
+const raw=JSON.parse(fs.readFileSync('../workbook-extracted.json','utf8').replace(/^\uFEFF/,''));
+const endAwards=raw[3].rows.slice(1).map(row=>Object.fromEntries(row.cells.map(cell=>[cell.cell.replace(/\d/g,''),cell.value]))).filter(row=>Number(row.A)===38&&row.B==='The End?');
+assert.deepEqual(endAwards.map(row=>row.C).sort(),['Caenum_','Nickitar','OyGod','Uncomfy_']);
+const endProfiles=buildProfiles([season],[],endAwards.map(row=>({season:38,stat:row.B,name:row.C})));
+for(const name of ['Caenum_','Nickitar','OyGod','Uncomfy_']){
+ assert(endProfiles.allPlayers.find(player=>player.name===name).trophies.some(t=>t.key==='the-end'&&t.events.filter(event=>event.season===38).length===1));
+ const published=profiles.profiles.find(player=>player.name===name);
+ if(published)assert(published.trophies.some(t=>t.key==='the-end'&&t.events.some(event=>event.season===38)));
+}
 const fixture={id:100,teamSize:2,players:[{name:'A',color:'Red'},{name:'B',color:'Blue'}],winnerColor:'Blue',victoryReason:'Ender Dragon defeated'};
 const result=buildProfiles([fixture],[],[]);
 assert.equal(result.allPlayers.find(p=>p.name==='A').history[0].win,false);

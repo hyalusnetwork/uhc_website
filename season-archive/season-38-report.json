@@ -610,7 +610,10 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "achievements": [
+        "The End?"
+      ]
     },
     "OyGod": {
       "color": "Turquoise",
@@ -673,7 +676,10 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "achievements": [
+        "The End?"
+      ]
     },
     "Uncomfy_": {
       "color": "Turquoise",
@@ -768,7 +774,10 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "achievements": [
+        "The End?"
+      ]
     },
     "Caenum_": {
       "color": "Turquoise",
@@ -847,7 +856,10 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "achievements": [
+        "The End?"
+      ]
     },
     "Sllipp": {
       "color": "Purple",
@@ -1894,7 +1906,8 @@
       "Results stop at the recorded dragon victory, as requested. Pregame arena and post-victory actions are excluded.",
       "Four finishers had zero recorded regular or absorption damage and receive Ironman: ButterDuckys, Enzo_, Happy_Guy555 and toastiertooth88. None won, so none receives Perfect Ironman.",
       "Purple Team is Brookings Gang (user-confirmed). Other team names are not recorded.",
-      "Health, item consumption, pearls, blaze kills, dragon damage, and crystal destruction are bounded by the victory event."
+      "Health, item consumption, pearls, blaze kills, dragon damage, and crystal destruction are bounded by the victory event.",
+      "User confirmed The End? for every S38 Turquoise member: Caenum_, Nickitar, OyGod and Uncomfy_."
     ],
     "miningReconciliation": "Dholepack lifetime statistics include five extra diamond and five extra iron ores absent from the reset match counters. The match counters take precedence for those ores.",
     "miningPolicy": "Use the saved ore totals, following the user clarification that there was no believed postgame mining. S39 snapshot timing remains documented."
