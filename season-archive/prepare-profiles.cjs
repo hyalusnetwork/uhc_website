@@ -26,7 +26,23 @@ if(!bios.includes(tulltull))bios.push(tulltull);
 const tulltullAliases=tulltull.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
 if(!tulltullAliases)tulltull.cells.push({value:'Formerly Known As: Nocturn2'});
 else if(!/\bNocturn2\b/i.test(tulltullAliases.value))tulltullAliases.value+=', Nocturn2';
+// These report names already map to the same historical players in the S37 import.
+for(const [canonical,alias] of [['pontoonman','Pontoonman31'],['Lukeyvonswaggle','Lukeyvonswaggel']]){
+ let bio=bios.find(b=>b.name.toLowerCase()===canonical.toLowerCase());
+ if(!bio){bio={name:canonical,cells:[]};bios.push(bio);}
+ const cell=bio.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
+ if(!cell)bio.cells.push({value:'Formerly Known As: '+alias});
+ else if(!String(cell.value).split(/[,\s]+/).includes(alias))cell.value+=', '+alias;
+}
 const output=buildProfiles(window.UHC_DATA,bios,specials);
+const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(read);
+for(const report of modernReports)for(const [name,record] of Object.entries(report.players)){
+ const person=output.allPlayers.find(p=>(output.identities[name.toLowerCase()]||name)===p.name);
+ const game=person?.history.find(h=>h.season===report.season);
+ if(!game)throw Error('Modern report player missing: S'+report.season+' '+name);
+ game.damage=record.damage;
+ if(Object.keys(record.potions||{}).length)game.potionBreakdown=record.potions;
+}
 const damage=read('season-37-damage.json');
 const roster=window.UHC_DATA.find(s=>s.id===damage.season).players;
 const reportNames={Lukeyvonswaggel:'Lukeyvonswaggle',Pontoonman31:'pontoonman',Pecus__:'Pecus'};
@@ -175,13 +191,20 @@ for(const event of pveSources){
 for(const [name,[,,healthLost]] of Object.entries(damage.players)){
  if(Math.abs((damageTotals.get(name)||0)-healthLost/2)>1e-6)throw Error('PvE damage total mismatch for '+name);
 }
+for(const report of modernReports)for(const [name,record] of Object.entries(report.players)){
+ for(const entry of record.damage.breakdown.pve){
+  if(!causes.has(entry.name))causes.set(entry.name,new Map());
+  const people=causes.get(entry.name),canonical=identity(name);
+  people.set(canonical,(people.get(canonical)||0)+entry.red);
+ }
+}
 const damageRows=[...causes].map(([cause,people])=>[
  cause,[...people.values()].reduce((total,value)=>total+value,0),
  [...people.keys()]
 ]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
 stats.tables.splice(stats.tables.findIndex(t=>t.id==='pve')+1,0,{
  id:'mob-damage',title:'Mob Damage',
- note:'Season 37 · Regular hearts lost to mobs and environmental damage. Absorption is excluded.',
+ note:'Seasons '+[37,...modernReports.map(report=>report.season)].join(', ')+' · Regular hearts lost to mobs and environmental damage. Absorption is excluded.',
  columns:[['Source','entity'],['Hearts lost','number'],['Players','players']],
  rows:damageRows,
  breakdown:Object.fromEntries([...causes].map(([cause,people])=>[cause,[...people].sort((a,b)=>b[1]-a[1])]))
@@ -194,9 +217,16 @@ for(const hit of heartHits){
  const people=combatEnvironment.get(source),entry=people.get(name)||{red:0,yellow:0};
  entry.red+=hit.red/2;entry.yellow+=hit.yellow/2;people.set(name,entry);
 }
+for(const report of modernReports)for(const [name,record] of Object.entries(report.players)){
+ for(const entry of record.damage.breakdown.pvpEnvironment){
+  if(!combatEnvironment.has(entry.name))combatEnvironment.set(entry.name,new Map());
+  const people=combatEnvironment.get(entry.name),canonical=identity(name),previous=people.get(canonical)||{red:0,yellow:0};
+  people.set(canonical,{red:previous.red+entry.red,yellow:previous.yellow+entry.yellow});
+ }
+}
 stats.tables.splice(stats.tables.findIndex(t=>t.id==='mob-damage')+1,0,{
  id:'pvp-environment',title:'PVP Environmental Damage',menuTitle:'PVP Enviro. Damage',
- note:'Season 37 · Combat-related burning, confirmed combat falls, and Ender Pearl damage. Excluded from ranking penalties.',
+ note:'Seasons '+[37,...modernReports.map(report=>report.season)].join(', ')+' · Combat-related burning, confirmed combat falls, and Ender Pearl damage. Excluded from ranking penalties.',
  columns:[['Source','entity'],['Hearts lost','number'],['Players','players']],
  rows:[...combatEnvironment].map(([cause,people])=>[cause,[...people.values()].reduce((n,v)=>n+v.red,0),[...people.keys()]]).sort((a,b)=>b[1]-a[1]),
  breakdown:Object.fromEntries([...combatEnvironment].map(([cause,people])=>[cause,[...people].map(([name,v])=>[name,v.red]).sort((a,b)=>b[1]-a[1])])),
@@ -211,9 +241,9 @@ const historicalProfiles=buildProfiles(historicalSeasons,bios,specials);
 const playerRankings=buildPlayerRankings(historicalProfiles,historicalSeasons);
 const {buildSeasonGrades}=require('./season-grades.cjs');
 playerRankings.classicGrades=buildSeasonGrades(output,window.UHC_DATA,window.UHC_DATA.filter(s=>s.id<=36).map(s=>s.id),{classic:true,excludeMetrics:['pveDamage','enemyDamage','friendlyDamage','diamondOre','goldOre']});
-playerRankings.seasonGrades=buildSeasonGrades(output,window.UHC_DATA,[damage.season]);
+playerRankings.seasonGrades=buildSeasonGrades(output,window.UHC_DATA,[damage.season,...modernReports.map(report=>report.season)]);
 const {buildCombinedRankings}=require('./combined-rankings.cjs');
-const objectiveReports=fs.existsSync('season-objectives.json')?read('season-objectives.json'):{};
+const objectiveReports={...(fs.existsSync('season-objectives.json')?read('season-objectives.json'):{}),...Object.fromEntries(modernReports.filter(report=>report.objectives).map(report=>[report.season,report.objectives]))};
 playerRankings.combinedGrades=buildCombinedRankings(
  playerRankings.classicGrades,playerRankings.seasonGrades,output,
  objectiveReports

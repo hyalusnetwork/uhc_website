@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const raw = JSON.parse(fs.readFileSync('../workbook-extracted.json', 'utf8').replace(/^\uFEFF/, ''));
 const displayName=value=>typeof value==='string'?value.replace(/\barecue\b/gi,'Happy_Guy555'):value;
 const survivorHearts = require('./references/survivor-hearts.json');
+const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(name=>JSON.parse(fs.readFileSync(name,'utf8')));
 const rows = s => raw[s - 1].rows.slice(1).map(r => Object.fromEntries(r.cells.map(c => [c.cell.replace(/\d/g, ''), displayName(c.value)]))).filter(r => r.A);
 const namedRows = s => {
   if(!raw[s-1])return [];
@@ -43,7 +44,13 @@ const seasons = namedRows(2).map(r => {
   const events=[...joins.values()].sort((a,b)=>a.seconds-b.seconds);
   const formed=new Set();for(const event of events){if(mode==='Find Your Team'&&!formed.has(event.color)&&event.names.length>1)event.kind='formed';formed.add(event.color);}
   const version=r.Version;
-  return {id,date:new Date(Date.UTC(1899,11,30)+Number(r.Date)*86400000).toISOString().slice(0,10),teamSize:Number(r['Team Size']),mode,hasRoamers,dragon:Number(r['Ender Dragon'])===1,version:id===22&&String(version)==='1.1'?'1.10':version,seconds:Math.max(0,...roster.map(p=>p.seconds||0)),players:roster,crown,teamJoins:events};
+  const recordedSeconds=r['Match Time']==null?null:Math.round(Number(r['Match Time'])*86400);
+  const winnerColor=r['Winning Team']||null;
+  if(winnerColor&&!roster.some(player=>player.color===winnerColor))throw Error('Recorded winner is absent from S'+id);
+  if(recordedSeconds!=null&&(!Number.isFinite(recordedSeconds)||recordedSeconds<Math.max(0,...roster.map(p=>p.seconds||0))))throw Error('Invalid recorded match time for S'+id);
+  const report=modernReports.find(report=>report.season===id);
+  if(report)for(const player of roster){const detail=report.players[player.name];if(!detail)throw Error('Missing modern report player: '+player.name);if(detail.finalHearts!=null&&!player.type&&!player.death)player.finalHearts=detail.finalHearts;}
+  return {id,date:new Date(Date.UTC(1899,11,30)+Number(r.Date)*86400000).toISOString().slice(0,10),teamSize:Number(r['Team Size']),mode,hasRoamers,dragon:Number(r['Ender Dragon'])===1,version:id===22&&String(version)==='1.1'?'1.10':version,seconds:recordedSeconds??Math.max(0,...roster.map(p=>p.seconds||0)),players:roster,crown,teamJoins:events,...(winnerColor?{winnerColor,victoryReason:r['Victory Reason']||'Recorded victory',recordedEnd:true}:{}),...(report?{notes:['Results stop at the recorded dragon victory. Later play is excluded.','Nonzero mining totals for players alive at victory are unavailable. Team names were not recorded.']}:{} )};
 });
 if(teamJoins.some(e=>!seasons.some(s=>s.id===e.season)))throw Error('Team-joining event references an unknown season');
 if(!seasons.length||new Set(seasons.map(s=>s.id)).size!==seasons.length||players.some(p=>!seasons.some(s=>s.id===p.season))) throw Error('Source reconciliation failed: missing or duplicate season metadata');

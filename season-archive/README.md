@@ -1,5 +1,11 @@
 # UHC Season Archive
 
+S38 is imported from the supplied `f4860146-e6f4-4b8e-9d88-68dfac0e9c26.zip` save. Results stop at Turquoise's recorded dragon victory after 41,829 match ticks (34:51 displayed), as requested. Of 24 participants, LightningMaster9 and Caenum_ died before victory; all other players survived. Pregame arena activity and later play are excluded. First Damage belongs to Pontoonman31. Three players remained Ironman-eligible at victory, so no individual Ironman is awarded. ButterDuckys retained the Crown.
+
+`UHC_Data.xlsx` now supports optional `Winning Team`, `Match Time` and `Victory Reason` columns in season metadata. A recorded winner takes precedence over survivor-based inference. Recorded match time takes precedence over the last elimination. Historical rows without these fields retain their existing behavior. `season-38-report.json` preserves the bounded health, consumption, objective and damage evidence; normal refresh imports all `season-N-report.json` files and includes their seasons in Modern rankings. The two report-name aliases already recognized for S37 are also recognized in player profiles.
+
+The save continued after victory. Nonzero mining totals for players alive at victory cannot be separated from later mining and remain blank; verified zeroes and the two players who died before victory retain their known counts. Team names were not recorded and remain blank. No post-victory enchanted-apple achievements are imported. Run `node verify-s38.cjs`, `node verify-combined-rankings.cjs`, `node verify-ranking-history.cjs` and `node verify-asset-versioning.cjs` after refreshing.
+
 About is an illustrated field guide based on `references/about-user.md`, with the supplied End Portal photograph in `dist/images/end-portal.webp`. Its markup is preserved in `about-page.html`; `revamp-about.cjs` regenerates it and updates the About section in `dist/index.html`. Styling lives in `dist/about.css`. `make-html.cjs` embeds the photograph, item icons, and About styles into `../UHC.html` for offline use. `qa-about-revamp.cjs` checks section navigation, Crown entry, image loading, runtime errors, and widths from 320 to 1440 pixels against headless Edge on port 9232.
 
 Open `dist/index.html` in a browser. This is a buildless website and also works from a static web host.

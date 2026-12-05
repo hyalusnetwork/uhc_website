@@ -32,8 +32,8 @@ function buildTrivia(seasons,data,stats,references){
   for(const [direction,prefix] of [['min','Fastest'],['max','Latest']]){const times=rows.map(r=>parseTime(r[timeColumn])),extreme=Math[direction](...times);addRecord(`${direction}-${id}`,`${prefix} ${label}`,category,extreme,'time',rows.filter(r=>parseTime(r[timeColumn])===extreme).flatMap(r=>(Array.isArray(r[nameColumn])?r[nameColumn]:[r[nameColumn]]).map(name=>({name,season:r[0]}))),'Elapsed time from the beginning of the match.','Single season',id==='first-blood'?'golden-sword':'creeper');}
  }
  const durations=seasons.map(s=>({season:s.id,value:s.seconds}));
- top('longest','Longest match','seasons',durations,'time','Match duration uses the last recorded elimination; there is no separate match-end field.','Season record','helmet');
- const shortest=Math.min(...durations.map(s=>s.value));addRecord('shortest','Shortest match','seasons',shortest,'time',durations.filter(s=>s.value===shortest),'Last recorded elimination time.','Season record','helmet');
+ top('longest','Longest match','seasons',durations,'time','Match duration uses the recorded match end when available, otherwise the last recorded elimination.','Season record','helmet');
+ const shortest=Math.min(...durations.map(s=>s.value));addRecord('shortest','Shortest match','seasons',shortest,'time',durations.filter(s=>s.value===shortest),'Recorded match end when available, otherwise the last recorded elimination.','Season record','helmet');
  top('most-pvp','Most PVP deaths in a season','combat',seasons.map(s=>({season:s.id,value:s.players.filter(p=>p.type==='PVP').length})),'deaths','Recorded PVP deaths, excluding Team Kills.','Season record','diamond-sword');
  top('most-pve','Most PVE deaths in a season','survival',seasons.map(s=>({season:s.id,value:s.players.filter(p=>p.type==='PVE').length})),'deaths','Recorded PVE deaths.','Season record','creeper');
  top('most-players','Largest match','participation',seasons.map(s=>({season:s.id,value:s.players.length})),'players','All recorded participants.','Season record','helmet');

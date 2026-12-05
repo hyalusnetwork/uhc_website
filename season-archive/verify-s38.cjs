@@ -1,0 +1,45 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const window={};
+for(const file of ['data.js','profiles.js','stats-data.js','rankings-data.js','player-rankings-data.js'])vm.runInNewContext(fs.readFileSync('dist/'+file,'utf8'),{window});
+const report=JSON.parse(fs.readFileSync('season-38-report.json','utf8'));
+const season=window.UHC_DATA.find(s=>s.id===38),profiles=window.UHC_PROFILES;
+assert.equal(season.players.length,24);
+assert.equal(season.date,'2026-12-04');assert.equal(season.seconds,2091);
+assert.equal(season.winnerColor,'Turquoise');assert.equal(season.victoryReason,'Ender Dragon defeated');
+assert.equal(season.players.filter(p=>p.type).length,2);
+assert.deepEqual(Array.from(season.players.filter(p=>p.type),p=>p.name).sort(),['Caenum_','LightningMaster9']);
+assert(season.players.every(p=>!p.seconds||p.seconds<=season.seconds));
+assert.equal(season.players.find(p=>p.name==='Pontoonman31').achievement,'First Damage');
+assert(!season.players.some(p=>p.achievement==='Ironman'));
+assert.equal(season.crown.name,'ButterDuckys');assert.equal(season.crown.acquired,false);
+const winner=profiles.winnerSources.find(s=>s.season===38);
+assert.deepEqual(Array.from(winner.teams),['color:Turquoise']);assert.match(winner.method,/Recorded result/);
+const wins=window.UHC_STATS.tables.find(t=>t.id==='winners').rows.filter(r=>r[0]===38);
+assert.equal(wins.length,1);assert.equal(wins[0][1],'Turquoise');
+for(const person of profiles.profiles){
+ const game=person.history.find(g=>g.season===38);if(!game)continue;
+ const source=season.players.find(p=>p.name===game.recordedName);
+ assert.equal(game.win,source.color==='Turquoise');assert.equal(game.kills,0);assert.equal(game.teamKills,0);
+ const detail=report.players[game.recordedName];
+ for(const part of ['red','yellow'])for(const [field,value] of Object.entries(detail.damage[part])){
+  assert(Math.abs(game.damage[part][field]-value)<1e-8);
+ }
+ assert.equal(source.finalHearts??null,detail.finalHearts);
+}
+assert.equal(profiles.identities.pontoonman31,'pontoonman');
+assert.equal(profiles.identities.lukeyvonswaggel,'Lukeyvonswaggle');
+assert.deepEqual(Array.from(window.UHC_PLAYER_RANKINGS.seasonGrades.seasons),[37,38]);
+const modern=window.UHC_PLAYER_RANKINGS.combinedGrades.modes.modern;
+assert.equal(modern.players.find(p=>p.name==='Nickitar').results.endCrystals.total,7);
+assert.equal(modern.players.find(p=>p.name==='Nickitar').results.blazeKills.total,2);
+assert.equal(modern.players.find(p=>p.name==='Dholepack').results.blazeKills.total,5);
+assert.equal(season.players.find(p=>p.name==='Arboly').metrics[0],null);
+assert.equal(season.players.find(p=>p.name==='LightningMaster9').metrics[1],6);
+// A recorded dragon winner must override survivors from several teams.
+const {buildProfiles}=require('./profile-engine.cjs');
+const fixture={id:100,teamSize:2,players:[{name:'A',color:'Red'},{name:'B',color:'Blue'}],winnerColor:'Blue',victoryReason:'Ender Dragon defeated'};
+const result=buildProfiles([fixture],[],[]);
+assert.equal(result.allPlayers.find(p=>p.name==='A').history[0].win,false);
+assert.equal(result.allPlayers.find(p=>p.name==='B').history[0].win,true);
+assert.throws(()=>buildProfiles([{...fixture,winnerColor:'Missing'}],[],[]),/absent/);
+console.log('Passed S38 victory cutoff, deaths, survivors, Crown, First Damage, aliases, objective counts, unknown mining, damage reconciliation, and explicit winner precedence.');

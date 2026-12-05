@@ -1,0 +1,1657 @@
+{
+  "season": 38,
+  "date": "2026-12-04",
+  "winner": "Turquoise",
+  "reason": "Ender Dragon defeated",
+  "elapsedTicks": 41829,
+  "seconds": 2091,
+  "firstDamage": "Pontoonman31",
+  "players": {
+    "ButterDuckys": {
+      "color": "Yellow",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 10.0
+    },
+    "Arboly": {
+      "color": "Yellow",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 6.5,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 6.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 4.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 7.5
+    },
+    "Pontoonman31": {
+      "color": "Yellow",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Sweet Berry Bush",
+              "red": 1.0,
+              "yellow": 0.0,
+              "sources": [
+                "sweet_berry_bush"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 9.0
+    },
+    "wolf401ofCA": {
+      "color": "Yellow",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.5,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 9.5
+    },
+    "Enzo_": {
+      "color": "Navy",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 10.0
+    },
+    "HunterB4ll": {
+      "color": "Navy",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 9.152501805000004,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 3.22000005,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 6.2000005,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Suffocation",
+              "red": 1.3600006049999998,
+              "yellow": 1.99999998,
+              "sources": [
+                "in_wall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.9300003,
+              "yellow": 0.93000005,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.6625004,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Silverfish",
+              "red": 0.0,
+              "yellow": 0.29000002,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 4.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 5.0
+    },
+    "Misrok": {
+      "color": "Navy",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1.8520002500000001,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 1.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.35200025,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 8.5
+    },
+    "THEEXV": {
+      "color": "Navy",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1.77249905,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 1.77249905,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 8.5
+    },
+    "Nickitar": {
+      "color": "Turquoise",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 8.4480004,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Ender Dragon",
+              "red": 6.3360004,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 1.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.612,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 2.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 4.0
+    },
+    "OyGod": {
+      "color": "Turquoise",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        null,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 7.6860005000000005,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Enderman",
+              "red": 7.6860005000000005,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 1.99999975,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 4.5
+    },
+    "Uncomfy_": {
+      "color": "Turquoise",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 12.427700549999999,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 4.66200035,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Enderman",
+              "red": 2.8182,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 1.9200001,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Ender Dragon",
+              "red": 1.815,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.2125001,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 6.00000025,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 4.0
+    },
+    "Caenum_": {
+      "color": "Turquoise",
+      "death": "was slain by Enderman",
+      "seconds": 2090,
+      "result": "Enderman",
+      "metrics": [
+        0,
+        10,
+        0,
+        2,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 13.999999549999998,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Creeper",
+              "red": 7.5906885,
+              "yellow": 0.0,
+              "sources": [
+                "player_explosion"
+              ]
+            },
+            {
+              "name": "Enderman",
+              "red": 5.969311,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.44000005,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 4.0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "Sllipp": {
+      "color": "Purple",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 2.3016929399999997,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Creeper",
+              "red": 1.23919294,
+              "yellow": 0.0,
+              "sources": [
+                "player_explosion"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.5625,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 8.0
+    },
+    "ButterToastfish": {
+      "color": "Purple",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        1,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 2.0686941500000002,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 2.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Zombie",
+              "red": 0.4317999,
+              "yellow": 1.4204,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Creeper",
+              "red": 1.26729395,
+              "yellow": 0.0,
+              "sources": [
+                "player_explosion"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.3696003,
+              "yellow": 0.5796,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 1.636894225,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 10.0
+    },
+    "Happy_Guy555": {
+      "color": "Purple",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 10.0
+    },
+    "KingPipPap": {
+      "color": "Purple",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 4.7623997,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 3.55968,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Spider",
+              "red": 0.7027197,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 5.5
+    },
+    "Karova": {
+      "color": "Maroon",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "magic",
+              "red": 1.0,
+              "yellow": 0.0,
+              "sources": [
+                "magic"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 9.0
+    },
+    "AdaTheLynn": {
+      "color": "Maroon",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 2.1275005499999997,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "stalagmite",
+              "red": 0.9200001,
+              "yellow": 0.0,
+              "sources": [
+                "stalagmite"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.7475004,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.46000005,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 8.0
+    },
+    "LightningMaster9": {
+      "color": "Maroon",
+      "death": "suffocated in a wall",
+      "seconds": 958,
+      "result": "Suffocation",
+      "metrics": [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 10.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 5.25,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Drowning",
+              "red": 3.0,
+              "yellow": 0.0,
+              "sources": [
+                "drown"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 1.6875,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Suffocation",
+              "red": 0.0625,
+              "yellow": 0.0,
+              "sources": [
+                "in_wall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": null
+    },
+    "skarnerlover69": {
+      "color": "Maroon",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 7.0365,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Falling",
+              "red": 5.0,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 1.224,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.8125,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 3.0
+    },
+    "toastiertooth88": {
+      "color": "Orange",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        null,
+        1,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {
+        "Swiftness": 1
+      },
+      "finalHearts": 10.0
+    },
+    "Dholepack": {
+      "color": "Orange",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1.9696007,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Spider",
+              "red": 0.57960035,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            },
+            {
+              "name": "Suffocation",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "in_wall"
+              ]
+            },
+            {
+              "name": "Skeleton",
+              "red": 0.39000035,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {
+        "Mundane": 3,
+        "Swiftness": 1
+      },
+      "finalHearts": 8.5
+    },
+    "Lukeyvonswaggel": {
+      "color": "Orange",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 2.25250005,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 0.69000005,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "Zombie",
+              "red": 0.5625,
+              "yellow": 0.0,
+              "sources": [
+                "mob_attack"
+              ]
+            },
+            {
+              "name": "stalagmite",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "stalagmite"
+              ]
+            },
+            {
+              "name": "Falling",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {
+        "Swiftness": 1
+      },
+      "finalHearts": 8.0
+    },
+    "coleam": {
+      "color": "Orange",
+      "death": null,
+      "seconds": null,
+      "result": null,
+      "metrics": [
+        null,
+        null,
+        0,
+        0,
+        0,
+        0
+      ],
+      "damage": {
+        "red": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1.6099996799999998,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "yellow": {
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
+        },
+        "breakdown": {
+          "dealt": [],
+          "taken": [],
+          "pve": [
+            {
+              "name": "Skeleton",
+              "red": 1.10999968,
+              "yellow": 0.0,
+              "sources": [
+                "arrow"
+              ]
+            },
+            {
+              "name": "stalagmite",
+              "red": 0.5,
+              "yellow": 0.0,
+              "sources": [
+                "stalagmite"
+              ]
+            }
+          ],
+          "pvpEnvironment": [],
+          "friendlyDealt": [],
+          "friendlyTaken": []
+        },
+        "regained": 0,
+        "regainedLowerBound": false
+      },
+      "potions": {},
+      "finalHearts": 8.5
+    }
+  },
+  "objectives": {
+    "nether": true,
+    "end": true,
+    "players": {
+      "ButterDuckys": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Arboly": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Pontoonman31": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "wolf401ofCA": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Enzo_": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "HunterB4ll": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Misrok": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "THEEXV": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Nickitar": {
+        "blazeKills": 2,
+        "dragonDamage": 361.9999999000001,
+        "endCrystals": 7
+      },
+      "OyGod": {
+        "blazeKills": 0,
+        "dragonDamage": 22.25,
+        "endCrystals": 0
+      },
+      "Uncomfy_": {
+        "blazeKills": 0,
+        "dragonDamage": 15.75,
+        "endCrystals": 3
+      },
+      "Caenum_": {
+        "blazeKills": 0,
+        "dragonDamage": 2.5,
+        "endCrystals": 0
+      },
+      "Sllipp": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "ButterToastfish": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Happy_Guy555": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "KingPipPap": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Karova": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "AdaTheLynn": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "LightningMaster9": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "skarnerlover69": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "toastiertooth88": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Dholepack": {
+        "blazeKills": 5,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "Lukeyvonswaggel": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      },
+      "coleam": {
+        "blazeKills": 0,
+        "dragonDamage": 0,
+        "endCrystals": 0
+      }
+    }
+  },
+  "source": {
+    "archive": "f4860146-e6f4-4b8e-9d88-68dfac0e9c26.zip",
+    "victoryUtc": "2026-12-05T02:27:54.234746088Z",
+    "cutoffServerTick": 31839,
+    "thirdSessionElapsedOffset": 9990,
+    "notes": [
+      "Results stop at the recorded dragon victory, as requested. Pregame arena and post-victory actions are excluded.",
+      "Three players remained Ironman-eligible at victory. No single Ironman award was recorded.",
+      "Nonzero mining counters for players alive at victory cannot be separated from later mining and remain unavailable. Verified zero counts and the two pre-victory deaths retain their mining counts.",
+      "Team names are not recorded in the supplied save. Team colors identify the six rosters.",
+      "Health, item consumption, pearls, blaze kills, dragon damage, and crystal destruction are bounded by the victory event."
+    ]
+  }
+}
