@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "winner": "Red",
   "reason": "Last opposing player eliminated",
-  "seconds": 6565,
+  "seconds": 6465,
   "elapsedTicks": 98459,
   "firstDamage": "Arboly",
   "ironman": "Caenum_",
@@ -14,7 +14,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 5920,
+      "seconds": 5820,
       "metrics": [
         98,
         208,
@@ -182,7 +182,7 @@
       "type": "PVP",
       "death": "was shot by Misrok",
       "result": "Misrok",
-      "seconds": 5858,
+      "seconds": 5758,
       "metrics": [
         21,
         17,
@@ -308,7 +308,7 @@
       "type": "PVE",
       "death": "left the confines of this world",
       "result": "World Border",
-      "seconds": 6321,
+      "seconds": 6221,
       "metrics": [
         0,
         0,
@@ -425,7 +425,7 @@
       "type": "PVP",
       "death": "was shot by THEEXV",
       "result": "THEEXV",
-      "seconds": 5841,
+      "seconds": 5741,
       "metrics": [
         0,
         7,
@@ -542,7 +542,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 5873,
+      "seconds": 5773,
       "metrics": [
         3,
         18,
@@ -1028,7 +1028,7 @@
       "type": "PVE",
       "death": "left the confines of this world",
       "result": "World Border",
-      "seconds": 6333,
+      "seconds": 6233,
       "metrics": [
         6,
         48,
@@ -1206,7 +1206,7 @@
       "type": "PVP",
       "death": "was slain by OyGod",
       "result": "OyGod",
-      "seconds": 5727,
+      "seconds": 5627,
       "metrics": [
         2,
         44,
@@ -1747,7 +1747,7 @@
       "type": "PVP",
       "death": "was shot by Misrok",
       "result": "Misrok",
-      "seconds": 5053,
+      "seconds": 4953,
       "metrics": [
         17,
         21,
@@ -1823,7 +1823,7 @@
       "type": "PVP",
       "death": "was slain by ButterToastfish",
       "result": "ButterToastfish",
-      "seconds": 5753,
+      "seconds": 5653,
       "metrics": [
         3,
         47,
@@ -1970,7 +1970,7 @@
       "type": "PVP",
       "death": "was shot by THEEXV",
       "result": "THEEXV",
-      "seconds": 5740,
+      "seconds": 5640,
       "metrics": [
         1,
         48,
@@ -2119,7 +2119,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 5681,
+      "seconds": 5581,
       "metrics": [
         30,
         132,
@@ -2294,7 +2294,7 @@
       "type": "PVP",
       "death": "tried to swim in lava to escape Nickitar",
       "result": "Nickitar",
-      "seconds": 5747,
+      "seconds": 5647,
       "metrics": [
         56,
         154,
@@ -2436,7 +2436,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 6565,
+      "seconds": 6465,
       "metrics": [
         36,
         72,
@@ -2571,7 +2571,7 @@
       "type": "PVP",
       "death": "was shot by Nickitar",
       "result": "Nickitar",
-      "seconds": 4933,
+      "seconds": 4833,
       "metrics": [
         4,
         12,
@@ -2679,7 +2679,7 @@
       "type": "PVP",
       "death": "was shot by Misrok",
       "result": "Misrok",
-      "seconds": 5008,
+      "seconds": 4908,
       "metrics": [
         0,
         24,
@@ -2806,7 +2806,7 @@
       "type": "PVP",
       "death": "was slain by Nickitar",
       "result": "Nickitar",
-      "seconds": 3828,
+      "seconds": 3728,
       "metrics": [
         0,
         33,
@@ -2909,7 +2909,7 @@
       "type": "PVP",
       "death": "was shot by Enzo_",
       "result": "Enzo_",
-      "seconds": 4995,
+      "seconds": 4895,
       "metrics": [
         0,
         10,
@@ -3023,7 +3023,7 @@
     "Results stop at Uncomfy_'s first death, the confirmed official end. Later play is excluded.",
     "AdaTheLynn disconnected; the exit time is not recorded. wolf401ofCA remained a roamer.",
     "Mining uses the saved ore totals. Team names were not recorded.",
-    "Times show real elapsed time from match initialization, including downtime. Start is inferred from bulk recipe grants with approximately one-second precision."
+    "Times show real elapsed time from the automatic match-start damage recording, including downtime. Console logs verify the start marker. Recipe grants during spreading are not used."
   ],
   "source": {
     "archive": "b3c4b3c5-3cf4-45f9-be1e-decdf6ccc016.zip",
@@ -3044,18 +3044,19 @@
   "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks.",
   "gameSeconds": 4922,
   "timing": {
-    "startUtc": "2026-12-05T02:59:30Z",
+    "startUtc": "2026-12-05T03:01:10.077000Z",
     "endUtc": "2026-12-05T04:48:54.780197546Z",
-    "seconds": 6565,
+    "seconds": 6465,
     "gameSeconds": 4922,
     "startEvidence": {
-      "kind": "bulk recipe grants at match initialization",
-      "participantFiles": 21,
-      "earliestUtc": "2026-12-05T02:59:30+00:00",
-      "latestUtc": "2026-12-05T02:59:31+00:00",
-      "precision": "approximately one second"
+      "kind": "automatic damage logger start immediately after gamestart",
+      "recordingFile": "damage-20261205-030110-077-2fa1fb8d.csv",
+      "recordingStartServerTick": 21871,
+      "consoleFile": "2026-12-04-4.log",
+      "consoleLine": 614,
+      "precision": "approximately one second; game-start function precedes recording initialization"
     },
     "basis": "real elapsed time",
-    "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start inferred from simultaneous recipe grants at match initialization, approximately one-second precision."
+    "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start uses the automatic damage-recording session opened immediately after gamestart; verified against the supplied console logs. Recipe grants occur earlier during player spreading and are not match-start markers."
   }
 }

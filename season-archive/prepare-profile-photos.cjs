@@ -1,5 +1,5 @@
 const fs=require('node:fs');
-const photos=JSON.parse(fs.readFileSync('references/profile-photos.json','utf8'));
+const photos=require('./current-player-names.cjs').currentNames(JSON.parse(fs.readFileSync('references/profile-photos.json','utf8')));
 const ids=new Set();
 for(const photo of photos){
  if(!Number.isInteger(photo.season)||photo.season<1)throw Error('Missing photo season '+photo.id);

@@ -4,7 +4,7 @@
   "winner": "Turquoise",
   "reason": "Ender Dragon defeated",
   "elapsedTicks": 41829,
-  "seconds": 3606,
+  "seconds": 3553,
   "firstDamage": "Pontoonman31",
   "players": {
     "ButterDuckys": {
@@ -782,7 +782,7 @@
     "Caenum_": {
       "color": "Turquoise",
       "death": "was slain by Enderman",
-      "seconds": 3605,
+      "seconds": 3552,
       "result": "Enderman",
       "metrics": [
         0,
@@ -1303,7 +1303,7 @@
     "LightningMaster9": {
       "color": "Maroon",
       "death": "suffocated in a wall",
-      "seconds": 1962,
+      "seconds": 1908,
       "result": "Suffocation",
       "metrics": [
         0,
@@ -1926,7 +1926,7 @@
   "notes": [
     "Results stop at the recorded dragon victory. Later combat is excluded.",
     "Mining uses the saved ore totals. Purple Team was Brookings Gang; the other team names are not recorded.",
-    "Times show real elapsed time from match initialization, including downtime. Start is inferred from bulk recipe grants with approximately one-second precision."
+    "Times show real elapsed time from the automatic match-start damage recording, including downtime. Console logs verify the start marker. Recipe grants during spreading are not used."
   ],
   "teamNames": {
     "Purple": "Brookings Gang"
@@ -1936,7 +1936,7 @@
       "id": "ender-dragon",
       "name": "Ender Dragon",
       "killer": "Nickitar",
-      "seconds": 3606,
+      "seconds": 3553,
       "elapsedTicks": 41829,
       "timestampUtc": "2026-12-05T02:27:54.234746088Z",
       "gameSeconds": 2091
@@ -1944,18 +1944,19 @@
   ],
   "gameSeconds": 2091,
   "timing": {
-    "startUtc": "2026-12-05T01:27:48Z",
+    "startUtc": "2026-12-05T01:28:41.326000Z",
     "endUtc": "2026-12-05T02:27:54.234746088Z",
-    "seconds": 3606,
+    "seconds": 3553,
     "gameSeconds": 2091,
     "startEvidence": {
-      "kind": "bulk recipe grants at match initialization",
-      "participantFiles": 24,
-      "earliestUtc": "2026-12-05T01:27:48+00:00",
-      "latestUtc": "2026-12-05T01:27:49+00:00",
-      "precision": "approximately one second"
+      "kind": "automatic damage logger start immediately after gamestart",
+      "recordingFile": "damage-20261205-012841-326-99cd1983.csv",
+      "recordingStartServerTick": 53160,
+      "consoleFile": "2026-12-04-2.log",
+      "consoleLine": 2003,
+      "precision": "approximately one second; game-start function precedes recording initialization"
     },
     "basis": "real elapsed time",
-    "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start inferred from simultaneous recipe grants at match initialization, approximately one-second precision."
+    "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start uses the automatic damage-recording session opened immediately after gamestart; verified against the supplied console logs. Recipe grants occur earlier during player spreading and are not match-start markers."
   }
 }

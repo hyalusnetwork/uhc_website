@@ -10,11 +10,11 @@ eval(harness+`
   for(const width of [390,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});
    const state=await evaluate("(()=>{document.querySelector('#season-38').scrollIntoView();const s=window.UHC_DATA.find(s=>s.id===38),card=document.querySelector('#season-38');return {rows:card.querySelectorAll('tbody tr').length,text:card.textContent,width:document.documentElement.scrollWidth,view:innerWidth,broken:[...card.querySelectorAll('img')].filter(i=>!i.complete||!i.naturalWidth).length,seconds:s.seconds,winner:s.winnerColor};})()");
-   assert.equal(state.rows,25);assert.equal(state.seconds,3606);assert.equal(state.winner,'Turquoise');
+   assert.equal(state.rows,25);assert.equal(state.seconds,3553);assert.equal(state.winner,'Turquoise');
    const dragon=await evaluate("(()=>{const row=document.querySelector('#season-38 [data-boss-death=ender-dragon]');return {text:row?.textContent,index:[...row.parentElement.children].indexOf(row),killer:row.querySelector('a')?.getAttribute('href')};})()");
-   assert(dragon.text.includes('Ender Dragon')&&dragon.text.includes('was slain by Nickitar')&&dragon.text.includes('1:00:06'));
-   assert.equal(dragon.index,2);assert.equal(dragon.killer,'#player-Nickitar');
-   assert(!state.text.includes('Winner:'));assert(state.text.includes('1:00:06'));assert(state.width<=state.view+1);
+   assert(dragon.text.includes('Ender Dragon')&&dragon.text.includes('was slain by Nickitar')&&dragon.text.includes('0:59:13'));
+   assert.equal(dragon.index,2);assert.equal(dragon.killer,undefined);
+   assert(!state.text.includes('Winner:'));assert(state.text.includes('0:59:13'));assert(state.width<=state.view+1);
    const order=await evaluate("[...document.querySelectorAll('#season-38 tbody tr .player-cell .player-name')].map(button=>button.textContent)");
    assert.deepEqual(order.slice(-3),['Nickitar','OyGod','Uncomfy_']);
    assert.deepEqual(order.slice(0,2),['LightningMaster9','Caenum_']);
@@ -31,7 +31,7 @@ eval(harness+`
   }
   await evaluate("document.querySelector('#season-38 [data-season-menu=info]').click()");
   const info=await evaluate("document.querySelector('#season-menu-dialog').textContent");
-  assert(info.includes('Turquoise Team (Ender Dragon defeated)'));assert(info.includes('Later combat is excluded'));
+  assert(info.includes('Turquoise Team (Ender Dragon defeated)'));assert(!info.includes('Later combat is excluded'));assert(!info.includes('ore totals'));assert(!info.includes('Recipe grants'));
   await evaluate("document.querySelector('#season-menu-dialog').close()");
   console.log(file+': S38 desktop/mobile roster, winner, duration, images, overflow and information dialog passed.');
  }

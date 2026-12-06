@@ -1,3 +1,4 @@
+@font-face{font-family:'Minecraft Trophy Count';src:url(data:font/woff;base64,d09GRgABAAAAAAS0AAoAAAAADVgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAABZAAAADEAAABgRDhEOWNtYXAAAAG4AAAAUQAAAGABfAHuZ2x5ZgAAAjAAAAGTAAAJNGEuNihoZWFkAAAA9AAAADYAAAA2L31T2GhoZWEAAAEsAAAAIAAAACQEsgJoaG10eAAAAZgAAAAeAAAAQCAIAABsb2NhAAACDAAAACQAAAAkEhkUsW1heHAAAAFMAAAAGAAAACAAJQBObmFtZQAAA8QAAACXAAABEXqvt/Zwb3N0AAAEXAAAAFYAAADEgrUyNgABAAAAAQAAkB7ZeF8PPPUAAwMgAAAAAOc5iIIAAAAA5zmIggAAAAAB9AK8AAAAAwACAAAAAAAAeJxjYGRgYNrzfw4DA1MEAwNDCuMXBkYGVMAPAGopBB54nGNgZGBgEGTwYRBmAAEmMIkEAAtNAHR4nGNgZtJknMDAysDCQBgwInPs7e3tGRgYFBhKmPb8n8PAwLSHIQVNvQIDAwDRegX1AAAAeJxjimBgYJzAwMAUQRwGqWU4AWEzMDAwAADNjAYjAAB4nDXLvQmDAAAF4c8fgoUECwdwhLTu4BoWFlZmISFVxnEDJ3kBidccVxxKVOhVisu1CU+N0sNgNFus3gkGr39vSc4c+eaTneu+qdFpf4BkEWAAAAAAAAAAAAAAagCuAQgBWAGuAgoCXwKkAwUDWgOQA7cEAwRUBJp4nJ2VS07DMBCG/xSFCBEoVRSxYIEQCxZUQpVVsWDBggULLsAB5gA5CgfiAD5Aj9J1hPxKp8bxo5Ect04bf/5mxkYHANV+8YszNLjEEh1ucYd7POIJz3iBwCve8I4PfOIL6Lai39hWb0X/YHvBxoRttR0T3m/d/4mIxoGqNY0tSVJ3PdQSSXVXDwYiWnxTwYU2uSa9isZSNF7jhK5Jheeucae7FBVust0GrXKW2n73Df43afDGHUnrNQd1QsZ1FnOSt09G3GosjDKWmU5RefnI+zmLLgMUnqEbDoloTObbBFYFtYVVgMdFnY/1zHTILgc9qYSQ77jzOH1WzuizSpukdLQJlOHmVPqcV5exfmPi1C4k80q9LNZdpqPYs6C2Ez3qJRRHPUXIK6qOUWvRqt4yo36hSddB0mln57nI46vqx8xoWlQScK7mAnlz6ayazZ7DW6X3uivjuNpHHE8Zy3et0Gfu3XrV3XSITparn7zYR7misd8EKkyZDp9R7JwnStLlm+N0IQp3KvlUx0ApW39n6iJoAHicbYu7CoMwAEVPVCzt0Km4FTJ26NJvcHYR1w5B4oOWREIyuPTbizaIQ+9wOdwHcOKDYJGgWH1RwoEicsqFa+Rst8nXPEVkRwR3HpETzjwjp9x4Rc52m3zJq9Ho1qnOy8bZaZhlaYPxte7DW7mt/HVrRcWIQdPiUHR4JA0Oy8TAjKTEEjB4ajQ9gTcK9+e5/22vL/DXKr0AeJx9y7cRgDAAQ1F/cg6bGAw29CxDQ8f+FIgWNe90J5nI/Gc0hoiYhJSMnIKSipqGlo6egTG/r9Pa2b66z0nO0slFrtLLIDe5vwbtvbo/pP7BPemzIoIAAA==) format('woff');font-weight:400;font-style:normal;font-display:block}
 /* OreUI-inspired surfaces: square edges, tactile controls and stepped depth. */
 :root{--bg:#141517;--panel:#242629;--line:#474a4f;--muted:#b1b5bd;--cream:#f4f4f5;--green:#a8c7ff;--ore-control:#35383d;--ore-edge:#111214}
 body{background:var(--bg)}
@@ -604,8 +605,12 @@ table:has(>tbody>.mole-row){border-collapse:separate;border-spacing:0}
  border-radius:0;box-shadow:none
 }
 .profile-primary .trophy-tile{
+ --trophy-art-size:68px;
  padding:12px 8px 18px;min-height:120px;align-content:center;gap:6px
 }
+.trophy-tile .trophy-title{display:block;max-width:100%;margin:0;font-size:12px;line-height:inherit;overflow-wrap:anywhere;transform:translateY(-3px)}
+.trophy-tile .trophy-art{display:grid;place-items:center;width:var(--trophy-art-size);height:var(--trophy-art-size);max-width:100%;transform:translateY(-3px)}
+.trophy-tile .trophy-art img{display:block;width:var(--trophy-art-size);height:var(--trophy-art-size);max-width:100%;object-fit:contain}
 .profile-primary .trophy-tile::before,.ranking-index-tile::before,.career-tabs button::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel)::before,.ore-select-bevel::before{
  content:'';position:absolute;inset:0 0 6px;z-index:-1;pointer-events:none;
  background:linear-gradient(180deg,color-mix(in srgb,var(--trophy-color) 91%,white),var(--trophy-color));
@@ -627,7 +632,7 @@ table:has(>tbody>.mole-row){border-collapse:separate;border-spacing:0}
 .trophy-dialog-header button{width:44px;height:44px;font-size:22px}
 .trophy-dialog li{align-items:start;padding:12px 0}
 .trophy-dialog li>a{display:grid;place-items:center;min-height:32px;background:#111318;border:1px solid var(--line);text-decoration:none}
-.trophy-count{position:absolute;right:8px;bottom:12px;color:inherit;font:700 12px Consolas,monospace;text-shadow:1px 1px #111318;pointer-events:none}
+.trophy-tile .trophy-count{position:absolute;inset:auto 0 8px;text-align:center;color:color-mix(in srgb,var(--trophy-color) 68%,#101218);font:400 10px/12px 'Minecraft Trophy Count',monospace;font-synthesis:none;text-shadow:none;pointer-events:none;white-space:nowrap}
 .trophy-earned{display:block;margin-top:4px;color:var(--cream);font-size:12px;font-weight:400}
 
 .career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel){--trophy-color:var(--control-face,#394454);color:#f5f7fa;font-weight:600;padding:7px 12px 13px}
@@ -646,7 +651,7 @@ table:has(>tbody>.mole-row){border-collapse:separate;border-spacing:0}
 @media(prefers-reduced-motion:reduce){.ore-select-bevel,.ore-select-bevel::before{transition:none}}
 :is(.profile-season-grid,.season-index,.trivia-season-links)>a{position:relative;isolation:isolate;--season-face:var(--season-team,#35383d);--season-depth:color-mix(in srgb,var(--season-face) 62%,#101218);--season-edge:color-mix(in srgb,var(--season-face) 45%,#090a0c);transition:transform .08s ease-out}
 :is(.profile-season-grid,.season-index,.trivia-season-links)>a:is(:link,:visited,:hover,:focus-visible){background-color:var(--season-depth);border:2px solid var(--season-edge);color:var(--season-ink,#f4f4f5)}
-:is(.profile-season-grid,.season-index,.trivia-season-links)>a::before{content:'';position:absolute;inset:0 0 5px;z-index:-1;pointer-events:none;background:var(--season-face);box-shadow:inset 0 0 0 2px #ffffff38;transition:filter .1s ease}
+:is(.profile-season-grid,.season-index,.trivia-season-links)>a::before{content:'';position:absolute;inset:0 0 5px;z-index:-1;pointer-events:none;background:var(--season-face);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--season-face) 60%,white);box-shadow:inset 0 0 0 2px oklch(from var(--season-face) calc(l + .16) c h);transition:filter .1s ease}
 .profile-season-grid>a.profile-season-mole{background-image:none;animation:none}
 .profile-season-grid>a.profile-season-mole::before{background:var(--mole-paint) 0 0/100% var(--mole-cycle) repeat-y;animation:mole-colors-down var(--mole-duration,8s) linear infinite}
 :is(.profile-season-grid,.season-index,.trivia-season-links)>a:hover:not(:focus-visible){outline:none}
@@ -1272,8 +1277,6 @@ body:has(#stats-view:not([hidden])){
 .history-highlight img{display:block;width:24px;height:24px;object-fit:contain;image-rendering:pixelated}
 .history-highlight:focus-visible{outline:2px solid #a8c7ff;outline-offset:1px}
 @media(max-width:600px){
- /* Reserve count space on phones while preserving the original desktop tiles. */
- .profile-primary .trophy-tile .trophy-count{position:absolute;inset:auto 8px 10px auto;transform:none;line-height:1;font-size:12px;max-width:calc(100% - 16px)}
  .season-history-table{display:block;min-width:0;width:100%;font-size:13px}
  .season-history-table thead{display:none}
  .season-history-table tbody{display:grid;gap:12px}
@@ -1283,7 +1286,9 @@ body:has(#stats-view:not([hidden])){
  .season-history-table td:last-child{grid-column:1/-1}
  .season-history-table .elapsed{display:block;margin-top:4px}
  .season-history-table .mole-row>td:first-child:before{position:static;width:auto;height:auto;background:none;animation:none}
- .profile-primary .trophy-tile{padding:10px 7px 30px;gap:6px}
+ .profile-primary .trophy-tile{--trophy-art-size:clamp(40px,13vw,68px);padding:10px 7px 30px;gap:6px}
+ .profile-primary .trophy-tile :is(.trophy-art,.trophy-title){transform:translateY(3px)}
+ .profile-primary .trophy-tile .trophy-count{bottom:14px}
  .profile-primary .trophy-tile img{width:clamp(40px,13vw,68px);height:clamp(40px,13vw,68px)}
  .profile-primary .trophy-tile strong{font-size:12px;line-height:1.25;overflow-wrap:anywhere}
 }

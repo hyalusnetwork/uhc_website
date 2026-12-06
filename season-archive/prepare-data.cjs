@@ -1,8 +1,10 @@
 const fs = require('node:fs');
+const {currentName,currentNames}=require('./current-player-names.cjs');
 const raw = JSON.parse(fs.readFileSync('../workbook-extracted.json', 'utf8').replace(/^\uFEFF/, ''));
-const displayName=value=>typeof value==='string'?value.replace(/\barecue\b/gi,'Happy_Guy555'):value;
-const survivorHearts = require('./references/survivor-hearts.json');
-const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(name=>JSON.parse(fs.readFileSync(name,'utf8')));
+const displayName=value=>typeof value==='string'?currentName(value.replace(/\barecue\b/gi,'Happy_Guy555')):value;
+const survivorHearts = currentNames(require('./references/survivor-hearts.json'));
+const confirmedSettings = require('./references/season-settings.json');
+const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(name=>currentNames(JSON.parse(fs.readFileSync(name,'utf8'))));
 const rows = s => raw[s - 1].rows.slice(1).map(r => Object.fromEntries(r.cells.map(c => [c.cell.replace(/\d/g, ''), displayName(c.value)]))).filter(r => r.A);
 const namedRows = s => {
   if(!raw[s-1])return [];
@@ -19,7 +21,7 @@ const players = namedRows(1).filter(r=>r['Player Name']).map(row => {
   if(metrics.some(v=>v!==null&&(!Number.isInteger(v)||v<0)))throw Error('Invalid activity counts: '+A+' '+B);
   const season = Number(r.A);
   // Season 30: the Jokers' self-inflicted TNT death is PVE, not a Team Kill.
-  if(season===30&&r.B==='Lukeyvonswaggle'&&r.C==='Team Kill'&&r.E===r.B){
+  if(season===30&&r.B==='Lukeyvonswaggel'&&r.C==='Team Kill'&&r.E===r.B){
     r.C='PVE';r.D='blew up';r.E='TNT';
   }
   if (!first.has(r.B)) first.set(r.B, season);
@@ -60,6 +62,17 @@ for(const report of modernReports){
   if(!event.id||!event.name||!Number.isInteger(event.seconds)||event.seconds<0||event.seconds>season.seconds||!season.players.some(player=>player.name===event.killer))throw Error('Invalid boss death event for S'+report.season);
  }
  season.bossDeaths=report.bossDeaths;
+}
+for(const season of seasons){
+ Object.assign(season,confirmedSettings[season.id]||{});
+ const replayFile=`references/season-${season.id}-replay.json`;
+ if(!fs.existsSync(replayFile))continue;
+ const replay=currentNames(JSON.parse(fs.readFileSync(replayFile,'utf8')));
+ if(replay.healing!=='logged')continue;
+ // The table's half-heart display rounds up; trivia needs the exact logged health.
+ const health=new Map(season.players.map(player=>[player.name,20]));
+ for(const event of replay.events)if(event.t<=replay.end&&['damage','heal'].includes(event.kind)&&health.has(event.name))health.set(event.name,event.after);
+ for(const player of season.players)if(!player.type&&!player.death)player.finalHealth=health.get(player.name);
 }
 if(teamJoins.some(e=>!seasons.some(s=>s.id===e.season)))throw Error('Team-joining event references an unknown season');
 if(!seasons.length||new Set(seasons.map(s=>s.id)).size!==seasons.length||players.some(p=>!seasons.some(s=>s.id===p.season))) throw Error('Source reconciliation failed: missing or duplicate season metadata');

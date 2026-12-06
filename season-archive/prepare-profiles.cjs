@@ -1,10 +1,15 @@
 const fs=require('node:fs'),vm=require('node:vm');
+const {currentName,currentNames}=require('./current-player-names.cjs');
 const {buildProfiles}=require('./profile-engine.cjs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
 const window={};vm.runInNewContext(fs.readFileSync('dist/data.js','utf8'),{window});
 const raw=read('../workbook-extracted.json');
 const specials=raw[3].rows.slice(1).map(r=>Object.fromEntries(r.cells.map(c=>[c.cell.replace(/\d/g,''),c.value]))).filter(r=>r.A&&r.B&&r.C).map(r=>({season:Number(r.A),stat:r.B,name:r.C}));
 const bios=read('../bios-extracted.json');
+for(const bio of bios){
+ bio.name=currentName(bio.name);
+ for(const cell of bio.cells)if(!String(cell.value).startsWith('Formerly Known As:'))cell.value=currentName(cell.value);
+}
 bios.push({
  name:'ButterDuckys',
  cells:[{value:'Formerly Known As: ButterWarriorYT'}]
@@ -26,8 +31,8 @@ if(!bios.includes(tulltull))bios.push(tulltull);
 const tulltullAliases=tulltull.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
 if(!tulltullAliases)tulltull.cells.push({value:'Formerly Known As: Nocturn2'});
 else if(!/\bNocturn2\b/i.test(tulltullAliases.value))tulltullAliases.value+=', Nocturn2';
-// These report names already map to the same historical players in the S37 import.
-for(const [canonical,alias] of [['Pontoonman31','pontoonman'],['ButterToastfish','Toastfish'],['Lukeyvonswaggle','Lukeyvonswaggel']]){
+// Confirmed former names share one history, including awards and debut seasons.
+for(const [canonical,alias] of [['Pontoonman31','pontoonman'],['ButterToastfish','Toastfish'],['Lukeyvonswaggel','Lukeyvonswaggle'],['Pecus','ben_and_zach'],['Caenum_','Cade777'],['skarnerlover69','Frunckle101']]){
  let bio=bios.find(b=>b.name.toLowerCase()===canonical.toLowerCase());
  if(!bio){bio={name:canonical,cells:[]};bios.push(bio);}
  const cell=bio.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
@@ -42,7 +47,7 @@ for(const season of window.UHC_DATA)for(const player of season.players){
  player.debut=debutSeasons.get(canonical)===season.id;
 }
 fs.writeFileSync('dist/data.js','window.UHC_DATA = '+JSON.stringify(window.UHC_DATA)+';\n');
-const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(read);
+const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(file=>currentNames(read(file)));
 for(const report of modernReports)for(const [name,record] of Object.entries(report.players)){
  const person=output.allPlayers.find(p=>(output.identities[name.toLowerCase()]||name)===p.name);
  const game=person?.history.find(h=>h.season===report.season);
@@ -265,7 +270,7 @@ playerRankings.history=require('./ranking-history.cjs').buildRankingHistory(
 fs.writeFileSync('dist/player-rankings-data.js','window.UHC_PLAYER_RANKINGS = '+JSON.stringify(playerRankings)+';\n');
 if(fs.existsSync('trivia-document-reference.json')&&fs.existsSync('trivia-records-reference.json')){
  const {buildTrivia}=require('./trivia-engine.cjs');
- fs.writeFileSync('dist/trivia-data.js','window.UHC_TRIVIA = '+JSON.stringify(buildTrivia(window.UHC_DATA,output,stats,{document:read('trivia-document-reference.json'),workbook:read('trivia-records-reference.json'),legacy:read('trivia-legacy-records.json')}))+';\n');
+ fs.writeFileSync('dist/trivia-data.js','window.UHC_TRIVIA = '+JSON.stringify(currentNames(buildTrivia(window.UHC_DATA,output,stats,{document:read('trivia-document-reference.json'),workbook:read('trivia-records-reference.json'),legacy:read('trivia-legacy-records.json')})))+';\n');
 }
 for(const player of output.allPlayers)player.trivia=player.trivia.map(require('./profile-engine.cjs').formatTriviaNotation);
 delete output.allPlayers;

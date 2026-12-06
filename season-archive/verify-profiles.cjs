@@ -1,5 +1,15 @@
 const assert=require('node:assert/strict');
 const {buildProfiles,seasonNumbers}=require('./profile-engine.cjs');
+// Modern attendance is an alternative to the five-game requirement.
+const modernRounds=[37,38,39].map(id=>({id,teamSize:1,players:[
+ {name:id===37?'FormerModern':'Modern'},
+ ...(id===37?[{name:'OneModern'}]:[])
+]}));
+const modernBios=[{name:'Modern',cells:[{value:'Formerly Known As: FormerModern'}]}];
+assert.equal(buildProfiles(modernRounds.slice(0,1),modernBios,[]).profiles.length,0);
+assert.deepEqual(buildProfiles(modernRounds.filter(s=>s.id!==38),modernBios,[]).profiles.map(p=>p.name),['Modern']);
+assert.equal(buildProfiles(modernRounds,modernBios,[]).profiles.find(p=>p.name==='Modern').games,3);
+assert.equal(buildProfiles(modernRounds.map((s,i)=>({...s,id:i+1})),modernBios,[]).profiles.length,0);
 assert.deepEqual(seasonNumbers('9 Time UHC Victor (S2-4, S10-11, S24-26, S31)'),[2,3,4,10,11,24,25,26,31]);
 const bios=[{name:'Ace',cells:[{cell:'A17',value:'Formerly Known As: OldAce'}]}];
 const rounds=Array.from({length:5},(_,i)=>({id:i+1,date:'2024-01-01',teamSize:2,players:[

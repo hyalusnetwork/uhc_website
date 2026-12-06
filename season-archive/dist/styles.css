@@ -5,4 +5,11 @@
 .season-survivor-hearts{display:inline-flex;gap:1px;align-items:center;vertical-align:middle;white-space:nowrap}
 .season-survivor-hearts img{flex:none;image-rendering:pixelated}
 .season-survivor-hearts--nonwinner{filter:grayscale(1)}
+.replay-hearts--nonwinner{filter:grayscale(1)}
+.season-boss-row .face{border:0;box-shadow:none}
+.replay-boss-health{width:100%;max-width:260px;line-height:1.2}
+.replay-bossbar{height:10px;border:2px solid #17111f;background:#302235;box-shadow:inset 0 0 0 1px #716078}
+.replay-bossbar>span{display:block;height:100%;background:#bd51c4;box-shadow:inset 0 2px #e493e8,inset 0 -2px #7c2d85;transition:width .1s linear}
+.replay-boss-label,.replay-boss-health>small{display:block;font-size:10px;margin-top:2px;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.replay-bossbar>span{transition:none}}
 .season-survivor-hearts img:not(.season-empty-heart){background:var(--heart-container) center/100% 100% no-repeat}

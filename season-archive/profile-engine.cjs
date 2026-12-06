@@ -94,6 +94,7 @@ function buildProfiles(seasons,bios,specials){
     for(const r of roster){
       const p=ensure(r.id),win=!/^Disqualif/i.test(r.type||'')&&winKeys.includes(r.key),iron=!/^Disqualif/i.test(r.type||'')&&r.achievement==='Ironman',kills=killCounts[r.id]||0;
       const debut=p.history.length===0;
+      if(winKeys.length&&!win&&!r.type&&!r.death&&(r.finalHealth!=null?r.finalHealth===20:r.finalHearts===10))p.trivia.push(`Season ${s.id}: Survived with full health, but did not win.`);
       const peers=(groups.get(r.key)||[]).filter(x=>x.id!==r.id);
       peers.forEach(x=>inc(p.teammates,x.id));
       const ranged=pvp.filter(v=>identity(v.result)===r.id&&/shot by/i.test(v.death)).length;
@@ -149,8 +150,13 @@ function buildProfiles(seasons,bios,specials){
       const member=season.players.find(r=>identity(r.name)===identity(event.name));
       return member?[teamKey(season,member)]:[];
     }));
+    for(const event of season.bossDeaths||[]){
+      if(event.id!=='ender-dragon')continue;
+      const killer=season.players.find(member=>identity(member.name)===identity(event.killer));
+      if(killer)creditedTeams.add(teamKey(season,killer));
+    }
     for(const member of season.players){
-      if(creditedTeams.has(teamKey(season,member))&&!/^Disqualif/i.test(member.type||''))add(players.get(identity(member.name)),'free-the-end','Free the End',season.id,'Their team slew the Ender Dragon.','dragon-head');
+      if(creditedTeams.has(teamKey(season,member))&&!/^Disqualif/i.test(member.type||''))add(players.get(identity(member.name)),'free-the-end','Dragonslayer',season.id,'Their team slew the Ender Dragon.','dragon-head');
     }
   }
   const appleGames=[...players.values()].flatMap(p=>p.history.map(h=>{
@@ -180,7 +186,11 @@ function buildProfiles(seasons,bios,specials){
     if(wonGames.length&&wonGames.every(h=>!h.death&&!h.type))p.trivia.push(p.wins===1?'Was alive for their only win.':`Was alive for all ${p.wins} of their wins.`);
     if(p.wins>0&&wonGames.every(h=>isRecordedDeath(h.type)))p.trivia.push(p.wins===1?'Their only win came after they had already died.':`All ${p.wins} wins came after they had already died.`);
     if(p.runnerUpStreak.length>=2)p.trivia.push(`Was runner-up (Final Boss) in ${p.runnerUpStreak.length} consecutive games played (S${p.runnerUpStreak.join(', S')}).`);
-    for(let i=1;i<p.history.length;i++){const prev=p.history[i-1],next=p.history[i];if(prev.diedFirst&&!next.death&&!next.type)p.trivia.push(`Died first in Season ${prev.season}, then survived their next game, Season ${next.season}.`);}
+    for(let i=1;i<p.history.length;i++){
+      const prev=p.history[i-1],next=p.history[i];
+      if(prev.diedFirst&&!next.death&&!next.type)p.trivia.push(`Died first in Season ${prev.season}, then survived their next game, Season ${next.season}.`);
+      if(prev.type==='PVE'&&next.iron)p.trivia.push(`Died to PVE in Season ${prev.season}, then earned Ironman in their next attended game, Season ${next.season}.`);
+    }
     if(p.pveDeaths===1)p.trivia.push('Has only one recorded PVE death.');else if(p.pveDeaths===0)p.trivia.push('Has no recorded PVE deaths.');
     const doubleWins=p.winRuns.filter(run=>run.length===2);
     if(doubleWins.length)p.trivia.push(`Won 2 consecutive matches${doubleWins.length>1?' on '+doubleWins.length+' separate occasions':''} ${doubleWins.map(run=>'(S'+run.join(', S')+')').join(', ')}.`);
@@ -195,6 +205,9 @@ function buildProfiles(seasons,bios,specials){
       if(victims.length){const names=victims.length>1?victims.slice(0,-1).join(', ')+' and '+victims.at(-1):victims[0];p.trivia.push(`Season ${h.season}: While a mole on the ${h.moleFor} team, killed ${victims.length} of their cover teammates: ${names}.`);}else p.trivia.push(`Season ${h.season}: Was a mole planted on the ${h.moleFor} team, secretly playing for ${h.team}.`);
     }
     const first=p.history[0];if(first.win)p.trivia.push(`Won their first season (Season ${first.season}).`);if(first.kills)p.trivia.push(`Made their debut in Season ${first.season} with ${first.kills} PVP kill${first.kills===1?'':'s'}.`);
+    const debutSurvivals=[];
+    for(const game of p.history){if(game.death||game.type)break;debutSurvivals.push(game.season);}
+    if(debutSurvivals.length)p.trivia.push(`Survived their first ${debutSurvivals.length===1?'game':debutSurvivals.length+' games'} (${debutSurvivals.map(id=>'S'+id).join(', ')}).`);
     const wipesBySeason={};
     for(const {season} of p.trophies.find(t=>t.key==='team-wipe')?.events||[])inc(wipesBySeason,season);
     for(const [season,count] of Object.entries(wipesBySeason)){
@@ -209,6 +222,29 @@ function buildProfiles(seasons,bios,specials){
     p.trophies.sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label));
   }
   const allPlayers=[...players.values()];
+  const unteamedRoamerKills=seasons.flatMap(season=>season.players.flatMap(victim=>{
+    const killer=identity(victim.result);
+    const unteamed=victim.joinedAt!=null
+      ?victim.seconds!=null&&victim.seconds<victim.joinedAt
+      :!victim.color&&!victim.team;
+    return victim.roamer&&unteamed&&victim.type==='PVP'&&victim.death&&killer!==identity(victim.name)&&season.players.some(p=>identity(p.name)===killer)
+      ?[{killer,season:season.id,message:`${identity(victim.name)} ${victim.death.trim().replace(/[.!]+$/,'')}`}]:[];
+  }));
+  const roamerKillers=new Set(unteamedRoamerKills.map(event=>event.killer));
+  for(const event of unteamedRoamerKills){
+    const rarity=roamerKillers.size===1?'The only player':`One of ${roamerKillers.size} players`;
+    players.get(event.killer).trivia.push(`${rarity} to kill an un-teamed Roamer (S${event.season}) (${event.message}).`);
+  }
+  const debutSurvivalLengths=new Map(allPlayers.map(player=>{
+    const firstExit=player.history.findIndex(game=>game.death||game.type);
+    return [player,firstExit<0?player.history.length:firstExit];
+  }));
+  for(const [player,length] of debutSurvivalLengths){
+    if(length<2)continue;
+    const count=[...debutSurvivalLengths.values()].filter(other=>other>=length).length;
+    const rarity=count===1?`the only player to survive ${player.pronouns.possessive} first ${length} games`:`one of ${count} players to survive their first ${length} games`;
+    player.trivia=player.trivia.map(text=>text.startsWith(`Survived ${player.pronouns.possessive} first ${length} games (`)?text.slice(0,-1)+` (${rarity}).`:text);
+  }
   for(const player of allPlayers.filter(p=>p.killStreak>=3)){
     const runs=player.killStreakRuns.map(run=>player.history.filter(h=>h.season>=run[0]&&h.season<=run.at(-1)).map(h=>h.season));
     const labels=[...new Set(runs.map(run=>run.map(id=>'S'+id).join(', ')))];
@@ -231,7 +267,7 @@ function buildProfiles(seasons,bios,specials){
   for(const {player,ids} of perfectPlayers){
     const first=ids[0]===firstPerfectSeason;
     const suffix=perfectPlayers.length===1?'The first and only player to do so.':first?`The first of ${perfectPlayers.length} players to do so.`:`1 of ${perfectPlayers.length} players to do so.`;
-    player.trivia.push(`Took no damage in an entire game (${ids.map(id=>'S'+id).join(', ')}). ${suffix}`);
+    player.trivia.push(`Took no damage in a win (${ids.map(id=>'S'+id).join(', ')}). ${suffix}`);
   }
 
   for(const [stat,key] of [['We Need to Go Deeper','nether'],['The End?','the-end']]){
@@ -578,7 +614,7 @@ function buildProfiles(seasons,bios,specials){
   const records=[['teamKills','Has the most total Team Kills','career'],['bestTeamKills','Has the most Team Kills in a single game','teamKills'],['bestRangedKills','Has the most Ranged Kills in a single game','ranged']];
   for(const [field,label,seasonField] of records){const max=Math.max(0,...allPlayers.map(p=>p[field]));if(!max)continue;const holders=allPlayers.filter(p=>p[field]===max);for(const p of holders){const ids=seasonField==='career'?[]:p.history.filter(h=>h[seasonField]===max).map(h=>h.season);p.trivia.push(`${holders.length>1?'Tied for ':''}${holders.length>1?label.replace('Has the ','the '):label}: ${max}${ids.length?' (S'+ids.join(', S')+')':''}.`);}}
   for(const player of allPlayers)player.trivia=player.trivia.map(formatTriviaNotation);
-  const profiles=[...players.values()].filter(p=>p.games>=5).sort((a,b)=>b.games-a.games||a.name.localeCompare(b.name));
+  const profiles=[...players.values()].filter(p=>p.games>=5||p.history.filter(h=>[37,38,39].includes(h.season)).length>=2).sort((a,b)=>b.games-a.games||a.name.localeCompare(b.name));
   return {allPlayers,profiles,identities:Object.fromEntries(canonical),recordedPlayers:players.size,deathCount:deathNumber,milestones:milestoneList,winnerSources,definitions:{rangedKills:'PVP deaths recorded as shot by. The ledger contains no sniped by messages.',runnerUp:'Only the player awarded Final Boss counts as runner-up. Their teammates do not count. Streaks require Final Boss in consecutive games played, ignoring skipped seasons; tied Final Boss awards follow the recorded-time rule.',teamColors:'Each game contributes one recorded team color. Missing colors appear as Not recorded; percentages include every game played.',recordTrivia:'Kill records compare all recorded players, including those ineligible for a full profile. Shared maximums count as ties.',wins:'Every member of the winning team counts except disqualified players. Disqualification also revokes Ironman for that match. Recorded match results take precedence. Otherwise a winner is inferred when only one recorded team has players with no recorded death or exit. Historical documented wins are used if inference is ambiguous.',kills:'Only deaths classified PVP credit a kill, using Death Result as the killer. Team kills are counted separately.',finalBoss:'Last PVP victim by recorded death time. Ties share the achievement; PVE deaths do not count.',firstBlood:'Killer of the earliest timed PVP victim. Ties share the achievement.',teamWipe:'One player kills every recorded member of an opposing team of at least two players. Teams use recorded team color, or team name when color is missing. Solo opponents are excluded.',overpowered:'Eating an Enchanted Golden Apple; awarded only from explicit special-achievement records. Repeated rows count as multiple recorded apple events.',perfectIronman:'Winning without taking damage; requires an explicit record and a recorded win, not inferred from Ironman.',milestones:'PVP, PVE, team kills, disconnects and disqualifications in season order, then recorded death time. Tied times preserve workbook row order.',outlived:'Percentage of the other participants with an earlier timed death; equal death times do not count. Players without a recorded death or exit outlive all opponents. Missing exit times remain unavailable.',aliases:'Only aliases explicitly named in the bios are combined. Match tables retain the names recorded at the time.',killStreak:'PVP kills without a recorded death, across games played. All recorded deaths and other exits reset the streak.'}};
 }
 function refreshTrophyTrivia(allPlayers){

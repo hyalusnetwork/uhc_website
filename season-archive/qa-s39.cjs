@@ -10,8 +10,8 @@ eval(harness+`
   for(const width of [390,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});
    const state=await evaluate("(()=>{document.querySelector('#season-39').scrollIntoView();const s=window.UHC_DATA.find(s=>s.id===39),card=document.querySelector('#season-39');return {rows:card.querySelectorAll('tbody tr').length,text:card.textContent,width:document.documentElement.scrollWidth,view:innerWidth,broken:[...card.querySelectorAll('img')].filter(i=>!i.complete||!i.naturalWidth).length,seconds:s.seconds,winner:s.winnerColor};})()");
-   assert.equal(state.rows,21);assert.equal(state.seconds,6565);assert.equal(state.winner,'Red');
-   assert(!state.text.includes('Winner:'));assert(state.text.includes('1:49:25'));assert(state.width<=state.view+1);
+   assert.equal(state.rows,21);assert.equal(state.seconds,6465);assert.equal(state.winner,'Red');
+   assert(!state.text.includes('Winner:'));assert(state.text.includes('1:47:45'));assert(state.width<=state.view+1);
    const order=await evaluate("[...document.querySelectorAll('#season-39 tbody tr .player-cell .player-name')].map(button=>button.textContent)");
    assert.deepEqual(order.slice(-3),['Nickitar','Misrok','THEEXV']);
    assert.equal(state.broken,0);
@@ -21,7 +21,7 @@ eval(harness+`
   }
   await evaluate("document.querySelector('#season-39 [data-season-menu=info]').click()");
   const info=await evaluate("document.querySelector('#season-menu-dialog').textContent");
-  assert(info.includes('Red Team (Last opposing player eliminated)'));assert(info.includes('Later play is excluded'));
+  assert(info.includes('Red Team (Last opposing player eliminated)'));assert(!info.includes('Later play is excluded'));assert(!info.includes('ore totals'));assert(!info.includes('Recipe grants'));
   await evaluate("document.querySelector('#season-menu-dialog').close()");
   console.log(file+': S39 desktop/mobile roster, winner, duration, images, overflow and information dialog passed.');
   for(const [alias,current] of [['Toastfish','ButterToastfish'],['pontoonman','Pontoonman31']]){

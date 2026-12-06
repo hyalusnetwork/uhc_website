@@ -10,7 +10,8 @@ for(const id of [38,39]){
  assert.equal(season.seconds,elapsed(record.endUtc));
  assert.equal(report.seconds,season.seconds);
  assert.equal(report.gameSeconds,id===38?2091:4922);
- assert.equal(record.startEvidence.participantFiles,id===38?24:21);
+ assert.equal(record.startEvidence.kind,'automatic damage logger start immediately after gamestart');
+ assert.equal(record.startEvidence.recordingStartServerTick,id===38?53160:21871);
  for(const [name,event] of Object.entries(record.deaths)){
   const person=season.players.find(p=>p.name===name);
   assert.equal(person.seconds,elapsed(event.timestampUtc),`${id}: ${name}`);
