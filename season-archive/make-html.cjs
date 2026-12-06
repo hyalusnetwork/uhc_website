@@ -1,17 +1,19 @@
 require('./prepare-season-replay.cjs');
 const fs=require('node:fs');
+const {externalize,embedUrls}=require('./asset-storage.cjs');
 require('./prepare-seasonal-background.cjs');
 const profilePhotos=require('./prepare-profile-photos.cjs');
 const profilePhotoScript='window.UHC_PROFILE_PHOTOS = '+JSON.stringify(profilePhotos.map(photo=>({...photo,src:'data:image/webp;base64,'+fs.readFileSync('dist/'+photo.src).toString('base64')})))+';';
 // The hosted pages version every asset; embed the same files for offline use.
-let html=require('./asset-versioning.cjs').stripAssetVersions(fs.readFileSync('dist/index.html','utf8'));
+let html=externalize(require('./asset-versioning.cjs').stripAssetVersions(fs.readFileSync('dist/index.html','utf8')));
+require('./prepare-ranking-wall.cjs')(html);
 if(!html.includes('href="player-faces.css"'))html=html.replace('</head>','<link rel="stylesheet" href="player-faces.css"></head>');
-html=html.replace(/src="(images\/hero-season-\d+\.webp)"/g,(_,path)=>'src="data:image/webp;base64,'+fs.readFileSync('dist/'+path).toString('base64')+'"');
+
 const oreTheme=fs.readFileSync('dist/ore-theme.css','utf8').replaceAll('images/seasonal-block-clusters.svg','data:image/svg+xml;base64,'+fs.readFileSync('dist/images/seasonal-block-clusters.svg').toString('base64')).replace(
  /images\/(?:player-grades|classic-era)-[a-z-]+\.(webp|jpg)/g,
  (path,extension)=>`data:image/${extension==='jpg'?'jpeg':extension};base64,${fs.readFileSync('dist/'+path).toString('base64')}`
 );
-const css=fs.readFileSync('dist/styles.css','utf8')+'\n'+fs.readFileSync('dist/players.css','utf8')+'\n'+fs.readFileSync('dist/stats.css','utf8')+'\n'+fs.readFileSync('dist/rankings.css','utf8')+'\n'+fs.readFileSync('dist/player-rankings.css','utf8')+'\n'+fs.readFileSync('dist/trivia.css','utf8')+'\n'+oreTheme+'\n'+fs.readFileSync('dist/about.css','utf8')+'\n'+fs.readFileSync('dist/player-faces.css','utf8');
+const css=embedUrls(fs.readFileSync('dist/styles.css','utf8')+'\n'+fs.readFileSync('dist/players.css','utf8')+'\n'+fs.readFileSync('dist/stats.css','utf8')+'\n'+fs.readFileSync('dist/rankings.css','utf8')+'\n'+fs.readFileSync('dist/player-rankings.css','utf8')+'\n'+fs.readFileSync('dist/trivia.css','utf8')+'\n'+oreTheme+'\n'+fs.readFileSync('dist/about.css','utf8')+'\n'+fs.readFileSync('dist/player-faces.css','utf8'));
 const face='data:image/webp;base64,'+fs.readFileSync('dist/steve.webp').toString('base64');
 const heart='data:image/webp;base64,'+fs.readFileSync('dist/hardcore-heart.webp').toString('base64');
 const data=fs.readFileSync('dist/data.js','utf8');
@@ -22,10 +24,13 @@ const profiles=fs.readFileSync('dist/profiles.js','utf8');
 const profileVersion=require('node:crypto').createHash('sha256').update(profiles).digest('hex').slice(0,12);
 html=html.replace(/src="profiles\.js(?:\?v=[a-f0-9]+)?"/,`src="profiles.js?v=${profileVersion}"`);
 fs.writeFileSync('dist/index.html',html);
+html=html.replace(/style="([^"]*)"/g,(_,style)=>'style="'+embedUrls(style).replaceAll('"','&quot;')+'"');
+html=html.replace(/src="(images\/hero-season-\d+\.webp)"/g,(_,path)=>'src="data:image/webp;base64,'+fs.readFileSync('dist/'+path).toString('base64')+'"');
 html=html.replace(/<script id="season-videos-data">[\s\S]*?<\/script>/g,'');
 // Keep navigation inside the downloadable, self-contained archive.
 html=html.replace(/<a\b[^>]*\bdata-tab="([^"]+)"[^>]*>/g,(anchor,target)=>anchor.replace(/href="[^"]*"/,`href="#${target==='rankings'?'rankings-teams':target}"`));
 const icons=Object.fromEntries(fs.readdirSync('dist/icons').filter(n=>n.endsWith('.webp')).map(n=>[n.slice(0,-5),'data:image/webp;base64,'+fs.readFileSync('dist/icons/'+n).toString('base64')]));
+for(const [alias,file] of Object.entries(require('./asset-aliases.json')))if(alias.startsWith('icons/'))icons[alias.slice(6,-5)]='data:image/webp;base64,'+fs.readFileSync('dist/'+file).toString('base64');
 icons['hardcore-container']='data:image/webp;base64,'+fs.readFileSync('dist/hardcore-container.webp').toString('base64');
 const iconScript='window.UHC_ICONS = '+JSON.stringify(icons)+';';
 fs.writeFileSync('dist/icons.js',iconScript);
@@ -45,7 +50,7 @@ if(faceMap.Toastfish)faceMap.ButterToastfish=faceMap.Toastfish;
 if(faceMap.pontoonman)faceMap.Pontoonman31=faceMap.pontoonman;
 const faceScript='window.UHC_FACES = '+JSON.stringify(faceMap)+';';fs.writeFileSync('dist/faces.js',faceScript);
 const statsData=fs.readFileSync('dist/stats-data.js','utf8'),stats=fs.readFileSync('dist/stats.js','utf8');
-const rankingsData=fs.readFileSync('dist/rankings-data.js','utf8'),rankings=fs.readFileSync('dist/rankings.js','utf8');
+const rankingsData=fs.readFileSync('dist/rankings-data.js','utf8'),rankings=fs.readFileSync('dist/rankings.js','utf8').replace('images/ranking-wall.svg','data:image/svg+xml;base64,'+fs.readFileSync('dist/images/ranking-wall.svg').toString('base64'));
 const playerRankingsData=fs.readFileSync('dist/player-rankings-data.js','utf8'),playerRankings=fs.readFileSync('dist/player-rankings.js','utf8');
 const triviaData=fs.readFileSync('dist/trivia-data.js','utf8'),trivia=fs.readFileSync('dist/trivia.js','utf8');
 const app=fs.readFileSync('dist/app.js','utf8').replace('src="steve.webp"',`src="${face}"`);

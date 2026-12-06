@@ -1,0 +1,1637 @@
+{
+  "files": 299,
+  "totalBytes": 8734878,
+  "pages": [
+    {
+      "path": "about.html",
+      "bytes": 55211,
+      "embeddedImageOccurrences": 0
+    },
+    {
+      "path": "index.html",
+      "bytes": 55217,
+      "embeddedImageOccurrences": 0
+    },
+    {
+      "path": "players.html",
+      "bytes": 55304,
+      "embeddedImageOccurrences": 0
+    },
+    {
+      "path": "rankings.html",
+      "bytes": 55220,
+      "embeddedImageOccurrences": 0
+    },
+    {
+      "path": "stats.html",
+      "bytes": 55235,
+      "embeddedImageOccurrences": 0
+    },
+    {
+      "path": "trivia.html",
+      "bytes": 55208,
+      "embeddedImageOccurrences": 0
+    }
+  ],
+  "duplicateFiles": [],
+  "missingReferences": [],
+  "largest": [
+    {
+      "path": "player-rankings-data.js",
+      "bytes": 617831,
+      "sha256": "fbd29784a94e47f756708d5623c1a9721f0365cf0c13ce9fa2b1c828cc75b9f5"
+    },
+    {
+      "path": "profiles.js",
+      "bytes": 427893,
+      "sha256": "b147b36098dc57fe38844f60c5114dce8b25f95e9c18ce6d15861427d0a7d314"
+    },
+    {
+      "path": "images/social/seasons.webp",
+      "bytes": 365236,
+      "sha256": "ce763011a80371b8390e5e56a96d9e3fa87d04a568fe25063a87f4f8d2ddf44e"
+    },
+    {
+      "path": "season-replay-data.js",
+      "bytes": 314609,
+      "sha256": "97b747d2fcad0661a1af86574153bd4a03a79e8c957e9ba92dcce593e7192175"
+    },
+    {
+      "path": "images/hero-season-42.webp",
+      "bytes": 281136,
+      "sha256": "bf6a8e0020c59cfeb19d0a31278c66552206a9cf00efe5062b81eb9df832ba0d"
+    },
+    {
+      "path": "images/hero-season-43.webp",
+      "bytes": 263640,
+      "sha256": "d8b1335fc60f225280e18c65e33c9c69cce86c96c4f78d6baa8ba97c8f80f7ca"
+    },
+    {
+      "path": "images/social/rankings.webp",
+      "bytes": 239556,
+      "sha256": "2d1a85d36259ef38bdd2b3b80e4d3b40b7b5230808f87bd0b2a56a404d35c419"
+    },
+    {
+      "path": "images/hero-season-40.webp",
+      "bytes": 206970,
+      "sha256": "f909b940e5802ee4f8a4138797a5f6e1261836ec2fbd58a3ded1551ae7dfca25"
+    },
+    {
+      "path": "images/hero-season-8.webp",
+      "bytes": 177290,
+      "sha256": "c4531a6fa70e178a99e1aad854b8e3a13624b04b3071533175939fe5426304fc"
+    },
+    {
+      "path": "images/hero-season-2.webp",
+      "bytes": 173802,
+      "sha256": "1abcee761f08a25c11eea1144c6e116be3094f58f8c908dbac30a5331884da8b"
+    },
+    {
+      "path": "images/uhc-nether.webp",
+      "bytes": 166844,
+      "sha256": "06c8035c0fea4333169edf0e086b93459a6db1c8db9fc761af8b7466a7bbf9c0"
+    },
+    {
+      "path": "images/social/stats.webp",
+      "bytes": 158722,
+      "sha256": "4d3781116391df2760247d2467c019804b63d36410c3cda0f720627b25382782"
+    },
+    {
+      "path": "data.js",
+      "bytes": 154594,
+      "sha256": "9ee0a39db24bfbcea655bce3aac97bfbd0f32a7c99f18db8fedeef8a07acd8a2"
+    },
+    {
+      "path": "images/ranking-wall.svg",
+      "bytes": 153297,
+      "sha256": "e991e51b926244fd8de1121770d47f12f1290c312fd935fc73b85d772041e8b2"
+    },
+    {
+      "path": "ore-theme.css",
+      "bytes": 152215,
+      "sha256": "e181c8bf3c8cc49b861c21d579b6bbcdfbe1ef8da2ea99e05f7690ea60a34c77"
+    },
+    {
+      "path": "images/hero-season-17.webp",
+      "bytes": 148540,
+      "sha256": "72a4a42a64e4960f76bbc09a994baf9fa1f25da2d7f887539b4bf10a6904f624"
+    },
+    {
+      "path": "images/hero-season-6.webp",
+      "bytes": 147846,
+      "sha256": "434e284e76607178cc552da3284e2cb367908b20c8ec4e0097342895251638ec"
+    },
+    {
+      "path": "images/hero-season-14.webp",
+      "bytes": 145680,
+      "sha256": "7f68b8fb96b535228be807c653c1544c61a961711c361e950a117b44845f02cd"
+    },
+    {
+      "path": "images/hero-season-16.webp",
+      "bytes": 140996,
+      "sha256": "c7b644665578b58995df20f2b8e07238576fb96d8c8fad1dcf273d35f31a8f7a"
+    },
+    {
+      "path": "images/uhc-battle.webp",
+      "bytes": 133478,
+      "sha256": "9f641e720504d16a180834e93f8fddd648cd213f85efd3ccfcdd8f0c15fb6802"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "about.css",
+      "bytes": 17106,
+      "sha256": "dd17870e9ba8f0d410ed64ce350cbf4bf2d92ab9047cabafab0eeff41c20c430"
+    },
+    {
+      "path": "about.html",
+      "bytes": 55211,
+      "sha256": "2f51c5def68c210dbdd5b4d6a0cdb03bf0b06f24761f33a41ddabd3b6f55a578"
+    },
+    {
+      "path": "app.js",
+      "bytes": 28793,
+      "sha256": "1b3eb9daf31e862936b2a8caa2be24340121b2e09f3071db7717fab03dfdc510"
+    },
+    {
+      "path": "assets/027fa89e979783381f7aa39f.webp",
+      "bytes": 130,
+      "sha256": "027fa89e979783381f7aa39f8357cbb1c7adb3e3726b2ccc9f2947ac80f527b6"
+    },
+    {
+      "path": "assets/0acd2eb0b6ca6487fa4ce4f8.webp",
+      "bytes": 94,
+      "sha256": "0acd2eb0b6ca6487fa4ce4f89edac5179aa0eab0a5e17484d9de84db516a780b"
+    },
+    {
+      "path": "assets/10939bc7ef20e8f8d63e4465.webp",
+      "bytes": 166,
+      "sha256": "10939bc7ef20e8f8d63e44650bb6f3e38161915aeb53860e8af2b7fa0d88ed34"
+    },
+    {
+      "path": "assets/1b625d79680a1a53dbe240f4.webp",
+      "bytes": 480,
+      "sha256": "1b625d79680a1a53dbe240f44558e8e2480f0662281ffca87226a10932f62300"
+    },
+    {
+      "path": "assets/1ba84861683cddfef5e91461.webp",
+      "bytes": 186,
+      "sha256": "1ba84861683cddfef5e91461b669caded216714088cf328cb681778a4eb52810"
+    },
+    {
+      "path": "assets/236040aa970d3774d44d3e3c.webp",
+      "bytes": 358,
+      "sha256": "236040aa970d3774d44d3e3c1ee91b20d5bdbd68a35e5ae9ceb26131ef4811e2"
+    },
+    {
+      "path": "assets/2b25c351202e5d7668aee71a.webp",
+      "bytes": 146,
+      "sha256": "2b25c351202e5d7668aee71aad300d876c773e17ef77a89515a921c660987808"
+    },
+    {
+      "path": "assets/2dca05eca712f3ff196a00ff.webp",
+      "bytes": 618,
+      "sha256": "2dca05eca712f3ff196a00ff489d61290c9457b8a1f35f69c5787077ad2374f1"
+    },
+    {
+      "path": "assets/51b8404751dbf340171f0f15.webp",
+      "bytes": 122,
+      "sha256": "51b8404751dbf340171f0f1554d2896bf8dcb54127ea5ac8e41f4b792f83e5b5"
+    },
+    {
+      "path": "assets/5f4c97b8186221da848f80cc.webp",
+      "bytes": 516,
+      "sha256": "5f4c97b8186221da848f80cc43375195725bc4c0842d9ce8df9d3c7bb2dacfdf"
+    },
+    {
+      "path": "assets/6eb347bfec2d8df1bd3ae0d2.webp",
+      "bytes": 144,
+      "sha256": "6eb347bfec2d8df1bd3ae0d27f828b06c2ca28b479b9a849a52275910f029b2a"
+    },
+    {
+      "path": "assets/7b2c8ebc41244771de23ea78.webp",
+      "bytes": 348,
+      "sha256": "7b2c8ebc41244771de23ea7818087fdb366778335b4b6d7cc26250da32b7964a"
+    },
+    {
+      "path": "assets/875294611934015e863724f3.webp",
+      "bytes": 124,
+      "sha256": "875294611934015e863724f360cf461be0b9484dbf342d47639ff64ff94b50a3"
+    },
+    {
+      "path": "assets/aae5e8c62783f7e77d084bd2.webp",
+      "bytes": 454,
+      "sha256": "aae5e8c62783f7e77d084bd2e2ce55e2ccaa0c334c835890338080197e222f33"
+    },
+    {
+      "path": "assets/cf7fd919166cc1b0bfad537f.webp",
+      "bytes": 512,
+      "sha256": "cf7fd919166cc1b0bfad537f4d8fac847650551cfc028a8b683a2f252c632be1"
+    },
+    {
+      "path": "assets/e813145d89698a05dc80c610.webp",
+      "bytes": 396,
+      "sha256": "e813145d89698a05dc80c610c7cb35ce1ca9f9401c1eca2148ea1ad59b6030ed"
+    },
+    {
+      "path": "crown-history.js",
+      "bytes": 6195,
+      "sha256": "f27e202ed166c23b2df757b5ff53710043939b41d279bef44073b8e877aeddf2"
+    },
+    {
+      "path": "data.js",
+      "bytes": 154594,
+      "sha256": "9ee0a39db24bfbcea655bce3aac97bfbd0f32a7c99f18db8fedeef8a07acd8a2"
+    },
+    {
+      "path": "faces/1.webp",
+      "bytes": 142,
+      "sha256": "77db94c64dc8d8a2cc22c946c592c2083d876d3a5fb26f1f20b675cf0c4c37dc"
+    },
+    {
+      "path": "faces/10.webp",
+      "bytes": 210,
+      "sha256": "410e47c0426f36bbfd158ed68b425f44a812748231615c37b8cfc7a9b8fce408"
+    },
+    {
+      "path": "faces/11.webp",
+      "bytes": 296,
+      "sha256": "b6fd59d8f1b58ff06c762582baf804b8c27a7e31f225045a44b25deb184e186a"
+    },
+    {
+      "path": "faces/12.webp",
+      "bytes": 214,
+      "sha256": "66e4673a80bbad985b48b6126181fd0ef55c8e0d97b2adb31ab6f93323646c72"
+    },
+    {
+      "path": "faces/13.webp",
+      "bytes": 198,
+      "sha256": "02507daf9b13964d311b549a63c1822ee1188a07a3ee5ac5a0e6989d15929233"
+    },
+    {
+      "path": "faces/14.webp",
+      "bytes": 208,
+      "sha256": "2f631903db639c474707aa96f937886b6a38ca231fc30c23e39e813a7b767214"
+    },
+    {
+      "path": "faces/15.webp",
+      "bytes": 142,
+      "sha256": "bce1fa21c95e8ce5128af1673999c844a8b7163cc6d9e5949805bc929a3f403e"
+    },
+    {
+      "path": "faces/16.webp",
+      "bytes": 194,
+      "sha256": "2e7ad3a7b0041ada41a6b3562eaba397a5e7f08d0aed48fee711dd0991c0092d"
+    },
+    {
+      "path": "faces/17.webp",
+      "bytes": 190,
+      "sha256": "60d4282f4a6fc96b94f77c358c5d378d99ee16c985c6e5223eb42851fdd963bb"
+    },
+    {
+      "path": "faces/18.webp",
+      "bytes": 166,
+      "sha256": "1437c72aaaa04b835c68e5326697283c30004b2aec31c792d5773a76a68bc884"
+    },
+    {
+      "path": "faces/19.webp",
+      "bytes": 200,
+      "sha256": "2233959f0abe736fffbd0fddfd7e1a597f9f90e5491c952e8a7b14f48a1ed6ce"
+    },
+    {
+      "path": "faces/2.webp",
+      "bytes": 90,
+      "sha256": "3e4d7ac5d32928ccf0f07db799a3fcb99c3a0d7daa708172ab339d81c466fbc6"
+    },
+    {
+      "path": "faces/20.webp",
+      "bytes": 212,
+      "sha256": "e22aa5714cf95292b6bb56efe010079284f36b26f27147dc3e3dcca0f2eec350"
+    },
+    {
+      "path": "faces/21.webp",
+      "bytes": 316,
+      "sha256": "8523571cd1917291a78485f4bb4a47cc27e16d0604961954f73cbf8574fa7312"
+    },
+    {
+      "path": "faces/22.webp",
+      "bytes": 202,
+      "sha256": "92935ca7f20a3535abf2823429d72eb003836b32ff08345dd0c819cff3f7facc"
+    },
+    {
+      "path": "faces/23.webp",
+      "bytes": 144,
+      "sha256": "7a96f656c1a733fef730157e461ddffcdf72a9e3aae25f299f2e70e2d4e486b8"
+    },
+    {
+      "path": "faces/24.webp",
+      "bytes": 304,
+      "sha256": "48628f1003344215048229cf82c7c8015170eafdc550c6b942d2b82dfbcaa03a"
+    },
+    {
+      "path": "faces/25.webp",
+      "bytes": 194,
+      "sha256": "3df9a98e0dfb9d3517769fe54d9986745bb8fcfd933b214e077aee28ec85edec"
+    },
+    {
+      "path": "faces/26.webp",
+      "bytes": 200,
+      "sha256": "87b6c6fff275f1ee36ac45773eff6444258e4684552a9e22cc0b84f297015c96"
+    },
+    {
+      "path": "faces/27.webp",
+      "bytes": 204,
+      "sha256": "ac2018a7c2f58e7dc8c5b88da2308d1782553f23435c65995f4554b7a481a3d1"
+    },
+    {
+      "path": "faces/28.webp",
+      "bytes": 146,
+      "sha256": "ff6b07cd602eeb0b1fd655681678ce960ba0cc29db1ba6250cd03ec8ca5d55ea"
+    },
+    {
+      "path": "faces/29.webp",
+      "bytes": 204,
+      "sha256": "5538b56d7887d3773367e6c242aaa73ba1c50ae3e401daf257063bda5b73da3c"
+    },
+    {
+      "path": "faces/3.webp",
+      "bytes": 266,
+      "sha256": "a69839dd1234132328678dd159f97d833de6b1090469e81eba467f65a583753c"
+    },
+    {
+      "path": "faces/30.webp",
+      "bytes": 196,
+      "sha256": "308cf6b74be2da3e19848f594422bb2f7caab28efeb2e840d177afb133959a5a"
+    },
+    {
+      "path": "faces/31.webp",
+      "bytes": 262,
+      "sha256": "f19956deb4bbbbee66f4aaed09b4fd2acc77cca3c5d3b491aee1f1cbd36ba550"
+    },
+    {
+      "path": "faces/32.webp",
+      "bytes": 190,
+      "sha256": "a8d9ac2b2059084f4958650028662343199437ddc3b7ce0b5e98517fa92b4880"
+    },
+    {
+      "path": "faces/33.webp",
+      "bytes": 208,
+      "sha256": "4ee718f58aa9003d55197665b481964f6bc0b3a72dde5653f255e284707fba0a"
+    },
+    {
+      "path": "faces/34.webp",
+      "bytes": 212,
+      "sha256": "c7142bd02339974ae90f8aa553d4f52af69bdb07e3bd220dd70cc636fe49f520"
+    },
+    {
+      "path": "faces/35.webp",
+      "bytes": 172,
+      "sha256": "a038ae7c7de171b8e6c8b9592ee66cf282ed4bb08971a2ed90b204902ea3845d"
+    },
+    {
+      "path": "faces/36.webp",
+      "bytes": 182,
+      "sha256": "2afbb8bef2073777e133e6397bb9600d3bcb25729a6fb1e9f3234a6f2d5a5f12"
+    },
+    {
+      "path": "faces/37.webp",
+      "bytes": 228,
+      "sha256": "98667610000974c4dfefc0cc02e1b41ac03af7b37b9f9809bb6b94ee36dbe064"
+    },
+    {
+      "path": "faces/38.webp",
+      "bytes": 208,
+      "sha256": "a6129481812e1dfa5e7e5df05c758e6c7a8fbfc54cbc266cd5be407bbb47480e"
+    },
+    {
+      "path": "faces/39.webp",
+      "bytes": 200,
+      "sha256": "edae5990b8dc81f0e2f8b5f6b341aa6c34121d6a40aee77494d8ffe167ca4807"
+    },
+    {
+      "path": "faces/4.webp",
+      "bytes": 122,
+      "sha256": "f7d685d7bc2ca21139fc66ff85a8d772dcb618fa12915c7a19bab4cbfec702cc"
+    },
+    {
+      "path": "faces/40.webp",
+      "bytes": 100,
+      "sha256": "fecc4f93f72384b8bfc85bc02aeec0ef807216d69b488b56fe7a669e24820287"
+    },
+    {
+      "path": "faces/41.webp",
+      "bytes": 194,
+      "sha256": "25f5d06e48283dcbf8a983a1a0ee96cca47fdea9e0d04cecacec82f44f815f5b"
+    },
+    {
+      "path": "faces/42.webp",
+      "bytes": 192,
+      "sha256": "ca852292ea54b8e124284ca136c793c7e2c654bfc9da5b44d27bc627ac64222d"
+    },
+    {
+      "path": "faces/43.webp",
+      "bytes": 194,
+      "sha256": "acbc21dd1890a494368af74c204168694514803d9eda3e1429c7939707247848"
+    },
+    {
+      "path": "faces/44.webp",
+      "bytes": 182,
+      "sha256": "4eb04a1d349d5af9deea20fc99224759ac5005fde36704d22af783ea1acdd007"
+    },
+    {
+      "path": "faces/45.webp",
+      "bytes": 170,
+      "sha256": "4030d6b50ca25e344537543501a496b14751231e95e79cb87d83e473addc4f9f"
+    },
+    {
+      "path": "faces/46.webp",
+      "bytes": 184,
+      "sha256": "700b9f021bb601eac832b725664dec4611a77992bb8b0a2b8f0b716cccff1499"
+    },
+    {
+      "path": "faces/47.webp",
+      "bytes": 160,
+      "sha256": "14e311768c832831ce8ced6ef5693c0dd3f789ad120b55ff52e709483e4db702"
+    },
+    {
+      "path": "faces/48.webp",
+      "bytes": 84,
+      "sha256": "fe1e303e948a22679b5d33458bea793beeba81b7557bc836602e45cf3db2d9e8"
+    },
+    {
+      "path": "faces/49.webp",
+      "bytes": 216,
+      "sha256": "f530946846edd6cb65ddc02fe91aac09b805f09486e0277614ede6ef50efb4e5"
+    },
+    {
+      "path": "faces/5.webp",
+      "bytes": 76,
+      "sha256": "40e464bfa3497c976a95aadabd2f19f06458a1d3f8dd2aa60ae07cc00809ec24"
+    },
+    {
+      "path": "faces/50.webp",
+      "bytes": 206,
+      "sha256": "e95e90486f1133a584b0185cac5624abcfcbe8240eceaa60f996442a37176eb9"
+    },
+    {
+      "path": "faces/51.webp",
+      "bytes": 114,
+      "sha256": "7242ac3224a9f079fee182b2987d102fb317a327ae60e3c1778f335b9576fbaf"
+    },
+    {
+      "path": "faces/52.webp",
+      "bytes": 166,
+      "sha256": "20d0195adfc9744ade71a2a05b5ed6fdfe2ef465d961c2fbae5d8db9780933ea"
+    },
+    {
+      "path": "faces/53.webp",
+      "bytes": 194,
+      "sha256": "097bb54ddcfd81515477be996d393c0cb13bb4cd83a3f5c55e57b1d024650fee"
+    },
+    {
+      "path": "faces/54.webp",
+      "bytes": 210,
+      "sha256": "aac0a1163ee562c5778951b137188383d127e33f760050eee018a973fb1e72c7"
+    },
+    {
+      "path": "faces/55.webp",
+      "bytes": 158,
+      "sha256": "3a694d1a64e7492297b40b0129b62cbfd25c99e6068db012414db66fe635963a"
+    },
+    {
+      "path": "faces/56.webp",
+      "bytes": 160,
+      "sha256": "097e81db905ee48c14946ad78a1848d1d4693427ce23044b50e52414752ebdd1"
+    },
+    {
+      "path": "faces/57.webp",
+      "bytes": 114,
+      "sha256": "45fbc0574ce58c626f77cafb35330a07f3271662ba5e3dc53a80599ff6d68c05"
+    },
+    {
+      "path": "faces/58.webp",
+      "bytes": 180,
+      "sha256": "85546518f5836dbd5c40472be381bcb4b3f33e866fa14687bbf61939192df8f3"
+    },
+    {
+      "path": "faces/59.webp",
+      "bytes": 160,
+      "sha256": "5a72d22e6f046201d4e244b8e756bf26340e74584aadaf61eb57cbd090acbcae"
+    },
+    {
+      "path": "faces/6.webp",
+      "bytes": 144,
+      "sha256": "ac7aabb4ff5d2ddb018c4620542cc9ffc106d5a6f278a470491b563d36d532b3"
+    },
+    {
+      "path": "faces/60.webp",
+      "bytes": 182,
+      "sha256": "1387409d3d49818a387dd040f1c3cd8bb95e831442e7e7e99ce2b987d288ba06"
+    },
+    {
+      "path": "faces/61.webp",
+      "bytes": 182,
+      "sha256": "00e28dc46e283851e2cf400e0e65f27ce48741a4b584473f9f1197700a54d4fa"
+    },
+    {
+      "path": "faces/63.webp",
+      "bytes": 180,
+      "sha256": "e3a39466f39863db79a896408b1356b22b06ffb1b5dab3357b86b3445468ddbf"
+    },
+    {
+      "path": "faces/64.webp",
+      "bytes": 174,
+      "sha256": "95cee4d6de36452367a34614791ee8e1c7fc7d69ec8f65c34ada33d65ed97e27"
+    },
+    {
+      "path": "faces/65.webp",
+      "bytes": 130,
+      "sha256": "13fe56052321b50078138f97d3b8d28cb4bbaf532354f2357796d328e86e93e1"
+    },
+    {
+      "path": "faces/66.webp",
+      "bytes": 168,
+      "sha256": "c80ce3aa2a5ecf953fad601862542e84f753b88ae76fb73758ce0b750d0b805c"
+    },
+    {
+      "path": "faces/67.webp",
+      "bytes": 312,
+      "sha256": "371662c5b1f44b3d3d3e2f0a7c640ed6c6aebbda711b3030586c9a495e11108d"
+    },
+    {
+      "path": "faces/69.webp",
+      "bytes": 168,
+      "sha256": "08e1903a69f8184c4bbcf30f8f78042452c25e5be30c10ddfdfb490a0ef29366"
+    },
+    {
+      "path": "faces/7.webp",
+      "bytes": 162,
+      "sha256": "ffc99cfab8491ba6d3f210a02f6cbf3db288e4aaf40c157dda5e205f11e2b549"
+    },
+    {
+      "path": "faces/70.webp",
+      "bytes": 200,
+      "sha256": "01495f016e42270da9bb1119342d6553997a1300cdce1de7d9cc0375d2793b2b"
+    },
+    {
+      "path": "faces/71.webp",
+      "bytes": 192,
+      "sha256": "d732bbfc040da9ecf89f0c08923aef0477ff9a12be0a1b483cb2606c0c753b55"
+    },
+    {
+      "path": "faces/72.webp",
+      "bytes": 152,
+      "sha256": "d3d2e37727db79c09936aef571fe6722b79bff347cb0890be77b585752340b4f"
+    },
+    {
+      "path": "faces/73.webp",
+      "bytes": 194,
+      "sha256": "fd58460ae8202bef0afdc7540e2ff005ab36fe8b298eea160431b36dbc07b882"
+    },
+    {
+      "path": "faces/74.webp",
+      "bytes": 210,
+      "sha256": "38558b68b3e6b7588b421ccc72ac78f3f2255d304198266bffd2aca8f9a1d7ae"
+    },
+    {
+      "path": "faces/75.webp",
+      "bytes": 130,
+      "sha256": "2d2a3c23e9567904a42fd69cc7ccc17646a450a26367f5c4f3ff8b940fd4c21a"
+    },
+    {
+      "path": "faces/77.webp",
+      "bytes": 132,
+      "sha256": "8757cdbe5a2738af39551366f03a5b992c8a6e1eca9e57a349c255e80060a373"
+    },
+    {
+      "path": "faces/78.webp",
+      "bytes": 230,
+      "sha256": "48fc2a9a95ff5222e22eb530dbba3ac097b0f74be367734c553491bcb50819a2"
+    },
+    {
+      "path": "faces/79.webp",
+      "bytes": 168,
+      "sha256": "f156c54ffeae0ac570f2bfb6c97dd1e07c9a5e608d6d12560b6d571a480daec0"
+    },
+    {
+      "path": "faces/8.webp",
+      "bytes": 186,
+      "sha256": "33300b218aa2a5c8aa2e5cc943c05cccf8dc379a3dcc39a99a0dd1054c74f4b2"
+    },
+    {
+      "path": "faces/80.webp",
+      "bytes": 168,
+      "sha256": "485aa59f2b89f9e04d4efd0703588940c3b5b4e16c04e2f303ee2418bd7510e1"
+    },
+    {
+      "path": "faces/81.webp",
+      "bytes": 194,
+      "sha256": "522d2dbda7ca2fe1e9342d2f178e5a1b391481d7e41ebe88164df480c05de7c7"
+    },
+    {
+      "path": "faces/82.webp",
+      "bytes": 132,
+      "sha256": "667253681551b02dc4bbf506698670149b57ed6d0b9e3fe9eb283d6ae22cacb3"
+    },
+    {
+      "path": "faces/83.webp",
+      "bytes": 82,
+      "sha256": "7c91628a283c74db031e83d46498115ac31658c5bde5297e0812f02b71d4b78d"
+    },
+    {
+      "path": "faces/84.webp",
+      "bytes": 228,
+      "sha256": "5988280077e7b36690afb4a0d826a0e4cee2d05f11b187d56c9ad2c6ddc7029a"
+    },
+    {
+      "path": "faces/85.webp",
+      "bytes": 150,
+      "sha256": "6b963e6236f240e220d5359ada2fce495e55802cd94271b3f50ca660b1a6d56f"
+    },
+    {
+      "path": "faces/86.webp",
+      "bytes": 38,
+      "sha256": "0b4b87f26da28721dc81f805609e531057019de2ad42c8b45ce535a77dec8bdb"
+    },
+    {
+      "path": "faces/87.webp",
+      "bytes": 246,
+      "sha256": "2a370a9d59aed23eba90479ab9a8832567bc5036a8eddc19bac804a4257e8d1a"
+    },
+    {
+      "path": "faces/88.webp",
+      "bytes": 226,
+      "sha256": "c65ce28ec13c2ae90ee581f5353fb086e55cf24bda8857a68506237197eaefc2"
+    },
+    {
+      "path": "faces/89.webp",
+      "bytes": 152,
+      "sha256": "76c64eee7a896ffdeac166786d07b48aacd475e5039f6ef3e0109715c28127f5"
+    },
+    {
+      "path": "faces/9.webp",
+      "bytes": 156,
+      "sha256": "8f6c827b85a28679d617568deada562af0e355ab403ff5cb6fb634b73af37435"
+    },
+    {
+      "path": "faces/90.webp",
+      "bytes": 172,
+      "sha256": "4b949f1cfcd18009ecbb6032da861691c1ecb4ffb0756e456102b26168249f6d"
+    },
+    {
+      "path": "faces/91.webp",
+      "bytes": 118,
+      "sha256": "715da7d70611fb4c88ab813b18576826a1e6c96579f245d51b37dd70b9e95242"
+    },
+    {
+      "path": "faces/92.webp",
+      "bytes": 334,
+      "sha256": "7a105a437612d4a701899e1e35234943457eeca7a871a73783bf14ee2e82f21d"
+    },
+    {
+      "path": "faces/AdaTheLynn.webp",
+      "bytes": 182,
+      "sha256": "a023cba05fad603577ef6e245041cd58a5120c12d45d4368209b500650974cbd"
+    },
+    {
+      "path": "faces/Arboly.webp",
+      "bytes": 192,
+      "sha256": "d814a8960831ab345b26ff5244e5ecfaacc875083f0db223b582f87da684443d"
+    },
+    {
+      "path": "faces/creeper.webp",
+      "bytes": 274,
+      "sha256": "aa07717b2ce089cc4605f544fffcd972830d5335be2247a08400a5b86c47a94f"
+    },
+    {
+      "path": "faces/Dholepack.webp",
+      "bytes": 194,
+      "sha256": "c908731ef297924be5abf9747b514c7c9d1e1a9778aa8310c544f219f97552ba"
+    },
+    {
+      "path": "faces/drowned.webp",
+      "bytes": 148,
+      "sha256": "514234776bc13bc81cb9e9735a72927b46864502a3c48f8e535c7b3d66d7ac77"
+    },
+    {
+      "path": "faces/drowning.webp",
+      "bytes": 202,
+      "sha256": "5bc23e1cd1a8d982768e55b8cfd1fa65e7c81558fe2a93669280608c6d3196ea"
+    },
+    {
+      "path": "faces/enderman.webp",
+      "bytes": 100,
+      "sha256": "342c8f088556487765431a1607415ebe0750ce5d0c05ba6dff930c34c608873b"
+    },
+    {
+      "path": "faces/falling.webp",
+      "bytes": 128,
+      "sha256": "097f2e9660cfaf2353f0bc6910b1566ff4a81429ace13ea14b18b7ebebc5fcee"
+    },
+    {
+      "path": "faces/ghast.webp",
+      "bytes": 156,
+      "sha256": "03f0c564cedad256dea5d6051447ec151ef433417d939f0ed0b03b68fe7fa4d7"
+    },
+    {
+      "path": "faces/HunterB4ll.webp",
+      "bytes": 134,
+      "sha256": "538516c2c021f3c3bd407a6567bf857f53cc4ac71666ddf0f897a9881d6606c1"
+    },
+    {
+      "path": "faces/iron_golem.webp",
+      "bytes": 148,
+      "sha256": "4517c5911762c47a8f9eb2e21184b5c861b5e8ed0cac80691fd42f2cc3ae90c5"
+    },
+    {
+      "path": "faces/lava.webp",
+      "bytes": 208,
+      "sha256": "259946c34737997f8ae64aeebe9e03abeac4ddde6bb463950cae10d877f87113"
+    },
+    {
+      "path": "faces/LightningMaster9.webp",
+      "bytes": 290,
+      "sha256": "0f74c245471298f263fdc45f702813d236af1e0a0649e98dd20d5fbd948c1d3b"
+    },
+    {
+      "path": "faces/pve-iron-golem.webp",
+      "bytes": 204,
+      "sha256": "2fcb77cc6200dd986b93364cd98ddd109e0b67009b1f6f3c67d96805dca110dd"
+    },
+    {
+      "path": "faces/pve-piglin-brute.webp",
+      "bytes": 6118,
+      "sha256": "611700f9f840a66a555ce3a4e1469d85cdb92f65afea51159f25cbe6aafc1fdc"
+    },
+    {
+      "path": "faces/pve-wither-skeleton.webp",
+      "bytes": 158,
+      "sha256": "303d2eefa11510b4d8a13414be72a8938987d4375150c68a63fa323404880759"
+    },
+    {
+      "path": "faces/pve-world-border.webp",
+      "bytes": 144,
+      "sha256": "f404ae68fd786f340ec16fcbe9b78e0539e5f2d7134198e2951269127b16d05c"
+    },
+    {
+      "path": "faces/pve-zombified-piglin.webp",
+      "bytes": 3896,
+      "sha256": "416a4b89c7e41518fdef21f2cc96613e110543b59f9a64fb5852ce338980a2d2"
+    },
+    {
+      "path": "faces/silverfish.webp",
+      "bytes": 112,
+      "sha256": "5d5b84059a4033d1435af54daf81bb9882d45ce7d1f270241339904e7ed39131"
+    },
+    {
+      "path": "faces/skarnerlover69.webp",
+      "bytes": 134,
+      "sha256": "fbce59e69c9a320bf5c0ff7d6f97ff15ef44d52b758aa113fa1c55198594e9e4"
+    },
+    {
+      "path": "faces/skeleton.webp",
+      "bytes": 126,
+      "sha256": "eed9395160d6144f91133890b89e46ea740dc0dca1dba77dfc9969092906b639"
+    },
+    {
+      "path": "faces/spider.webp",
+      "bytes": 144,
+      "sha256": "2e3222851957bcdb6be5b1eb26a0c5cb6224d222b5b7166f04ed74075347f0a7"
+    },
+    {
+      "path": "faces/stray.webp",
+      "bytes": 130,
+      "sha256": "2f4d509250163b5f9872ee31b405b2eac76bf966abbdac900f6d03b921a2a73d"
+    },
+    {
+      "path": "faces/suffocation.webp",
+      "bytes": 156,
+      "sha256": "28ebbdec544f1876e3fbac4b827b6c886a39dbbac0fa810d53cebf272ce60fee"
+    },
+    {
+      "path": "faces/THEEXV.webp",
+      "bytes": 216,
+      "sha256": "cfcaba63280666f019caac62cd5d3d24000dcded1ab75738d345ed608d77ec73"
+    },
+    {
+      "path": "faces/toastiertooth88.webp",
+      "bytes": 112,
+      "sha256": "4756942bc5a10dfd39d09c81c6279f8e9f67dcae862eb55801265161ac991869"
+    },
+    {
+      "path": "faces/Uncomfy_.webp",
+      "bytes": 214,
+      "sha256": "9c518c05728b342e560d774eb14f9d7e2c4ea28131b3e2981996e880f574f4c3"
+    },
+    {
+      "path": "faces/Wegsway.webp",
+      "bytes": 206,
+      "sha256": "5b34740babe7a135d71ccac827d17e39e38aa0892476f54ac47a88c902b189b9"
+    },
+    {
+      "path": "faces/witch.webp",
+      "bytes": 138,
+      "sha256": "547cb62a50f8eb34f7338b9ca6b6a81c8aa7685af519ddff9b473f534a35e48b"
+    },
+    {
+      "path": "faces/wither_skeleton.webp",
+      "bytes": 114,
+      "sha256": "1aae48aff53a1c9573ddfe1039fa5f6babc9d9321739ad48ee5040e4a14ef149"
+    },
+    {
+      "path": "faces/world_border.webp",
+      "bytes": 144,
+      "sha256": "c2dbffc440c3a543545a81bb431f1b7676eecafc0ec1adff4878fb9ece8d5e36"
+    },
+    {
+      "path": "faces/zombie.webp",
+      "bytes": 156,
+      "sha256": "62e4018ac6f83a9fbb88e8dd752a8994364b708c26ba854d3412cac10fa87b42"
+    },
+    {
+      "path": "faces/zombified_piglin.webp",
+      "bytes": 200,
+      "sha256": "526d0f1b62c7695aedd46cbccd347fff89ff3cbcea1e7332e5fb80dff933b78b"
+    },
+    {
+      "path": "faces.js",
+      "bytes": 48433,
+      "sha256": "30210fdd3b2f168372e983095b8cfade2aa45d091057a496f4c8ff964d4867ea"
+    },
+    {
+      "path": "hardcore-container.webp",
+      "bytes": 68,
+      "sha256": "d7d32bc0fac68f88d8134f6d5844c575ab0ea3b01ca5948fca4644ca1b4f3117"
+    },
+    {
+      "path": "hardcore-heart.webp",
+      "bytes": 96,
+      "sha256": "556324e0fa1c5a6dbe79696ca999f8e0460d8a5577bc3e5ca75a269eb5369188"
+    },
+    {
+      "path": "icons/absorption-heart.webp",
+      "bytes": 96,
+      "sha256": "67405d24754e63eb5a649bfb4f8a5cfdf66a6359a2b8c773f56e1bddfaa228e8"
+    },
+    {
+      "path": "icons/ancient-debris.webp",
+      "bytes": 174,
+      "sha256": "85e68493426fdd16ecc6eae41fd6ec474a9abebb8ede86c235dbab2bfb7e37e5"
+    },
+    {
+      "path": "icons/apple.webp",
+      "bytes": 180,
+      "sha256": "c2a9cc72e3fd65c043d6ae2aaec0a996f79bf466429dcd52215c585b0d19e8b8"
+    },
+    {
+      "path": "icons/armor.webp",
+      "bytes": 164,
+      "sha256": "e9577abcf01a4e8dff4746d3464d7199d9a15a02f3c382d7fc6f4a11895ab44d"
+    },
+    {
+      "path": "icons/arrow.webp",
+      "bytes": 148,
+      "sha256": "18e7a3161310234269d834906c795a73306f339f3bf0627ad3f6706df3c4c671"
+    },
+    {
+      "path": "icons/blaze-powder.webp",
+      "bytes": 208,
+      "sha256": "0dc13fcf494ea3cf7047f9bfdc19856b6aa85149716dc44819ee46d83ba6f16f"
+    },
+    {
+      "path": "icons/blindness-potion.webp",
+      "bytes": 192,
+      "sha256": "a68226d24ac9778f5d2934fe63d1e71504dba791ccb4ab67f10d6b51bcc959dd"
+    },
+    {
+      "path": "icons/book-and-quill.webp",
+      "bytes": 216,
+      "sha256": "f915468bc2ed4c8554c000bc9b53b60b1f1843ec02e640f3e754c59242daf9ef"
+    },
+    {
+      "path": "icons/bow.webp",
+      "bytes": 142,
+      "sha256": "f0d9efba14041b8127fb0f60a1d65194488903071ea729481418536168cc6632"
+    },
+    {
+      "path": "icons/campfire.webp",
+      "bytes": 198,
+      "sha256": "261160c3a027804501c5231a77e96248239db09be9e1adf58e6218cd1d0e2fd6"
+    },
+    {
+      "path": "icons/coal.webp",
+      "bytes": 164,
+      "sha256": "38016d12719fdbc00778ff7f4bb0b9dea795ff1b552b35a62b91cb7c6273f278"
+    },
+    {
+      "path": "icons/cobblestone.webp",
+      "bytes": 168,
+      "sha256": "2cc1e5c3a5dda21922559a61a1ed569e0a1a2c496f16fc02d277b845e9600117"
+    },
+    {
+      "path": "icons/creeper-spawn-egg.webp",
+      "bytes": 222,
+      "sha256": "cb979234322880830a03422fb5bb409204b218b77a4a7b894b04f6916e5d0b5d"
+    },
+    {
+      "path": "icons/creeper.webp",
+      "bytes": 234,
+      "sha256": "b1fa2112489a69fc4ccbb0fdecad2d319bc9faf33e5b4464797bba6af1055283"
+    },
+    {
+      "path": "icons/crossbow.webp",
+      "bytes": 198,
+      "sha256": "86cabcfc5c5d111e500bce28d9f93f4cbc8f2dd4bf97ddd5f5096351f9d9184c"
+    },
+    {
+      "path": "icons/crown.webp",
+      "bytes": 1370,
+      "sha256": "2fddc06d1b460e39e75cc855c37b2c2f92ac656127c535295a6540eb6e67692b"
+    },
+    {
+      "path": "icons/damage-yellow-heart.webp",
+      "bytes": 104,
+      "sha256": "17899940942eed9713d50c69a87793f3f0d6ff757628940c2da9740d73356571"
+    },
+    {
+      "path": "icons/diamond-block.webp",
+      "bytes": 192,
+      "sha256": "238e420c5b6a574cea81cafe76fd45cdfb3b699e92ee24a79d760a598f84cdf2"
+    },
+    {
+      "path": "icons/diamond-chestplate.webp",
+      "bytes": 160,
+      "sha256": "eb37c7352fe8e25dd321cf84fbe9844d45fca0b0c8335813b6a217142d610b7d"
+    },
+    {
+      "path": "icons/diamond-ore.webp",
+      "bytes": 206,
+      "sha256": "2c329c32a71ffc96438fd65e90be057cb0214780c3cec6ee321a1847e7984fb9"
+    },
+    {
+      "path": "icons/diamond-pickaxe.webp",
+      "bytes": 160,
+      "sha256": "8a7de8a7c8502a99a1e2f3ec01bb77e134f68d45c4634b61e391cd6e1f55ebbf"
+    },
+    {
+      "path": "icons/diamond-sword.webp",
+      "bytes": 164,
+      "sha256": "7e01c6fc8681ba24fc4b1624f0301d1d71ef1df8e93dd364c4cfd0c89238aeda"
+    },
+    {
+      "path": "icons/diamond.webp",
+      "bytes": 178,
+      "sha256": "7ebca8aaa725b1cd979a28c39b38185ec8438ed1e5dc7ded3d44531d6fccb818"
+    },
+    {
+      "path": "icons/dragon-head.webp",
+      "bytes": 412,
+      "sha256": "e0d39f4beeb9443bfbd9a387fb53dd351e2af0867f2dd908d8d32b66ef45ec3b"
+    },
+    {
+      "path": "icons/drawn-bow.webp",
+      "bytes": 168,
+      "sha256": "cd44ac53d095ab0e7b8675e90b84f8c56f4a56897d2557e9573c5c4a92e182bb"
+    },
+    {
+      "path": "icons/emerald.webp",
+      "bytes": 154,
+      "sha256": "81ab41b8cdf5971092200c06b24a591eb32c04d45cb505c1f3853185ebf12035"
+    },
+    {
+      "path": "icons/ender-eye.webp",
+      "bytes": 256,
+      "sha256": "93ca9a58278a62d7fa34cdc7653a6a8d8b3a1136c7557dfd8e21fc17197c44e0"
+    },
+    {
+      "path": "icons/ender-pearl.webp",
+      "bytes": 182,
+      "sha256": "c8420679ab38cd02f8b71fa1b0dc1b595ca18fbe17b9f1adebe0bed0d8e9a8eb"
+    },
+    {
+      "path": "icons/enderman-spawn-egg.webp",
+      "bytes": 218,
+      "sha256": "68e0de2eb84e97c2ac1344ff744019b645b19231265326f382f53e9e2ab4c849"
+    },
+    {
+      "path": "icons/feather.webp",
+      "bytes": 128,
+      "sha256": "76f5ccd5a1ac5b7e2c2dd25a0ad55ca8f66755dca5c3e517b334ea7456e5a98a"
+    },
+    {
+      "path": "icons/flint-and-steel.webp",
+      "bytes": 168,
+      "sha256": "048ff4023641e9badc4e6f2bc593f1defe4f021bdada4af62d6b614bcec08a07"
+    },
+    {
+      "path": "icons/gold-ore.webp",
+      "bytes": 216,
+      "sha256": "37f244774b6b24ef8b4efd53d51a60463ba46fc1857ddd358a5670b3b2dff810"
+    },
+    {
+      "path": "icons/golden-sword.webp",
+      "bytes": 176,
+      "sha256": "3f2d33aa7a031bce00ffddce9195c77353c5096681a1d11fe850f6b1175570ae"
+    },
+    {
+      "path": "icons/hardcore-heart-full.webp",
+      "bytes": 90,
+      "sha256": "eaada9973e8ac537a5144325ac8ef8a89a0e6d72e968fc3c8ea791b5770f88be"
+    },
+    {
+      "path": "icons/hardcore-heart-half.webp",
+      "bytes": 82,
+      "sha256": "247f989e7a4e5eb712bd7deb5dfa642deaaf59cdf2de2d99cdf4247ff3f59e30"
+    },
+    {
+      "path": "icons/helmet.webp",
+      "bytes": 138,
+      "sha256": "46ec724e8810a47c5c0e60bc0e9792355fefaaca398b5e5d8c65017d1c291f1e"
+    },
+    {
+      "path": "icons/ice-ball.webp",
+      "bytes": 226,
+      "sha256": "787205c2b87377465ba70158df18894c23b4fd41a4b926a6efcf6e291eac5fce"
+    },
+    {
+      "path": "icons/iron-spear.webp",
+      "bytes": 182,
+      "sha256": "a70c75a51de13f267697b2c5a905c8a9f64ad521642ed1d8d6f1bdbbf64b5e69"
+    },
+    {
+      "path": "icons/lapis-lazuli.webp",
+      "bytes": 154,
+      "sha256": "86f51cac16edba1ac74c40df2851ec583769687d0f96d2ac088667954f47a89a"
+    },
+    {
+      "path": "icons/lava-bucket.webp",
+      "bytes": 206,
+      "sha256": "573d66e6d1cb4f118ccd965a83eb0c11cf4e37aff542c8fc0a7c5248785634b9"
+    },
+    {
+      "path": "icons/lightning.webp",
+      "bytes": 126,
+      "sha256": "470bc49dff92989678f7d943649c14992e482db9f9e9cedac48d16da3c925af8"
+    },
+    {
+      "path": "icons/magma-cream.webp",
+      "bytes": 196,
+      "sha256": "026d251b3a8721639d6e123154c1a2f86ffa3ee376b0c5a128e6cea5e5cd1939"
+    },
+    {
+      "path": "icons/oak-sapling.webp",
+      "bytes": 174,
+      "sha256": "187e1b79478f2f42069eb6634d9197ba0f463cbdfc8d425c159b4070fba669c3"
+    },
+    {
+      "path": "icons/pointed-dripstone.webp",
+      "bytes": 112,
+      "sha256": "6d4494b9d93cb2e3ebfffb71802df54e28be2b932835c42ea1ffd94f6560f7d6"
+    },
+    {
+      "path": "icons/potion.webp",
+      "bytes": 150,
+      "sha256": "5db0637a7b4e83c3ea13b49dbb5e7528975564b2493cacc9811acb49ca57f0a2"
+    },
+    {
+      "path": "icons/quartz.webp",
+      "bytes": 196,
+      "sha256": "fe7d52f878419252be61e1f0229ea4bfa271c2d63a3982375cec67a10582a78b"
+    },
+    {
+      "path": "icons/ranking-clock.webp",
+      "bytes": 820,
+      "sha256": "0b4c2ad6deb33a26d28fe086cb2468d55515536aee1d3b2117f1214bafdfca2f"
+    },
+    {
+      "path": "icons/raw-copper.webp",
+      "bytes": 232,
+      "sha256": "0b7999a1ee5ba4de7f91ad12712e2b06516907a17027e7394c8a5c7ebd0f0d0a"
+    },
+    {
+      "path": "icons/raw-gold.webp",
+      "bytes": 176,
+      "sha256": "aac30a9abe6f3bd9622788c11a151552536b74e5ed167034f129378a3760a0e9"
+    },
+    {
+      "path": "icons/raw-iron.webp",
+      "bytes": 178,
+      "sha256": "eaff56223f3f92002a1c12bc5c7e626ebabb4831956d45a162522a5fab7c799b"
+    },
+    {
+      "path": "icons/redstone.webp",
+      "bytes": 144,
+      "sha256": "f47e169c2735ad8fd26e523f06bec271880d68391f90c9d0ed6353f6013b98cd"
+    },
+    {
+      "path": "icons/rocket-science.webp",
+      "bytes": 354,
+      "sha256": "9960767e89581d4513348f7ba8f26a3bfc7f94f03d2694568304adb990e29de8"
+    },
+    {
+      "path": "icons/silverfish-spawn-egg.webp",
+      "bytes": 210,
+      "sha256": "1fea7a40d1e83d5b2b505d92f75e94661cfb16a023e2231bddd9029477a1dacd"
+    },
+    {
+      "path": "icons/skeleton-spawn-egg.webp",
+      "bytes": 166,
+      "sha256": "f93377b5c46f5746f7f383f1bf092dfbf26acbdbc5f99868b0849934de6230e9"
+    },
+    {
+      "path": "icons/slime-ball.webp",
+      "bytes": 160,
+      "sha256": "ca0bab5de1d43d353f638479e4d6edc7a8014accde10b5f2a3d4f7144ad11f32"
+    },
+    {
+      "path": "icons/snowball.webp",
+      "bytes": 144,
+      "sha256": "6f2c8eade6d306577ea80d41c17e3193ae775fca0c8d8011dbb547fb0aa84adc"
+    },
+    {
+      "path": "icons/spider-spawn-egg.webp",
+      "bytes": 184,
+      "sha256": "e30a4d4599b5cc1e5db4d4442af300eda24677d143ea84fb97dfc0ef606a9128"
+    },
+    {
+      "path": "icons/sword.webp",
+      "bytes": 168,
+      "sha256": "e294d64deaf0ef3c351e65b7c854143fc4ae879934dacf3e7bded807cf868e1c"
+    },
+    {
+      "path": "icons/tier-copper.webp",
+      "bytes": 164,
+      "sha256": "f03425b2d9ec517c8986cfd1450ed2fcc74e5db5c5a4fc8f9389eb6fdc9e759b"
+    },
+    {
+      "path": "icons/tier-gold.webp",
+      "bytes": 162,
+      "sha256": "fb2447fe618ed07b61f9cc4311800d233d976666baa4cb463b2694ee07b1177d"
+    },
+    {
+      "path": "icons/tier-iron.webp",
+      "bytes": 158,
+      "sha256": "24b1bd598d25ff00ac5710c071e9a2908ae3e0fb069320106a11732e8ec0a1d7"
+    },
+    {
+      "path": "icons/tier-netherite.webp",
+      "bytes": 172,
+      "sha256": "985251d20844415ebf911b0d7a2bad1d55e3435dba793040bc34bcbb10b4aded"
+    },
+    {
+      "path": "icons/tnt.webp",
+      "bytes": 168,
+      "sha256": "652f45089c01c6e753906488d0af1b07bfc10911143228414b450a398ae3899b"
+    },
+    {
+      "path": "icons/trident.webp",
+      "bytes": 158,
+      "sha256": "67ba75eb6389979c00f17a1f04ea62d6984cafdd6790aff00ffd82eccc7885bb"
+    },
+    {
+      "path": "icons/warden.webp",
+      "bytes": 442,
+      "sha256": "8aa4e9a68225182ae7a2ad9f1785831fe193c4d0a0242c6559d7aa7e8070f170"
+    },
+    {
+      "path": "icons/wind-charge.webp",
+      "bytes": 156,
+      "sha256": "16faf835b026a3cfee633d05fe51f5f9edb8d38b7d4d709704e3788c04120bcf"
+    },
+    {
+      "path": "icons/wolf-face.webp",
+      "bytes": 156,
+      "sha256": "3c35cc67155450ebb7c858966b78ee5318cff2ee1f4a15703b529dbda157e945"
+    },
+    {
+      "path": "icons/zombie-spawn-egg.webp",
+      "bytes": 202,
+      "sha256": "8f9bd4b412f1b820d66f99be48aa20a8c856110baa85e810b9a0ffb960d9e59e"
+    },
+    {
+      "path": "icons/zombie-villager-spawn-egg.webp",
+      "bytes": 214,
+      "sha256": "2df7bb6e02bf4900abaab2c158dacd925ab8226013d33dcc57243459fa500bdf"
+    },
+    {
+      "path": "icons.js",
+      "bytes": 23536,
+      "sha256": "bdaeb88e413fb50d0b6862fc87c5d772dbbbd80e2e9a1f69c103b7e3ed9dd74e"
+    },
+    {
+      "path": "images/end-portal.webp",
+      "bytes": 76286,
+      "sha256": "59f288b4b9ca49bd804181a7aec376c5ae84dfee8acdd859a28e0cac0321c0c0"
+    },
+    {
+      "path": "images/hero-season-1.webp",
+      "bytes": 79304,
+      "sha256": "4e59b2984a118dbffc0dc36f2e17f01b224f81da2afe1e8fbb39895b70168896"
+    },
+    {
+      "path": "images/hero-season-10.webp",
+      "bytes": 47844,
+      "sha256": "d571db80ecc308a273aeaa5d3f4af6da1908352a59a510374922163ca998499b"
+    },
+    {
+      "path": "images/hero-season-11.webp",
+      "bytes": 110412,
+      "sha256": "172be8189f86b2857fb95aca123a8897d0030c95b9859ee42abc4c9ef53d59ed"
+    },
+    {
+      "path": "images/hero-season-12.webp",
+      "bytes": 94556,
+      "sha256": "4973d2326619083e04cc625e383df6fe56acfccfe932f60462d725755fdae5be"
+    },
+    {
+      "path": "images/hero-season-13.webp",
+      "bytes": 31916,
+      "sha256": "81a0b15ad9c139cfbfb91669fd5f405fdad885ffb04ca48644546a590761d370"
+    },
+    {
+      "path": "images/hero-season-14.webp",
+      "bytes": 145680,
+      "sha256": "7f68b8fb96b535228be807c653c1544c61a961711c361e950a117b44845f02cd"
+    },
+    {
+      "path": "images/hero-season-15.webp",
+      "bytes": 85520,
+      "sha256": "372d18f67f38e1ad8d274d4c9695496ea8d4bed626de49f8af6889c2ada51ca9"
+    },
+    {
+      "path": "images/hero-season-16.webp",
+      "bytes": 140996,
+      "sha256": "c7b644665578b58995df20f2b8e07238576fb96d8c8fad1dcf273d35f31a8f7a"
+    },
+    {
+      "path": "images/hero-season-17.webp",
+      "bytes": 148540,
+      "sha256": "72a4a42a64e4960f76bbc09a994baf9fa1f25da2d7f887539b4bf10a6904f624"
+    },
+    {
+      "path": "images/hero-season-18.webp",
+      "bytes": 103510,
+      "sha256": "6027d222aeed1ff45b8c46ebf2ff6927b06e3f5c477daf306a3b8965515c1223"
+    },
+    {
+      "path": "images/hero-season-19.webp",
+      "bytes": 83436,
+      "sha256": "7100084afd0de78011876292aa19f583566589b4894fd7ad5481d0c7f1de5faa"
+    },
+    {
+      "path": "images/hero-season-2.webp",
+      "bytes": 173802,
+      "sha256": "1abcee761f08a25c11eea1144c6e116be3094f58f8c908dbac30a5331884da8b"
+    },
+    {
+      "path": "images/hero-season-20.webp",
+      "bytes": 79850,
+      "sha256": "f554bc12f1ad67e9de5d67ddf5bef15ed8bd1d8177684dbb5ff7402ea8221112"
+    },
+    {
+      "path": "images/hero-season-21.webp",
+      "bytes": 111476,
+      "sha256": "f14d726622d602615b0328f3b781629c70bc6b2307d6a715111b02af46432ada"
+    },
+    {
+      "path": "images/hero-season-22.webp",
+      "bytes": 76704,
+      "sha256": "2da7e69614ac3001c6cc604d6e3e0027c3b6405e38bb40ea59d17d5c7fbe9e03"
+    },
+    {
+      "path": "images/hero-season-23.webp",
+      "bytes": 127804,
+      "sha256": "62fecb1c967abd2422bbe8685a2ecbb0594cac8344e07a317e70996baa6e22a4"
+    },
+    {
+      "path": "images/hero-season-24.webp",
+      "bytes": 97852,
+      "sha256": "72a03ff74f4a4ceecfe713a03ec1169750464f26b2cb896f0196c994e4e61c1d"
+    },
+    {
+      "path": "images/hero-season-25.webp",
+      "bytes": 69022,
+      "sha256": "eeb34ba6481893c82ce2d0d5e56ba96843ead3d86a535cfab3343a1518c32022"
+    },
+    {
+      "path": "images/hero-season-27.webp",
+      "bytes": 74630,
+      "sha256": "af6c3fb124742cf2469ea0a6116b0f2c06c5b681a0ac6e7ce63d92b915d5563d"
+    },
+    {
+      "path": "images/hero-season-28.webp",
+      "bytes": 124622,
+      "sha256": "45242bfc60b2287b9eb518b8e2d03255237c1f8120fd275ce8acf6aacf620062"
+    },
+    {
+      "path": "images/hero-season-29.webp",
+      "bytes": 62464,
+      "sha256": "114d21ad5e58dbb7a94985f6dd8861dd9fe4c0bd48f989c407a6cc5467b4b614"
+    },
+    {
+      "path": "images/hero-season-3.webp",
+      "bytes": 50912,
+      "sha256": "4617e8d467b55b9704c9a4238c74aa7cf6140bb991e8cba7d6603d046a7ac586"
+    },
+    {
+      "path": "images/hero-season-30.webp",
+      "bytes": 89602,
+      "sha256": "b81500d2a7010fa771c9e95e65c2c78949158c3399acb18a1708ce3940baa688"
+    },
+    {
+      "path": "images/hero-season-31.webp",
+      "bytes": 59408,
+      "sha256": "951c7c0dd4b880a98ba3da1ea0c6ab569f3104408ac94983358521b331e75a60"
+    },
+    {
+      "path": "images/hero-season-32.webp",
+      "bytes": 118608,
+      "sha256": "6f7bdeb7435ddc05cd32b4918eea38107823313ec2ded4b74fd1a17256b365c9"
+    },
+    {
+      "path": "images/hero-season-33.webp",
+      "bytes": 48270,
+      "sha256": "3bd4ba56048db14388e44a3a0805fde0179fa41fb6feb4d36d331e07db496b13"
+    },
+    {
+      "path": "images/hero-season-34.webp",
+      "bytes": 58238,
+      "sha256": "52c801af53d959be469aa6fc76b7ee48a43b4038451302b35f679834af62a7f1"
+    },
+    {
+      "path": "images/hero-season-35.webp",
+      "bytes": 53952,
+      "sha256": "8261cabcbc5fb5da74fe507627cfa1ad3ce061f434aa10208d05dc357c9dbbca"
+    },
+    {
+      "path": "images/hero-season-36.webp",
+      "bytes": 83574,
+      "sha256": "18a9abd1d165c0e0128e85d37f8cf2c5281e0d4b1761760214a5c6bce16d8f2f"
+    },
+    {
+      "path": "images/hero-season-37.webp",
+      "bytes": 82958,
+      "sha256": "70d3ffb0292bb9cd3520416002013660b57347cbfd5b122e11a03e76db9cea0b"
+    },
+    {
+      "path": "images/hero-season-38.webp",
+      "bytes": 71850,
+      "sha256": "7920fd7cfe4f074e838d3ef9e4930c44df6c5e0624bd20e32418e7e69b636876"
+    },
+    {
+      "path": "images/hero-season-39.webp",
+      "bytes": 91576,
+      "sha256": "ef4c3a891f42310b176c1f8f0d95d82273ba9a4f850d54189d2c360a539c3bd3"
+    },
+    {
+      "path": "images/hero-season-4.webp",
+      "bytes": 75596,
+      "sha256": "1263168a8cab331031fd2d88d4c45932a73c7a3bc4e4f23fd6678355d29f197f"
+    },
+    {
+      "path": "images/hero-season-40.webp",
+      "bytes": 206970,
+      "sha256": "f909b940e5802ee4f8a4138797a5f6e1261836ec2fbd58a3ded1551ae7dfca25"
+    },
+    {
+      "path": "images/hero-season-41.webp",
+      "bytes": 113078,
+      "sha256": "9f809416db5eaad0ee874bf05903fa12299b17db09c63e652634299ae802eceb"
+    },
+    {
+      "path": "images/hero-season-42.webp",
+      "bytes": 281136,
+      "sha256": "bf6a8e0020c59cfeb19d0a31278c66552206a9cf00efe5062b81eb9df832ba0d"
+    },
+    {
+      "path": "images/hero-season-43.webp",
+      "bytes": 263640,
+      "sha256": "d8b1335fc60f225280e18c65e33c9c69cce86c96c4f78d6baa8ba97c8f80f7ca"
+    },
+    {
+      "path": "images/hero-season-44.webp",
+      "bytes": 129978,
+      "sha256": "e7c11b82c2e0f1d22f401d980b914ca73ce08610eb0fed67c9fed6cdda041627"
+    },
+    {
+      "path": "images/hero-season-5.webp",
+      "bytes": 15492,
+      "sha256": "36ffce23f1e26bee2a6b3df068e6e570784cf2e316be9a9098d4af7ef0b58c12"
+    },
+    {
+      "path": "images/hero-season-6.webp",
+      "bytes": 147846,
+      "sha256": "434e284e76607178cc552da3284e2cb367908b20c8ec4e0097342895251638ec"
+    },
+    {
+      "path": "images/hero-season-7.webp",
+      "bytes": 120532,
+      "sha256": "a1952e93e9eeb595d92497027ed6800ed9b284803f789004fdcff59197533b86"
+    },
+    {
+      "path": "images/hero-season-8.webp",
+      "bytes": 177290,
+      "sha256": "c4531a6fa70e178a99e1aad854b8e3a13624b04b3071533175939fe5426304fc"
+    },
+    {
+      "path": "images/hero-season-9.webp",
+      "bytes": 57618,
+      "sha256": "9f256c97a58416945014e5d917bf47e4f8fef7878e48c4ceb29da6afa10f14d0"
+    },
+    {
+      "path": "images/ranking-wall.svg",
+      "bytes": 153297,
+      "sha256": "e991e51b926244fd8de1121770d47f12f1290c312fd935fc73b85d772041e8b2"
+    },
+    {
+      "path": "images/seasonal-block-clusters.svg",
+      "bytes": 56164,
+      "sha256": "2aad119dfc6f044b3298d56f9373f7592197e5a6fb1e4a0a10239c880de0a31a"
+    },
+    {
+      "path": "images/social/about.webp",
+      "bytes": 110468,
+      "sha256": "b457bcadeff63dc043517167622195c9a4195f89fc0696a1b46a2c15767d6d75"
+    },
+    {
+      "path": "images/social/players.webp",
+      "bytes": 60254,
+      "sha256": "1b5531b877893563673e4248f23ab3521bb2ffd58e08fa092f934971a8925901"
+    },
+    {
+      "path": "images/social/rankings.webp",
+      "bytes": 239556,
+      "sha256": "2d1a85d36259ef38bdd2b3b80e4d3b40b7b5230808f87bd0b2a56a404d35c419"
+    },
+    {
+      "path": "images/social/seasons.webp",
+      "bytes": 365236,
+      "sha256": "ce763011a80371b8390e5e56a96d9e3fa87d04a568fe25063a87f4f8d2ddf44e"
+    },
+    {
+      "path": "images/social/stats.webp",
+      "bytes": 158722,
+      "sha256": "4d3781116391df2760247d2467c019804b63d36410c3cda0f720627b25382782"
+    },
+    {
+      "path": "images/social/trivia.webp",
+      "bytes": 73406,
+      "sha256": "3b140c063a83fba97f247e1656351165607aa69256f2ab46874b14f06e93ef56"
+    },
+    {
+      "path": "images/uhc-battle.webp",
+      "bytes": 133478,
+      "sha256": "9f641e720504d16a180834e93f8fddd648cd213f85efd3ccfcdd8f0c15fb6802"
+    },
+    {
+      "path": "images/uhc-nether.webp",
+      "bytes": 166844,
+      "sha256": "06c8035c0fea4333169edf0e086b93459a6db1c8db9fc761af8b7466a7bbf9c0"
+    },
+    {
+      "path": "images/uhc-party.webp",
+      "bytes": 92582,
+      "sha256": "282c1c490eb905c5cd9d1dcabf02be1999177c9e61cac955f3333eab6c807e2c"
+    },
+    {
+      "path": "index.html",
+      "bytes": 55217,
+      "sha256": "913ff7633612f726d1d5755591b63e1ed370325e3ac8cdc1d27bc1240bf9d531"
+    },
+    {
+      "path": "ore-theme.css",
+      "bytes": 152215,
+      "sha256": "e181c8bf3c8cc49b861c21d579b6bbcdfbe1ef8da2ea99e05f7690ea60a34c77"
+    },
+    {
+      "path": "player-faces.css",
+      "bytes": 1682,
+      "sha256": "b5908e68c8aad5ffa6dfc1c332ca15a2999df472496f4e11326944f6266bbae3"
+    },
+    {
+      "path": "player-rankings-data.js",
+      "bytes": 617831,
+      "sha256": "fbd29784a94e47f756708d5623c1a9721f0365cf0c13ce9fa2b1c828cc75b9f5"
+    },
+    {
+      "path": "player-rankings.css",
+      "bytes": 11758,
+      "sha256": "7c0843ee3e79970ae655f5b656814c28244da95bbd40101def88c467bf16c494"
+    },
+    {
+      "path": "player-rankings.js",
+      "bytes": 28326,
+      "sha256": "8087765911cb91cc68b7549b4dddda706efe74da18a21ae60bf0b982dd543897"
+    },
+    {
+      "path": "players.css",
+      "bytes": 9460,
+      "sha256": "89ffb55ba5d44692511da1eb16e6080e1751721d13ce84252fbf53af4a524e62"
+    },
+    {
+      "path": "players.html",
+      "bytes": 55304,
+      "sha256": "f72b72a5c455480cbbe12ec50fff37aff948db09eb839f9ca60425ef8d9f32b5"
+    },
+    {
+      "path": "players.js",
+      "bytes": 51245,
+      "sha256": "2a3b331c5ad6a93b24a31b519a9e667715e312dab70d721f0e70e2d245190279"
+    },
+    {
+      "path": "profile-photos-data.js",
+      "bytes": 4168,
+      "sha256": "c619b928af6d6f2d14bb8ec615f7e0c842cb377e68695ba5dfa1c6a93eb59492"
+    },
+    {
+      "path": "profile-photos.js",
+      "bytes": 10296,
+      "sha256": "4ec2ec1f327319ebeefa6fdab18a8653405a6eedf0bda2a5f9717047825f09d9"
+    },
+    {
+      "path": "profiles.js",
+      "bytes": 427893,
+      "sha256": "b147b36098dc57fe38844f60c5114dce8b25f95e9c18ce6d15861427d0a7d314"
+    },
+    {
+      "path": "rankings-data.js",
+      "bytes": 58063,
+      "sha256": "8de513b87454d8ae75cd5763f561b5f62d5d6c25e11b52e5190c4f6224ff9c3c"
+    },
+    {
+      "path": "rankings.css",
+      "bytes": 9186,
+      "sha256": "bc848045adfc8f0ec8e2370a6a0b8adf6529bd45332aa5d8ee35b64d04861ad0"
+    },
+    {
+      "path": "rankings.html",
+      "bytes": 55220,
+      "sha256": "1a4831814181ec71f5ad020bcea72539bb8efbc156f999812ed2b20f6771080b"
+    },
+    {
+      "path": "rankings.js",
+      "bytes": 7096,
+      "sha256": "6389ac7fb7530fd537b61142924564c37c5cc67807d5a08149ccdffffe6c0651"
+    },
+    {
+      "path": "season-replay-data.js",
+      "bytes": 314609,
+      "sha256": "97b747d2fcad0661a1af86574153bd4a03a79e8c957e9ba92dcce593e7192175"
+    },
+    {
+      "path": "season-replay.js",
+      "bytes": 13324,
+      "sha256": "efd2acdec44dca9ba392ce8300b7f505a146b4866ac9d187ecb4a7d57b9f0fde"
+    },
+    {
+      "path": "stats-data.js",
+      "bytes": 56960,
+      "sha256": "10ff6bccb32fd21f5cbe70e4b8bf353da8378a673450e188cf377a58b7370ae9"
+    },
+    {
+      "path": "stats.css",
+      "bytes": 7367,
+      "sha256": "9582da5d993de02a815b041878078fe083673c378a5e32cb83de54bfae5f2171"
+    },
+    {
+      "path": "stats.html",
+      "bytes": 55235,
+      "sha256": "856f890cf0afafb6a4aaffe78028c621d28254d60f4b5cdbd88342c3c3768f7c"
+    },
+    {
+      "path": "stats.js",
+      "bytes": 41241,
+      "sha256": "92490628eb6e693ec121a3914057b89bfa594385ab99b2e221a7f564cd359275"
+    },
+    {
+      "path": "steve.webp",
+      "bytes": 156,
+      "sha256": "c3daf2ba37d1f654d4106827c47656bffda33768a42970229ebcde857754fb71"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 11860,
+      "sha256": "220538dc6623a432f390c8be92f9e9b09818c33345632039be928d5e8da8e929"
+    },
+    {
+      "path": "trivia-data.js",
+      "bytes": 43735,
+      "sha256": "b3b54a8f5663318de07c1a3fcdeb954038d198423249e9bc84989a50fa9b6682"
+    },
+    {
+      "path": "trivia.css",
+      "bytes": 30577,
+      "sha256": "77423b153e56fa2ff6a1844ebac9b25ea178b583d99cdc3f644cc96b46baf8ac"
+    },
+    {
+      "path": "trivia.html",
+      "bytes": 55208,
+      "sha256": "7e0714604b5eeff808c6182c78bc761684f9f7e971156d370ad5e60a1d7dc5e4"
+    },
+    {
+      "path": "trivia.js",
+      "bytes": 10621,
+      "sha256": "4d96a45b9ef6d976129961d3043edf9c7d18c2d1e6b7e7c82e80e2a0c23c4524"
+    }
+  ]
+}

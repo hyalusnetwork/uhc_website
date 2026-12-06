@@ -10,7 +10,7 @@ for(const photo of photos){
 }
 fs.writeFileSync('dist/profile-photos-data.js','window.UHC_PROFILE_PHOTOS = '+JSON.stringify(photos)+';');
 let html=fs.readFileSync('dist/index.html','utf8');
-const duplicate='data:image/webp;base64,'+fs.readFileSync('dist/images/hero-season-26.webp').toString('base64');
+const duplicate='data:image/webp;base64,'+fs.readFileSync('source-assets/retired/images/hero-season-26.webp').toString('base64');
 html=html.replace(/<img\b[^>]*>/g,img=>img.includes('src="'+duplicate+'"')||img.includes('src="images/hero-season-26.webp"')?'':img);
 if(!/src="profile-photos-data\.js(?:\?[^"\s]*)?"/.test(html))html=html.replace(/<script defer src="players\.js(?:\?[^"\s]*)?"><\/script>/,'<script defer src="profile-photos-data.js"></script><script defer src="players.js"></script>');
 fs.writeFileSync('dist/index.html',html);

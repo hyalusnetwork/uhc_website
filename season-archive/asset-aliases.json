@@ -1,0 +1,11 @@
+{
+  "faces/62.webp": "faces/19.webp",
+  "faces/76.webp": "faces/19.webp",
+  "faces/68.webp": "faces/22.webp",
+  "hardcore-full.webp": "icons/hardcore-heart-full.webp",
+  "icons/damage-red-heart.webp": "hardcore-heart.webp",
+  "icons/enchanted-apple.webp": "icons/apple.webp",
+  "icons/golden-apple.webp": "icons/apple.webp",
+  "icons/iron-chestplate.webp": "icons/armor.webp",
+  "icons/tier-diamond.webp": "icons/diamond.webp"
+}

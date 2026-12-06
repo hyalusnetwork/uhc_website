@@ -1,17 +1,18 @@
 (() => {
 const states=new Map(),replays=window.UHC_REPLAYS||{},reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let frame=0,last=0,lastPaint=0;
-const slowWindows=new Map();
+const slowWindows=new Map(),slowBoundaries=new Map();
 for(const [id,data] of Object.entries(replays)){
  const spans=data.events.filter(e=>e.fatal||e.combat).map(e=>[Math.max(0,e.t-(e.fatal?45:15)),Math.min(data.end,e.t+15)]).sort((a,b)=>a[0]-b[0]),merged=[];
  for(const span of spans){const prior=merged.at(-1);if(prior&&span[0]<=prior[1])prior[1]=Math.max(prior[1],span[1]);else merged.push([...span]);}
  slowWindows.set(Number(id),merged);
+ slowBoundaries.set(Number(id),merged.flat());
 }
 function speedAt(id,time){return (slowWindows.get(id)||[]).some(([start,end])=>time>=start&&time<end)?30:300;}
 function advance(id,time,seconds,speed){
  const end=replays[id].end;if(speed!=='variable')return Math.min(end,time+seconds*Number(speed));
  // Consume wall time at each boundary so fast playback cannot skip a slow window.
- while(seconds>1e-9&&time<end){const rate=speedAt(id,time),boundary=(slowWindows.get(id)||[]).flat().find(t=>t>time+1e-7)??end,next=Math.min(boundary,end),cost=(next-time)/rate;
+ while(seconds>1e-9&&time<end){const rate=speedAt(id,time),boundary=(slowBoundaries.get(id)||[]).find(t=>t>time+1e-7)??end,next=Math.min(boundary,end),cost=(next-time)/rate;
  if(seconds<cost){time+=seconds*rate;break;}time=next;seconds-=cost;
  }return Math.min(end,time);
 }
@@ -71,7 +72,7 @@ function paint(st,animate=true){
  row.classList.toggle('replay-dead',state.dead);
  row.querySelectorAll('.season-award-icon').forEach(icon=>{icon.hidden=icon.alt==='Ironman'?st.time<data.end:icon.alt==='First Damage'?st.time<(data.events.find(e=>e.name===p.name)?.t??Infinity):false;});
  row.querySelectorAll('.crown').forEach(c=>c.hidden=st.time<data.end);
- st.body.append(row);
+ if(changed)st.body.append(row);
  }
  if(changed&&animate&&!reduced.matches)for(const [name,row] of st.rows){const delta=before.get(name)-row.getBoundingClientRect().top;if(Math.abs(delta)>1)row.querySelectorAll(':scope > td > .replay-cell-content').forEach(cell=>cell.animate([{transform:'translateY('+delta+'px)'},{transform:'translateY(0)'}],{duration:250,easing:'ease-out'}));}
  card.querySelector('.time-box strong').textContent=duration(data.clock==='wall'?Math.round(st.time):Math.floor(st.time));card.querySelector('.time-box small').textContent='MATCH TIME';
