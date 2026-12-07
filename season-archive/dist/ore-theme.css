@@ -1273,6 +1273,8 @@ body:has(#stats-view:not([hidden])){
  .profile-primary .trophy-tile img{width:clamp(40px,13vw,68px);height:clamp(40px,13vw,68px)}
  .profile-primary .trophy-tile strong{font-size:12px;line-height:1.25;overflow-wrap:anywhere}
 }
+.season-history-table .season-survivor-hearts{max-width:100%;flex-wrap:wrap}
+.season-history-table .season-survivor-hearts img{width:14px;height:14px}
 .outcome-plot-scroll .outcome-plot{touch-action:pan-y;user-select:none;-webkit-user-select:none}
 @media(prefers-reduced-motion:reduce){.mole-bar-stripes{animation:none!important}}
 @media(max-width:600px){

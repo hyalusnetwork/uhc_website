@@ -150,3 +150,15 @@ firstTypeRoster.push({name:'MixedFirst',color:'Blue'},
 const firstTypePlayers=buildProfiles([{id:1,teamSize:2,players:firstTypeRoster}],[],[]).allPlayers;
 for(const [name,,description] of firstTypeCases)assert(firstTypePlayers.find(p=>p.name===name).trivia.some(t=>t.includes('whose first PVP kill was '+description+'.')));
 assert(!firstTypePlayers.find(p=>p.name==='MixedFirst').trivia.some(t=>t.includes('whose first PVP kill was')));
+// Teammate runs follow appearances, resolve aliases, and stop on solo games.
+assert(ace.trivia.includes('Teamed with Partner 5 times in a row (S1, S2, S3, S4, S5). This is the all-time record for consecutive games with the same teammate.'));
+const interruptedPartners=buildProfiles(rounds.map((season,i)=>({...season,teamSize:i===2?1:2})),bios,[]);
+assert(!interruptedPartners.allPlayers.find(p=>p.name==='Ace').trivia.some(t=>t.startsWith('Teamed with Partner')));
+const absentPartners=buildProfiles(rounds.filter((_,i)=>i!==2),bios,[]);
+assert(absentPartners.allPlayers.find(p=>p.name==='Partner').trivia.some(t=>t.startsWith('Teamed with Ace 4 times in a row (S1, S2, S4, S5).')));
+const shortPartners=buildProfiles(rounds.slice(0,2),bios,[]);
+assert(!shortPartners.allPlayers.some(p=>p.trivia.some(t=>t.startsWith('Teamed with '))));
+assert(ace.trivia.some(t=>t.includes('the only player to ever survive his first')));
+const adaPronouns=buildProfiles(rounds.map(s=>({...s,players:s.players.map(p=>p.name==='Partner'?{...p,name:'AdaTheLynn'}:p)})),bios,[]).allPlayers.find(p=>p.name==='AdaTheLynn');
+assert.deepEqual(adaPronouns.pronouns,{subject:'she',possessive:'her',object:'her'});
+console.log('Passed teammate streak threshold, solo interruptions, skipped appearances, aliases, survival wording, and AdaTheLynn pronouns.');

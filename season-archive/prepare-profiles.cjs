@@ -108,7 +108,7 @@ for(const season of majorMinerSeasons){
    let trophy=player.trophies.find(t=>t.key==='major-miner');
    if(!trophy){trophy={key:'major-miner',label:'Major Miner',icon:'diamond-pickaxe',count:0,events:[]};player.trophies.push(trophy);}
    trophy.count++;
-   trophy.events.push({season,detail:`Mined ${total} ore blocks—the most recorded in this season${winners.length>1?' (tied)':''}.`});
+   trophy.events.push({season,detail:`Mined ${total} ore blocks—the most in this season${winners.length>1?' (tied)':''}.`});
  }
 }
 // Confirmed connected PvP shots: {season, player, target, distance} in blocks.
@@ -132,6 +132,13 @@ for(const season of new Set(longShots.map(r=>r.season))){
   }))];
   trophy.events.push({season,detail:details.join(' ')});
  }
+}
+const arrowShots=longShots.filter(shot=>shot.projectile!=='Trident');
+const longestArrow=Math.max(0,...arrowShots.map(shot=>shot.distance));
+for(const name of new Set(arrowShots.filter(shot=>shot.distance===longestArrow).map(shot=>identity(shot.player)))){
+ const player=output.allPlayers.find(p=>p.name===name);
+ const seasons=[...new Set(arrowShots.filter(shot=>identity(shot.player)===name&&shot.distance===longestArrow).map(shot=>shot.season))].sort((a,b)=>a-b);
+ player.trivia.push(`Holds the record for longest hit with an arrow: ${Math.round(longestArrow)} blocks (${seasons.map(id=>'S'+id).join(', ')}).`);
 }
 for(const player of output.allPlayers)player.trophies.sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label));
 require('./profile-engine.cjs').refreshTrophyTrivia(output.allPlayers);
@@ -179,6 +186,24 @@ for(const p of output.allPlayers){
  if(game&&damageByPlayer.has(p.name))game.damage=damageByPlayer.get(p.name);
 }
 // Optional per-season, per-player totals by potion type (drunk or splashed upon).
+// Count distinct enemy recipients, including damage to absorption hearts.
+for(const season of window.UHC_DATA){
+ const counts=output.allPlayers.flatMap(player=>{
+  const game=player.history.find(h=>h.season===season.id);
+  if(!game?.damage?.breakdown?.dealt)return [];
+  const recipients=new Set(game.damage.breakdown.dealt.filter(entry=>{
+   const name=identity(entry.name);
+   if(name===player.name||entry.red+entry.yellow<=0)return false;
+   const target=output.allPlayers.find(p=>p.name===name)?.history.find(h=>h.season===season.id);
+   if(!target)return false;
+   const sameTeam=season.teamSize!==1&&(game.color&&game.color!=='Solo'?game.color===target.color:game.team!=='Not recorded'&&game.team===target.team);
+   return !sameTeam;
+  }).map(entry=>identity(entry.name)));
+  return [{player,count:recipients.size}];
+ });
+ const most=Math.max(0,...counts.map(record=>record.count));
+ for(const {player,count} of counts.filter(record=>record.count>=5))player.trivia.push(`Season ${season.id}: Dealt PVP damage to ${count} different players.${count===most?' The most in that season.':''}`);
+}
 const potionReports=fs.existsSync('potion-breakdowns.json')?read('potion-breakdowns.json'):{};
 for(const p of output.allPlayers)for(const game of p.history){
  const total=game.metrics?.[2];

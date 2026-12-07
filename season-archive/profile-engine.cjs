@@ -215,7 +215,7 @@ function buildProfiles(seasons,bios,specials){
     }
     const combos=p.history.map(h=>({season:h.season,labels:p.trophies.filter(t=>t.events.some(e=>e.season===h.season)&&['first-blood','team-wipe','ironman','crown','perfect-ironman','overpowered'].includes(t.key)).map(t=>t.label)})).filter(c=>c.labels.length>=3);
     combos.forEach(c=>p.trivia.push(`Season ${c.season}: ${c.labels.join(' + ')}.`));
-    p.pronouns=p.name==='Hopalot202'?{subject:'she',possessive:'her',object:'her'}:{subject:'he',possessive:'his',object:'him'};
+    p.pronouns=['Hopalot202','AdaTheLynn'].includes(p.name)?{subject:'she',possessive:'her',object:'her'}:{subject:'he',possessive:'his',object:'him'};
     const playerWording=text=>text.replace(/\bTheir\b/g,p.pronouns.possessive[0].toUpperCase()+p.pronouns.possessive.slice(1)).replace(/\btheir\b/g,p.pronouns.possessive).replace(/\bthey\b/g,p.pronouns.subject);
     p.trivia=p.trivia.map(playerWording);
     p.trophies.forEach(t=>t.events.forEach(event=>{event.detail=playerWording(event.detail)}));
@@ -242,7 +242,7 @@ function buildProfiles(seasons,bios,specials){
   for(const [player,length] of debutSurvivalLengths){
     if(length<2)continue;
     const count=[...debutSurvivalLengths.values()].filter(other=>other>=length).length;
-    const rarity=count===1?`the only player to survive ${player.pronouns.possessive} first ${length} games`:`one of ${count} players to survive their first ${length} games`;
+    const rarity=count===1?`the only player to ever survive ${player.pronouns.possessive} first ${length} games`:`one of ${count} players to ever survive their first ${length} games`;
     player.trivia=player.trivia.map(text=>text.startsWith(`Survived ${player.pronouns.possessive} first ${length} games (`)?text.slice(0,-1)+` (${rarity}).`:text);
   }
   for(const player of allPlayers.filter(p=>p.killStreak>=3)){
@@ -569,6 +569,32 @@ function buildProfiles(seasons,bios,specials){
   for(const name of new Set(quickestHolders.map(h=>h.name))){
     const events=quickestHolders.filter(h=>h.name===name),time=`${Math.floor(quickestFirstDeath/3600)}:${String(Math.floor(quickestFirstDeath%3600/60)).padStart(2,'0')}:${String(quickestFirstDeath%60).padStart(2,'0')}`;
     players.get(name).trivia.push(`${new Set(quickestHolders.map(h=>h.name)).size>1?'Tied for the quickest':'Had the quickest'} first death in game history: ${time} into the match (${events.map(h=>'Season '+h.season).join(', ')}).`);
+  }
+  // Consecutive appearances for the subject, including absences between seasons.
+  // Playing without a partner (including solo games) ends that partner's run.
+  const teammateRuns=[];
+  for(const player of allPlayers){
+    let active=new Map();
+    const runs=[];
+    for(const game of [...player.history].sort((a,b)=>a.season-b.season)){
+      const season=seasons.find(s=>s.id===game.season);
+      const member=season.players.find(r=>identity(r.name)===player.name);
+      const peers=season.teamSize===1?[]:season.players.filter(r=>identity(r.name)!==player.name&&teamKey(season,r)===teamKey(season,member));
+      const next=new Map();
+      for(const peer of peers){
+        const name=identity(peer.name),run=active.get(name)||{player,name,seasons:[]};
+        if(!active.has(name))runs.push(run);
+        run.seasons.push(game.season);next.set(name,run);
+      }
+      active=next;
+    }
+    const longest=Math.max(0,...runs.map(run=>run.seasons.length));
+    if(longest>=3)teammateRuns.push(...runs.filter(run=>run.seasons.length===longest));
+  }
+  const longestTeammateRun=Math.max(0,...teammateRuns.map(run=>run.seasons.length));
+  for(const run of teammateRuns){
+    const record=run.seasons.length===longestTeammateRun?' This is the all-time record for consecutive games with the same teammate.':'';
+    run.player.trivia.push(`Teamed with ${run.name} ${run.seasons.length} times in a row (${run.seasons.map(id=>'S'+id).join(', ')}).${record}`);
   }
   const repeatRosters=new Map(), teammateResults=new Map();
   for(const s of seasons){

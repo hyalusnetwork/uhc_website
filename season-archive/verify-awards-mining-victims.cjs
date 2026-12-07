@@ -30,3 +30,25 @@ for(const person of profiles.profiles){
  assert.deepEqual(actual,expected,'Most Frequent PVP Victim: '+person.name);
 }
 console.log('Passed complete S38/S39 ore counts, Major Miner leaders, and independently reconciled Most Frequent PVP Victim totals and ties for every profile.');
+for(const person of profiles.profiles){
+ for(const event of person.trophies.find(t=>t.key==='major-miner')?.events||[])assert(!event.detail.includes('recorded'));
+ for(const game of person.history){
+  const targets=new Set((game.damage?.breakdown?.dealt||[]).filter(e=>e.red+e.yellow>0&&identity(e.name)!==person.name).filter(e=>{
+   const season=window.UHC_DATA.find(s=>s.id===game.season),target=season.players.find(p=>identity(p.name)===identity(e.name));
+   if(!target)return false;
+   return season.teamSize===1||(game.color&&game.color!=='Solo'?game.color!==target.color:game.team==='Not recorded'||game.team!==(target.team||target.color||'Not recorded'));
+  }).map(e=>identity(e.name)));
+  const note=person.trivia.find(t=>t.startsWith('Season '+game.season+': Dealt PVP damage to '));
+  assert.equal(Boolean(note),targets.size>=5,'Distinct enemy damage threshold: '+person.name+' S'+game.season);
+  if(note)assert(note.includes('to '+targets.size+' different players.'));
+ }
+}
+const shots=JSON.parse(fs.readFileSync('references/long-shots.json','utf8')).filter(s=>s.projectile!=='Trident');
+const longest=Math.max(...shots.map(s=>s.distance));
+for(const person of profiles.profiles){
+ const notes=person.trivia.filter(t=>t.startsWith('Holds the record for longest hit with an arrow:'));
+ const leader=shots.some(s=>identity(s.player)===person.name&&s.distance===longest);
+ assert.equal(notes.length,leader?1:0,'Longest arrow record: '+person.name);
+ if(leader)assert(notes[0].includes(Math.round(longest)+' blocks'));
+}
+console.log('Passed mining descriptions, distinct enemy damage trivia, and the all-time arrow record.');
