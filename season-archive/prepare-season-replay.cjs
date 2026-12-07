@@ -24,6 +24,12 @@ for(const season of [38,39]){
   replay.end=Number((replay.end+offset).toFixed(6));
  }
  replay.startUtc=clock.startUtc;replay.startEvidence=clock.startEvidence;
+ for(const player of window.UHC_DATA.find(s=>s.id===season).players.filter(p=>p.type==='Disconnect'&&p.seconds!=null)){
+  replay.events=replay.events.filter(e=>e.name!==player.name||e.t<player.seconds);
+  replay.events.push({t:player.seconds,kind:'exit',name:player.name,after:0,absAfter:0,fatal:true,combat:false,source:'disconnect'});
+  replay.unknownExitNames=(replay.unknownExitNames||[]).filter(name=>name!==player.name);
+ }
+ replay.events.sort((a,b)=>a.t-b.t);
  for(const confirmation of confirmations.filter(c=>c.season===season&&c.timestampUtcFrom)){
   const from=(Date.parse(confirmation.timestampUtcFrom)-Date.parse(clock.startUtc))/1000,to=(Date.parse(confirmation.timestampUtcTo)-Date.parse(clock.startUtc))/1000;
   const matches=replay.events.filter(e=>e.kind==='damage'&&e.name===currentName(confirmation.player)&&e.source==='minecraft:'+confirmation.type&&e.t>=from-.001&&e.t<=to+.001);

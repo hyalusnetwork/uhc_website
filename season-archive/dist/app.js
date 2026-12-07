@@ -79,7 +79,8 @@ function seasonWinningSurvivor(s,p){
  return !!window.UHC_PROFILES?.winnerSources?.find(source=>source.season===s.id)?.teams.includes(key);
 }
 function seasonDisplayPlayers(s){
- return [...s.players.filter(p=>!seasonWinningSurvivor(s,p)),...s.players.filter(p=>seasonWinningSurvivor(s,p))];
+ const group=p=>seasonWinningSurvivor(s,p)?3:p.type||p.death?(p.seconds==null?1:0):2;
+ return [...s.players].sort((a,b)=>group(a)-group(b)||(group(a)===0?a.seconds-b.seconds:0));
 }
 function seasonLogRows(s){
  if(!s.teamJoins?.length&&!s.bossDeaths?.length)return seasonDisplayPlayers(s).map(p=>seasonPlayerRow(s,p)).join('');

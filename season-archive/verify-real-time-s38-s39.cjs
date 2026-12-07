@@ -25,5 +25,5 @@ assert.equal(deaths,19);
 const s38=window.UHC_DATA.find(s=>s.id===38),s39=window.UHC_DATA.find(s=>s.id===39);
 assert.equal(s38.bossDeaths[0].seconds,s38.seconds);
 assert.equal(s39.players.find(p=>p.name==='Uncomfy_').seconds,s39.seconds);
-assert.equal(s39.players.find(p=>p.name==='AdaTheLynn').seconds,null);
-console.log('Passed 19 real death timestamps, two durations, original game-time retention, Dragon event, last elimination, start coverage and unknown disconnect.');
+assert.equal(s39.players.find(p=>p.name==='AdaTheLynn').seconds,2779);
+console.log('Passed 19 real death timestamps, two durations, original game-time retention, Dragon event, last elimination, start coverage and confirmed disconnect.');

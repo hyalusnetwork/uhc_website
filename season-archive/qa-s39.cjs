@@ -14,6 +14,9 @@ eval(harness+`
    assert(!state.text.includes('Winner:'));assert(state.text.includes('1:47:45'));assert(state.width<=state.view+1);
    const order=await evaluate("[...document.querySelectorAll('#season-39 tbody tr .player-cell .player-name')].map(button=>button.textContent)");
    assert.deepEqual(order.slice(-3),['Nickitar','Misrok','THEEXV']);
+   assert.equal(order[0],'AdaTheLynn');
+   assert.equal(await evaluate("document.querySelector('#season-39 tbody tr .elapsed').textContent"),'0:46:19');
+   assert.equal(await evaluate("document.querySelector('#season-39 .faces>span').title"),'AdaTheLynn');
    assert.equal(state.broken,0);
    await evaluate("document.querySelector('#season-39').scrollIntoView({behavior:'instant',block:'start'})");await pause(250);
    const png=await send('Page.captureScreenshot',{format:'png'});

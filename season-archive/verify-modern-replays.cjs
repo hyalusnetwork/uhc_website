@@ -38,7 +38,7 @@ const hit=replays[38].events.find(e=>e.name==='ender-dragon');assert.equal(snaps
 const dragon=snapshot(38,replays[38].end).get('ender-dragon');assert(dragon.dead);assert.equal(dragon.health,0);
 assert(bossbar(replays[38].bosses[0],snapshot(38,0).get('ender-dragon')).includes('200 / 200 hearts'));
 assert(bossbar(replays[38].bosses[0],dragon).includes('was slain by Nickitar'));
-const ada=snapshot(39,replays[39].end).get('AdaTheLynn');assert(ada.dead&&ada.unknownTime);assert.equal(ada.time,null);
+const ada=snapshot(39,replays[39].end).get('AdaTheLynn');assert(ada.dead&&!ada.unknownTime);assert.equal(ada.time,2779);assert(!snapshot(39,2778.999).get('AdaTheLynn').dead);assert(snapshot(39,2779).get('AdaTheLynn').dead);
 // A refreshed apple survives the prior apple's expiry, then expires on its own.
 seasons.push({id:100,players:[{name:'A'}]});replays[100]={end:200,healing:'logged',events:[
  {t:0,kind:'absorption',name:'A',amount:4,token:'a'},
@@ -46,4 +46,4 @@ seasons.push({id:100,players:[{name:'A'}]});replays[100]={end:200,healing:'logge
  {t:120,kind:'absorption-expire',name:'A',token:'a'},
  {t:180,kind:'absorption-expire',name:'A',token:'b'}]};
 assert.equal(snapshot(100,121).get('A').abs,4);assert.equal(snapshot(100,180).get('A').abs,0);
-console.log('Passed S37 regression, modern wall clocks, 337 heals, absorption expiry/refresh, official cutoffs, unknown disconnect and 200-heart Dragon.');
+console.log('Passed S37 regression, modern wall clocks, 337 heals, absorption expiry/refresh, official cutoffs, confirmed disconnect and 200-heart Dragon.');

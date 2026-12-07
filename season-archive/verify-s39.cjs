@@ -9,7 +9,7 @@ assert.equal(season.players.filter(p=>p.type==='PVP').length,15);
 assert.equal(season.players.filter(p=>p.type==='PVE').length,2);
 assert.equal(season.players.filter(p=>p.type==='Disconnect').length,1);
 assert.equal(season.players.filter(p=>!p.type).length,3);
-const ada=season.players.find(p=>p.name==='AdaTheLynn');assert.equal(ada.type,'Disconnect');assert.equal(ada.seconds,null);
+const ada=season.players.find(p=>p.name==='AdaTheLynn');assert.equal(ada.type,'Disconnect');assert.equal(ada.seconds,2779);
 const wolf=season.players.find(p=>p.name==='wolf401ofCA');assert.equal(wolf.roamer,true);assert.equal(wolf.color,null);assert.equal(wolf.joinedAt,undefined);
 const last=season.players.find(p=>p.name==='Uncomfy_');assert.equal(last.result,'Nickitar');assert.equal(last.seconds,season.seconds);
 assert.equal(season.players.find(p=>p.name==='Arboly').achievement,'First Damage');

@@ -2229,7 +2229,7 @@
       "type": "Disconnect",
       "death": "disconnected",
       "result": null,
-      "seconds": null,
+      "seconds": 2779,
       "metrics": [
         3,
         0,
@@ -2286,7 +2286,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "exitTimeSource": "User-confirmed real elapsed time: 46:19"
     },
     "coleam": {
       "color": "Pink",
