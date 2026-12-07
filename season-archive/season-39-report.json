@@ -30,15 +30,15 @@
           "pve": 2.2825007349999997,
           "pvpEnvironment": 0.44000005,
           "friendlyDealt": 0.90719985,
-          "friendlyTaken": 0.0
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 2.65680122,
           "taken": 3.1375999749999997,
           "pve": 0.42240003,
           "pvpEnvironment": 0.4400000298023225,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
@@ -62,7 +62,7 @@
             {
               "name": "skarnerlover69",
               "red": 0.90719985,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -87,7 +87,7 @@
             },
             {
               "name": "ButterToastfish",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.0659001,
               "sources": [
                 "player_attack"
@@ -98,7 +98,7 @@
             {
               "name": "Skeleton",
               "red": 0.7000002849999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -106,7 +106,7 @@
             {
               "name": "Zombie",
               "red": 0.5625,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -114,7 +114,7 @@
             {
               "name": "Spider",
               "red": 0.52000045,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -122,14 +122,14 @@
             {
               "name": "Stalagmite",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "stalagmite"
               ]
             },
             {
               "name": "Lava",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.42240003,
               "sources": [
                 "lava"
@@ -150,7 +150,7 @@
             {
               "name": "skarnerlover69",
               "red": 0.90719985,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -158,7 +158,7 @@
           ],
           "friendlyTaken": []
         },
-        "regained": 4.0,
+        "regained": 4,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -194,33 +194,33 @@
       "damage": {
         "red": {
           "dealt": 2.024399765,
-          "taken": 10.0,
+          "taken": 10,
           "pve": 1.21000004,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 2.40937145,
-          "taken": 0.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Uncomfy_",
               "red": 2.024399765,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
             },
             {
               "name": "Misrok",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.34879995,
               "sources": [
                 "arrow"
@@ -228,7 +228,7 @@
             },
             {
               "name": "ButterToastfish",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.0605715,
               "sources": [
                 "arrow"
@@ -239,7 +239,7 @@
             {
               "name": "Misrok",
               "red": 7.086399549999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -248,7 +248,7 @@
             {
               "name": "Uncomfy_",
               "red": 1.8000002,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -256,7 +256,7 @@
             {
               "name": "THEEXV",
               "red": 1.11360025,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -265,8 +265,8 @@
           "pve": [
             {
               "name": "Falling",
-              "red": 1.0,
-              "yellow": 0.0,
+              "red": 1,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -274,7 +274,7 @@
             {
               "name": "Creeper",
               "red": 0.21000004,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_explosion"
               ]
@@ -319,26 +319,26 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 5.2004839,
           "pve": 8.799516635,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 1.3824,
-          "taken": 0.0,
-          "pve": 2.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 0,
+          "pve": 2,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Nickitar",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.3824,
               "sources": [
                 "arrow"
@@ -349,7 +349,7 @@
             {
               "name": "ButterToastfish",
               "red": 1.91503345,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -357,7 +357,7 @@
             {
               "name": "Misrok",
               "red": 1.6128001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -365,7 +365,7 @@
             {
               "name": "Nickitar",
               "red": 1.01745035,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -373,7 +373,7 @@
             {
               "name": "THEEXV",
               "red": 0.6552,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -383,7 +383,7 @@
             {
               "name": "Falling",
               "red": 8.08,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "fall"
               ]
@@ -391,7 +391,7 @@
             {
               "name": "World Border",
               "red": 0.719516635,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "outside_border"
               ]
@@ -436,26 +436,26 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 6.8825,
           "pve": 5.117499800000001,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 0.40320003,
-          "taken": 0.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Uncomfy_",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.40320003,
               "sources": [
                 "arrow"
@@ -466,7 +466,7 @@
             {
               "name": "Nickitar",
               "red": 3.936,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -474,7 +474,7 @@
             {
               "name": "THEEXV",
               "red": 2.9465,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -484,7 +484,7 @@
             {
               "name": "Skeleton",
               "red": 2.19000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -492,7 +492,7 @@
             {
               "name": "Zombie",
               "red": 1.9874997,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -500,7 +500,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -508,7 +508,7 @@
             {
               "name": "Spider",
               "red": 0.44000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -518,7 +518,7 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 2.0,
+        "regained": 2,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -556,17 +556,17 @@
           "dealt": 0.61921785,
           "taken": 7.3049993505,
           "pve": 6.695000199999999,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
           "friendlyTaken": 0.90719985
         },
         "yellow": {
           "dealt": 0.399827242,
-          "taken": 4.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 4,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
@@ -583,14 +583,14 @@
             {
               "name": "Nickitar",
               "red": 6.396199235,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "player_attack"
               ]
             },
             {
               "name": "ButterToastfish",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.2528,
               "sources": [
                 "arrow"
@@ -599,7 +599,7 @@
             {
               "name": "ButterDuckys",
               "red": 0.90719985,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -617,7 +617,7 @@
             {
               "name": "Drowning",
               "red": 2.88000015,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "drown"
               ]
@@ -625,7 +625,7 @@
             {
               "name": "Stalagmite",
               "red": 1.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "stalagmite"
               ]
@@ -633,7 +633,7 @@
             {
               "name": "Zombie",
               "red": 1.125,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -641,7 +641,7 @@
             {
               "name": "Skeleton",
               "red": 0.69000005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -649,7 +649,7 @@
             {
               "name": "Suffocation",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "in_wall"
               ]
@@ -661,7 +661,7 @@
             {
               "name": "ButterDuckys",
               "red": 0.90719985,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -714,7 +714,7 @@
           "dealt": 18.63459976,
           "taken": 11.499600067,
           "pve": 3.401649849,
-          "pvpEnvironment": 0.0,
+          "pvpEnvironment": 0,
           "friendlyDealt": 0.171200035,
           "friendlyTaken": 1.448
         },
@@ -723,7 +723,7 @@
             {
               "name": "Uncomfy_",
               "red": 13.25,
-              "yellow": 4.0,
+              "yellow": 4,
               "sources": [
                 "mob_attack",
                 "player_attack"
@@ -766,7 +766,7 @@
             {
               "name": "skarnerlover69",
               "red": 6.396199235,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "player_attack"
               ]
@@ -774,7 +774,7 @@
             {
               "name": "Dholepack",
               "red": 7.4461756,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -783,7 +783,7 @@
             {
               "name": "Lukeyvonswaggel",
               "red": 3.936,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -791,7 +791,7 @@
             {
               "name": "KingPipPap",
               "red": 0.4000001,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "arrow"
               ]
@@ -799,7 +799,7 @@
             {
               "name": "toastiertooth88",
               "red": 1.90133335,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -815,7 +815,7 @@
             {
               "name": "Caenum_",
               "red": 1.01745035,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -823,7 +823,7 @@
             {
               "name": "Arboly",
               "red": 0.82349933,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -833,7 +833,7 @@
             {
               "name": "Uncomfy_",
               "red": 11.29519985,
-              "yellow": 4.0,
+              "yellow": 4,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -867,7 +867,7 @@
             {
               "name": "Dholepack",
               "red": 1.6500005649999998,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack",
                 "player_attack"
@@ -876,14 +876,14 @@
             {
               "name": "coleam",
               "red": 1.5929999000000001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
             },
             {
               "name": "Caenum_",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.3824,
               "sources": [
                 "arrow"
@@ -899,7 +899,7 @@
             },
             {
               "name": "toastiertooth88",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.55200005,
               "sources": [
                 "mob_attack"
@@ -917,8 +917,8 @@
             },
             {
               "name": "Magic",
-              "red": 5.0,
-              "yellow": 0.0,
+              "red": 5,
+              "yellow": 0,
               "sources": [
                 "magic"
               ]
@@ -933,7 +933,7 @@
             },
             {
               "name": "Drowning",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.44,
               "sources": [
                 "drown"
@@ -941,7 +941,7 @@
             },
             {
               "name": "Lava",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.0368001,
               "sources": [
                 "lava"
@@ -950,14 +950,14 @@
             {
               "name": "Skeleton",
               "red": 0.748399735,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
             },
             {
               "name": "Spider",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.22000003,
               "sources": [
                 "mob_attack"
@@ -966,7 +966,7 @@
             {
               "name": "Drowned",
               "red": 0.202499865,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -976,7 +976,7 @@
             {
               "name": "Fire Damage",
               "red": 0.4000001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "on_fire"
               ]
@@ -1010,7 +1010,7 @@
         "Leaping": 1,
         "Swiftness": 1
       },
-      "finalHearts": 1.0,
+      "finalHearts": 1,
       "otherOres": {
         "coal": 26,
         "copper": 0,
@@ -1042,17 +1042,17 @@
           "dealt": 13.344362399999998,
           "taken": 8.05074407,
           "pve": 11.062500061441797,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
           "friendlyTaken": 1.81028555
         },
         "yellow": {
           "dealt": 5.558700099999999,
           "taken": 1.99999997,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
@@ -1067,7 +1067,7 @@
             {
               "name": "OyGod",
               "red": 1.62532865,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -1076,14 +1076,14 @@
             {
               "name": "Caenum_",
               "red": 1.91503345,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
             },
             {
               "name": "skarnerlover69",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.2528,
               "sources": [
                 "arrow"
@@ -1091,7 +1091,7 @@
             },
             {
               "name": "ButterDuckys",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.0659001,
               "sources": [
                 "player_attack"
@@ -1111,7 +1111,7 @@
             {
               "name": "coleam",
               "red": 2.2826667,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1119,7 +1119,7 @@
             {
               "name": "Happy_Guy555",
               "red": 2.112,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1127,14 +1127,14 @@
             {
               "name": "Misrok",
               "red": 1.81028555,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
             },
             {
               "name": "Pontoonman31",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.0605715,
               "sources": [
                 "arrow"
@@ -1145,7 +1145,7 @@
             {
               "name": "World Border",
               "red": 10.0000000614418,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "outside_border"
               ]
@@ -1153,7 +1153,7 @@
             {
               "name": "Skeleton",
               "red": 0.5625,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1161,7 +1161,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1173,7 +1173,7 @@
             {
               "name": "Misrok",
               "red": 1.81028555,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1221,23 +1221,23 @@
           "taken": 9.941000595,
           "pve": 2.7389993500000003,
           "pvpEnvironment": 1.3200001499999998,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 0.61237145,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "KingPipPap",
               "red": 6.64999989,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -1246,7 +1246,7 @@
             {
               "name": "toastiertooth88",
               "red": 2.7109337,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "spear"
               ]
@@ -1254,7 +1254,7 @@
             {
               "name": "Happy_Guy555",
               "red": 2.34745895,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -1262,7 +1262,7 @@
             {
               "name": "OyGod",
               "red": 1.73600005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "spear"
               ]
@@ -1270,7 +1270,7 @@
             {
               "name": "coleam",
               "red": 0.76159955,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "spear"
               ]
@@ -1280,7 +1280,7 @@
             {
               "name": "OyGod",
               "red": 5.341672969999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack",
                 "player_attack"
@@ -1289,7 +1289,7 @@
             {
               "name": "coleam",
               "red": 2.13949015,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -1297,14 +1297,14 @@
             {
               "name": "Happy_Guy555",
               "red": 1.98217205,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
             },
             {
               "name": "KingPipPap",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.61237145,
               "sources": [
                 "player_attack"
@@ -1313,7 +1313,7 @@
             {
               "name": "toastiertooth88",
               "red": 0.477665425,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -1323,7 +1323,7 @@
             {
               "name": "Falling",
               "red": 2.1999998,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1331,7 +1331,7 @@
             {
               "name": "Zombie",
               "red": 0.53899955,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1341,7 +1341,7 @@
             {
               "name": "Fire Damage",
               "red": 1.3200001499999998,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "on_fire"
               ]
@@ -1350,7 +1350,7 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 4.0,
+        "regained": 4,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -1388,7 +1388,7 @@
           "dealt": 39.75874145000001,
           "taken": 4.046162655000001,
           "pve": 11.491251109999999,
-          "pvpEnvironment": 0.0,
+          "pvpEnvironment": 0,
           "friendlyDealt": 3.0982856500000002,
           "friendlyTaken": 0.99160005
         },
@@ -1396,7 +1396,7 @@
           "dealt": 8.382099915000001,
           "taken": 5.439999995,
           "pve": 1.520000115,
-          "pvpEnvironment": 0.0,
+          "pvpEnvironment": 0,
           "friendlyDealt": 1.448,
           "friendlyTaken": 0.171200035
         },
@@ -1405,7 +1405,7 @@
             {
               "name": "OyGod",
               "red": 9.701870549999999,
-              "yellow": 4.0,
+              "yellow": 4,
               "sources": [
                 "arrow",
                 "mob_attack",
@@ -1415,7 +1415,7 @@
             {
               "name": "toastiertooth88",
               "red": 6.62346655,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "arrow"
               ]
@@ -1423,7 +1423,7 @@
             {
               "name": "wolf401ofCA",
               "red": 8.08,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1431,7 +1431,7 @@
             {
               "name": "Pontoonman31",
               "red": 7.086399549999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -1456,7 +1456,7 @@
             {
               "name": "ButterToastfish",
               "red": 1.81028555,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1464,7 +1464,7 @@
             {
               "name": "Caenum_",
               "red": 1.6128001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1472,7 +1472,7 @@
             {
               "name": "Happy_Guy555",
               "red": 1.49361885,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1491,7 +1491,7 @@
             },
             {
               "name": "Happy_Guy555",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.92,
               "sources": [
                 "arrow"
@@ -1499,7 +1499,7 @@
             },
             {
               "name": "Pontoonman31",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.34879995,
               "sources": [
                 "arrow"
@@ -1518,7 +1518,7 @@
             {
               "name": "Drowning",
               "red": 7.680000399999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "drown"
               ]
@@ -1534,7 +1534,7 @@
             {
               "name": "Skeleton",
               "red": 0.9075002649999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1542,7 +1542,7 @@
             {
               "name": "Zombie",
               "red": 0.84375,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1550,7 +1550,7 @@
             {
               "name": "Spider",
               "red": 0.660000795,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1569,7 +1569,7 @@
             {
               "name": "ButterToastfish",
               "red": 1.81028555,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1622,24 +1622,24 @@
           "dealt": 7.0025854554999984,
           "taken": 0.40320015,
           "pve": 4.56791685,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 0.7472,
-          "taken": 0.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Lukeyvonswaggel",
               "red": 2.9465,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1647,7 +1647,7 @@
             {
               "name": "toastiertooth88",
               "red": 1.18808494,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1655,7 +1655,7 @@
             {
               "name": "Pontoonman31",
               "red": 1.11360025,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1663,7 +1663,7 @@
             {
               "name": "OyGod",
               "red": 1.0976,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1679,7 +1679,7 @@
             {
               "name": "Caenum_",
               "red": 0.6552,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1689,7 +1689,7 @@
             {
               "name": "toastiertooth88",
               "red": 0.40320015,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1699,15 +1699,15 @@
             {
               "name": "Falling",
               "red": 2.940000525,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
             },
             {
               "name": "Drowning",
-              "red": 1.0,
-              "yellow": 0.0,
+              "red": 1,
+              "yellow": 0,
               "sources": [
                 "drown"
               ]
@@ -1715,7 +1715,7 @@
             {
               "name": "Zombie",
               "red": 0.627916325,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1725,7 +1725,7 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 4.0,
+        "regained": 4,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -1758,20 +1758,20 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 8.08,
           "pve": 1.9200001,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
-          "taken": 0.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [],
@@ -1779,7 +1779,7 @@
             {
               "name": "Misrok",
               "red": 8.08,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1789,7 +1789,7 @@
             {
               "name": "Falling",
               "red": 1.9200001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1837,24 +1837,24 @@
           "dealt": 8.396235575,
           "taken": 14.160799250000002,
           "pve": 3.839200965,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 2.00000001,
-          "taken": 6.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 6,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Enzo_",
               "red": 5.341672969999999,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack",
                 "player_attack"
@@ -1875,7 +1875,7 @@
             {
               "name": "Misrok",
               "red": 9.701870549999999,
-              "yellow": 4.0,
+              "yellow": 4,
               "sources": [
                 "arrow",
                 "mob_attack",
@@ -1885,7 +1885,7 @@
             {
               "name": "ButterToastfish",
               "red": 1.62532865,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -1894,7 +1894,7 @@
             {
               "name": "Enzo_",
               "red": 1.73600005,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "spear"
               ]
@@ -1902,7 +1902,7 @@
             {
               "name": "THEEXV",
               "red": 1.0976,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -1912,7 +1912,7 @@
             {
               "name": "Lava",
               "red": 1.9200001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "lava"
               ]
@@ -1920,7 +1920,7 @@
             {
               "name": "Zombie",
               "red": 1.2960004500000002,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -1928,7 +1928,7 @@
             {
               "name": "Falling",
               "red": 0.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -1936,7 +1936,7 @@
             {
               "name": "Creeper",
               "red": 0.123200415,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_explosion"
               ]
@@ -1984,23 +1984,23 @@
           "dealt": 0.880865575,
           "taken": 12.42381854,
           "pve": 14.576181400000001,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 0.55200005,
-          "taken": 2.0,
+          "taken": 2,
           "pve": 2.44000005,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Nickitar",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.55200005,
               "sources": [
                 "mob_attack"
@@ -2009,7 +2009,7 @@
             {
               "name": "Enzo_",
               "red": 0.477665425,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -2017,7 +2017,7 @@
             {
               "name": "THEEXV",
               "red": 0.40320015,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2027,7 +2027,7 @@
             {
               "name": "Misrok",
               "red": 6.62346655,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "arrow"
               ]
@@ -2035,7 +2035,7 @@
             {
               "name": "Enzo_",
               "red": 2.7109337,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "spear"
               ]
@@ -2043,7 +2043,7 @@
             {
               "name": "Nickitar",
               "red": 1.90133335,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2051,7 +2051,7 @@
             {
               "name": "THEEXV",
               "red": 1.18808494,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2061,7 +2061,7 @@
             {
               "name": "Creeper",
               "red": 8.0461814,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "player_explosion"
               ]
@@ -2069,7 +2069,7 @@
             {
               "name": "Falling",
               "red": 3.83999995,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -2077,7 +2077,7 @@
             {
               "name": "Zombie",
               "red": 2.25,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2095,7 +2095,7 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 17.0,
+        "regained": 17,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -2130,20 +2130,20 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 11.2107504965,
           "pve": 4.869249835000001,
           "pvpEnvironment": 0.9200001,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 3.3064,
           "pve": 1.15360012,
           "pvpEnvironment": 0.46000005,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [],
@@ -2161,7 +2161,7 @@
           "pve": [
             {
               "name": "Falling",
-              "red": 3.0,
+              "red": 3,
               "yellow": 0.9200001,
               "sources": [
                 "fall"
@@ -2170,7 +2170,7 @@
             {
               "name": "Skeleton",
               "red": 1.37999965,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2186,7 +2186,7 @@
             {
               "name": "Zombie",
               "red": 0.28125,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2240,20 +2240,20 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
-          "taken": 0.0,
-          "pve": 1.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "dealt": 0,
+          "taken": 0,
+          "pve": 1,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
-          "taken": 0.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "dealt": 0,
+          "taken": 0,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [],
@@ -2261,8 +2261,8 @@
           "pve": [
             {
               "name": "Falling",
-              "red": 1.0,
-              "yellow": 0.0,
+              "red": 1,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -2307,25 +2307,25 @@
         "red": {
           "dealt": 6.015156750000001,
           "taken": 11.36208805,
-          "pve": 3.7059999500000007,
-          "pvpEnvironment": 0.9319118000000001,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pve": 0.2897997000000001,
+          "pvpEnvironment": 4.348112050000001,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 4.479399765,
-          "pve": 1.1806002000000002,
-          "pvpEnvironment": 0.340000035,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pve": 0.6800000000000002,
+          "pvpEnvironment": 0.840600235,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "ButterToastfish",
               "red": 2.2826667,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2333,7 +2333,7 @@
             {
               "name": "Enzo_",
               "red": 2.13949015,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -2341,7 +2341,7 @@
             {
               "name": "Nickitar",
               "red": 1.5929999000000001,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -2359,7 +2359,7 @@
             {
               "name": "Enzo_",
               "red": 0.76159955,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "spear"
               ]
@@ -2367,16 +2367,8 @@
           ],
           "pve": [
             {
-              "name": "Lava",
-              "red": 3.4162002500000006,
-              "yellow": 0.5006002,
-              "sources": [
-                "lava"
-              ]
-            },
-            {
               "name": "Falling",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.68,
               "sources": [
                 "fall"
@@ -2385,7 +2377,7 @@
             {
               "name": "Skeleton",
               "red": 0.2897997,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2394,18 +2386,11 @@
           "pvpEnvironment": [
             {
               "name": "Fire Damage",
-              "red": 0.6799998,
-              "yellow": 0.340000035,
+              "red": 4.348112050000001,
+              "yellow": 0.840600235,
               "sources": [
+                "lava",
                 "on_fire"
-              ]
-            },
-            {
-              "name": "Lava",
-              "red": 0.251912,
-              "yellow": 0.0,
-              "sources": [
-                "lava"
               ]
             }
           ],
@@ -2450,24 +2435,24 @@
           "dealt": 13.095200049999999,
           "taken": 15.274399765,
           "pve": 8.262335799999999,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 4.0,
+          "dealt": 4,
           "taken": 4.40320003,
           "pve": 0.420000075,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Nickitar",
               "red": 11.29519985,
-              "yellow": 4.0,
+              "yellow": 4,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -2476,7 +2461,7 @@
             {
               "name": "Pontoonman31",
               "red": 1.8000002,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2486,7 +2471,7 @@
             {
               "name": "Nickitar",
               "red": 13.25,
-              "yellow": 4.0,
+              "yellow": 4,
               "sources": [
                 "mob_attack",
                 "player_attack"
@@ -2495,14 +2480,14 @@
             {
               "name": "Pontoonman31",
               "red": 2.024399765,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
             },
             {
               "name": "Lukeyvonswaggel",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.40320003,
               "sources": [
                 "arrow"
@@ -2521,7 +2506,7 @@
             {
               "name": "Zombie",
               "red": 1.46071435,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2529,7 +2514,7 @@
             {
               "name": "Skeleton",
               "red": 1.15857125,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2537,7 +2522,7 @@
             {
               "name": "Enderman",
               "red": 0.4630499,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2582,20 +2567,20 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 10.62749963,
           "pve": 3.3725004199999997,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 1.24,
           "pve": 1.7599999999999998,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [],
@@ -2611,7 +2596,7 @@
             {
               "name": "Nickitar",
               "red": 0.82349933,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2620,7 +2605,7 @@
           "pve": [
             {
               "name": "Falling",
-              "red": 2.0,
+              "red": 2,
               "yellow": 1.26,
               "sources": [
                 "fall"
@@ -2637,7 +2622,7 @@
             {
               "name": "Zombie",
               "red": 0.5625,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2645,7 +2630,7 @@
             {
               "name": "Silverfish",
               "red": 0.31000042,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2692,18 +2677,18 @@
         "red": {
           "dealt": 9.595310645000001,
           "taken": 12.00000005,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 3.920000025,
           "taken": 1.54,
           "pve": 0.46000005,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
@@ -2719,7 +2704,7 @@
             {
               "name": "ButterToastfish",
               "red": 2.112,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2727,14 +2712,14 @@
             {
               "name": "Enzo_",
               "red": 1.98217205,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
             },
             {
               "name": "Misrok",
-              "red": 0.0,
+              "red": 0,
               "yellow": 1.92,
               "sources": [
                 "arrow"
@@ -2754,7 +2739,7 @@
             {
               "name": "Enzo_",
               "red": 2.34745895,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "player_attack"
               ]
@@ -2762,7 +2747,7 @@
             {
               "name": "Misrok",
               "red": 1.49361885,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2771,7 +2756,7 @@
           "pve": [
             {
               "name": "Falling",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.46000005,
               "sources": [
                 "fall"
@@ -2782,7 +2767,7 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 2.0,
+        "regained": 2,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -2820,24 +2805,24 @@
           "dealt": 1.6500005649999998,
           "taken": 7.4461756,
           "pve": 10.55382454,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
-          "dealt": 0.0,
-          "taken": 0.0,
+          "dealt": 0,
+          "taken": 0,
           "pve": 0.5,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Nickitar",
               "red": 1.6500005649999998,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack",
                 "player_attack"
@@ -2848,7 +2833,7 @@
             {
               "name": "Nickitar",
               "red": 7.4461756,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -2859,7 +2844,7 @@
             {
               "name": "Iron Golem",
               "red": 7.4026245,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2875,7 +2860,7 @@
             {
               "name": "Spider",
               "red": 0.6912,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2920,26 +2905,26 @@
       ],
       "damage": {
         "red": {
-          "dealt": 0.0,
+          "dealt": 0,
           "taken": 7.04999999,
           "pve": 4.95,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "yellow": {
           "dealt": 0.61237145,
-          "taken": 2.0,
-          "pve": 0.0,
-          "pvpEnvironment": 0.0,
-          "friendlyDealt": 0.0,
-          "friendlyTaken": 0.0
+          "taken": 2,
+          "pve": 0,
+          "pvpEnvironment": 0,
+          "friendlyDealt": 0,
+          "friendlyTaken": 0
         },
         "breakdown": {
           "dealt": [
             {
               "name": "Enzo_",
-              "red": 0.0,
+              "red": 0,
               "yellow": 0.61237145,
               "sources": [
                 "player_attack"
@@ -2950,7 +2935,7 @@
             {
               "name": "Enzo_",
               "red": 6.64999989,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow",
                 "player_attack"
@@ -2959,7 +2944,7 @@
             {
               "name": "Nickitar",
               "red": 0.4000001,
-              "yellow": 2.0,
+              "yellow": 2,
               "sources": [
                 "arrow"
               ]
@@ -2969,7 +2954,7 @@
             {
               "name": "Falling",
               "red": 2.2,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "fall"
               ]
@@ -2977,7 +2962,7 @@
             {
               "name": "Skeleton",
               "red": 1.5,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "arrow"
               ]
@@ -2985,7 +2970,7 @@
             {
               "name": "Zombie",
               "red": 1.25,
-              "yellow": 0.0,
+              "yellow": 0,
               "sources": [
                 "mob_attack"
               ]
@@ -2995,7 +2980,7 @@
           "friendlyDealt": [],
           "friendlyTaken": []
         },
-        "regained": 2.0,
+        "regained": 2,
         "regainedLowerBound": false
       },
       "potions": {},
@@ -3058,5 +3043,8 @@
     },
     "basis": "real elapsed time",
     "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start uses the automatic damage-recording session opened immediately after gamestart; verified against the supplied console logs. Recipe grants occur earlier during player spreading and are not match-start markers."
-  }
+  },
+  "damageCorrectionsApplied": [
+    "s39-coleam-lava-combat"
+  ]
 }

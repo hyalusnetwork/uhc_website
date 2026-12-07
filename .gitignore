@@ -1,8 +1,13 @@
 # Local browser profiles used by website QA (caches, history, session data)
 /season-archive/.*browser*/
+/season-archive/.*-qa/
 
 # Development screenshots; production images in dist/ stay tracked
 /season-archive/*.png
+
+# Local reference material; never include in GitHub or published source
+/Reference Content/
+/season-archive/.wiki-sidebar-reference.html
 
 # Manual data backups; keep the current source workbooks and JSON
 /*.before-*.xlsx

@@ -25,7 +25,7 @@ const statPlayer=name=>`${playerFace(name)}${profileByName(name)?`<a href="${pro
 const statCell=(value,kind)=>kind==='players'?(value.length?value.map(statPlayer).map(v=>`<span class="stat-person">${v}</span>`).join(' '):'Not recorded'):kind==='player'?`<span class="stat-person">${statPlayer(value)}</span>`:kind==='entity'?`<span class="stat-person">${pveIcon(value)}${escape(value)}</span>`:kind==='season'?`<a href="#season-${value}">S${value}</a>`:escape(value);
 function statsTableRows(){const table=statsData.tables.find(t=>t.id===statsTab);const query=$('stats-search').value.trim().toLowerCase();let rows=table.rows.filter(row=>row.flat().some(v=>String(v).toLowerCase().includes(query)));if(statsSort.column!=null){const c=statsSort.column;rows=[...rows].sort((a,b)=>statsSort.direction*(typeof a[c]==='number'?a[c]-b[c]:String(a[c]).localeCompare(String(b[c]),undefined,{numeric:true})));}return {table,rows};}
 function pveIcon(name){
- const key={TNT:'tnt',Warden:'warden','Fire Damage':'blaze-powder','Ender Pearl':'ender-pearl',Freezing:'ice-ball',Stalagmite:'pointed-dripstone','Zombie Villager':'zombie-villager-spawn-egg'}[name];
+ const key={TNT:'tnt',Warden:'warden','Fire Damage':'blaze-powder','Ender Pearl':'ender-pearl',Freezing:'ice-ball',Stalagmite:'pointed-dripstone','Zombie Villager':'zombie-villager-spawn-egg','Ender Dragon':'dragon-head',Magic:'potion','Sweet Berry Bush':'sweet-berries'}[name];
  return key?`<img class="face" src="${window.UHC_ICONS[key]}" alt="">`:window.UHC_FACES[name]?playerFace(name,false):'<span class="pve-cause-placeholder" aria-hidden="true">'+escape(name.slice(0,1))+'</span>';
 }
 function statsViewSwitch(before,after,label,checked,attribute){
@@ -53,7 +53,48 @@ function pveKillBars(table,rows){
  const bars=ranked.map(([name,count])=>`<div class="pve-bar-row" style="--cause:${palette[name]||'#a6b4c5'}" ${chartTip(name+'\n'+count+' kills · '+(100*count/total).toFixed(1)+'% of all recorded PVE deaths')}><div class="pve-cause">${icon(name)}<span>${escape(name)}</span></div><div class="pve-bar-track" aria-hidden="true"><span style="width:${100*count/max}%"></span></div><strong class="pve-bar-count">${count}</strong></div>`).join('');
  return `<div class="pve-ledger">${pveLedgerMeta(table,rows,'MOBS &amp; CAUSES')}${bars?'<div class="pve-bars" role="group" aria-label="PVE kills by cause, highest first">'+bars+'</div>':''}${singles.length?`<section class="pve-single-section"><div class="pve-single-heading"><h3>One recorded kill each</h3><span>${singles.length} causes</span></div><div class="pve-single-grid">${singles.map(([name])=>`<div class="pve-single">${icon(name)}<span>${escape(name)}</span></div>`).join('')}</div></section>`:''}<p class="pve-ledger-caption">${rows.length===table.rows.length?'All recorded causes':'Matching causes'} · Bar lengths share the same scale; equal totals have equal lengths.</p></div>`;
 }
+let activeMobDamageSource=null;
+function mobDamagePeople(table,cause){
+ const row=table.rows.find(r=>r[0]===cause),people=table.breakdown[cause]||[];
+ return `<div class="mob-source-heading"><div class="mob-source-name">${pveIcon(cause)}<h3 id="mob-source-breakdown-heading">${escape(cause)}</h3></div><span>${people.length} players · ${(row?.[1]||0).toFixed(2)} hearts</span></div><div class="pve-single-grid mob-damage-players">${people.map(([name,value])=>`<div class="pve-single">${statPlayer(name)} <strong>${value.toFixed(2)} hearts${table.absorptionBreakdown?.[cause]?.[name]?' · '+table.absorptionBreakdown[cause][name].toFixed(2)+' absorption':''}</strong></div>`).join('')}</div>`;
+}
+function verticalMobDamage(table,rows){
+ if(!rows.length)return '<p class="stats-note">No records match your search.</p>';
+ if(!rows.some(r=>r[0]===activeMobDamageSource))activeMobDamageSource=rows[0][0];
+ const max=Math.max(1,...table.rows.map(r=>r[1])),magnitude=10**Math.floor(Math.log10(max/4));
+ const step=[1,2,5,10].map(n=>n*magnitude).find(n=>n>=max/4),ceiling=Math.ceil(max/step)*step;
+ const ticks=Array.from({length:Math.round(ceiling/step)+1},(_,i)=>i*step);
+ const total=table.rows.reduce((sum,r)=>sum+r[1],0);
+ return `<div class="pve-ledger mob-damage-ledger mob-damage-vertical"><div class="pve-ledger-meta"><span>REGULAR HEARTS LOST</span><span>${total.toFixed(2)} HEARTS LOST</span></div><div class="mob-vertical-chart" style="--mob-tick-interval:${100/(ticks.length-1)}%"><div class="mob-source-y-axis" aria-hidden="true">${ticks.map(n=>`<span style="bottom:${100*n/ceiling}%">${Number(n.toFixed(2))}</span>`).join('')}</div><div class="mob-source-scroll"><div class="mob-source-columns" style="--mob-columns:${rows.length}" role="group" aria-label="Regular hearts lost by damage source; choose a bar for its player breakdown">${rows.map(([cause,hearts])=>`<button type="button" class="mob-source-bar" data-mob-source="${escape(cause)}" aria-label="${escape(cause)}, ${hearts.toFixed(2)} hearts lost" aria-pressed="${cause===activeMobDamageSource}" aria-controls="mob-source-breakdown" style="--mob-bar-fraction:${hearts/ceiling}"><span class="mob-source-plot"><span class="mob-source-value">${hearts.toFixed(2)}</span><span class="mob-source-fill" aria-hidden="true"></span></span><span class="mob-source-icon">${pveIcon(cause)}</span></button>`).join('')}</div></div></div><section class="mob-source-breakdown" id="mob-source-breakdown" aria-labelledby="mob-source-breakdown-heading" aria-live="polite">${mobDamagePeople(table,activeMobDamageSource)}</section></div>`;
+}
+function showMobDamageSource(button){
+ const chart=button.closest('.mob-damage-vertical');
+ if(!chart||activeMobDamageSource===button.dataset.mobSource)return;
+ const table=statsData.tables.find(t=>t.id==='mob-damage');
+ activeMobDamageSource=button.dataset.mobSource;
+ chart.querySelectorAll('[data-mob-source]').forEach(bar=>bar.setAttribute('aria-pressed',String(bar===button)));
+ chart.querySelector('.mob-source-breakdown').innerHTML=mobDamagePeople(table,activeMobDamageSource);
+}
+function initializeMobDamageBars(){
+ const bar=target=>target?.closest?.('[data-mob-source]');
+ for(const type of ['pointerover','focusin','click'])document.addEventListener(type,event=>{const target=bar(event.target);if(target)showMobDamageSource(target);});
+ let dragging=null;
+ document.addEventListener('pointerdown',event=>{const target=bar(event.target);if(target){dragging=event.pointerId;showMobDamageSource(target);}});
+ document.addEventListener('pointermove',event=>{
+  if(dragging!==event.pointerId)return;
+  const target=bar(document.elementFromPoint(event.clientX,event.clientY));if(target)showMobDamageSource(target);
+ });
+ for(const type of ['pointerup','pointercancel'])document.addEventListener(type,()=>{dragging=null;});
+ document.addEventListener('keydown',event=>{
+  const target=bar(event.target);if(!target||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+  const bars=Array.from(target.closest('.mob-source-columns').querySelectorAll('[data-mob-source]'));
+  const index=event.key==='Home'?0:event.key==='End'?bars.length-1:Math.max(0,Math.min(bars.length-1,bars.indexOf(target)+(event.key==='ArrowRight'?1:-1)));
+  event.preventDefault();bars[index].focus();showMobDamageSource(bars[index]);
+ });
+}
+
 function mobDamageBars(table,rows){
+ if(table.id==='mob-damage')return verticalMobDamage(table,rows);
  if(!rows.length)return '<p class="stats-note">No records match your search.</p>';
  const max=Math.max(...table.rows.map(r=>r[1]));
  const total=table.rows.reduce((sum,r)=>sum+r[1],0);
@@ -207,9 +248,10 @@ function teamSizeGraph(g){
  }).join('');
  return `<div class="outcome-visual distribution-visual"><div class="team-size-layout"><svg class="team-size-donut" viewBox="0 0 360 360" role="group" aria-label="${isDay?'Days of the week':isVersion?'Game versions':'Configured team sizes'} across ${total} seasons">${arcs}<text class="team-size-total" x="180" y="180" text-anchor="middle">${total}</text><text class="team-size-center-label" x="180" y="204" text-anchor="middle">SEASONS</text></svg><div class="distribution-season-panel"><div class="distribution-legend" aria-label="Category colors">${g.data.map((r,i)=>`<span style="--key-color:${palette[i%palette.length]}"><i></i>${escape(format(r))}</span>`).join('')}</div><div class="distribution-season-grid" aria-label="Seasons in numerical order">${g.data.flatMap((r,i)=>(r.seasons||seasons.filter(s=>s.teamSize===r.size).map(s=>s.id)).map(id=>({id,category:i,label:format(r),color:palette[i%palette.length]}))).sort((a,b)=>a.id-b.id).map(({id,category,label,color})=>`<a class="distribution-season-button" data-distribution-category="${category}" href="#season-${id}" style="--season-button-color:${color}" ${chartTip(`Season ${id} · ${label}`)}>${String(id).padStart(2,'0')}</a>`).join('')}</div></div></div></div>`;
 }
+const calendarPalette=Object.freeze(['#dc7974','#e8a26a','#e6c56f','#9abf75','#76a5af','#7fa8dd','#b4a7d6','#d292b8','#80bda8','#b3b886','#bb9c80','#90a8bb']);
 function calendarGraph(g){
  const total=g.data.reduce((n,r)=>n+r.count,0),max=Math.max(1,...g.data.map(r=>r.count),...g.months.map(r=>r.count));
- const palette=['#dc7974','#e8a26a','#e6c56f','#9abf75','#76a5af','#7fa8dd','#b4a7d6','#d292b8','#80bda8','#b3b886','#bb9c80','#90a8bb'];
+ const palette=calendarPalette;
  const strip=(rows,key,title,meta)=>`<section class="calendar-strip"><div class="calendar-strip-heading"><h3>${title}</h3><span>${meta}</span></div><div class="calendar-columns" style="--columns:${rows.length};--calendar-max:${max}" role="group" aria-label="Seasons by ${key==='day'?'day of the week':'month of the year'}">${rows.map((r,i)=>{const share=(total?100*r.count/total:0).toFixed(1);return `<div class="calendar-column ${key==='month'?'calendar-month':'calendar-day'}" style="--calendar-color:${palette[i]};--calendar-count:${r.count}" ${chartTip(r[key]+'\n'+r.count+' seasons · '+share+'%'+(r.seasons.length?'\nSeasons: '+r.seasons.map(s=>'S'+s).join(', '):''))}><div class="calendar-column-plot"><b>${r.count}</b><div class="calendar-column-bar" aria-hidden="true">${r.seasons.map(()=>'<i></i>').join('')}</div></div><span class="calendar-column-label">${r[key].slice(0,3)}</span></div>`;}).join('')}</div></section>`;
  return `<div class="outcome-visual calendar-landscape">${strip(g.data,'day','Days of the week','DAY OF WEEK DISTRIBUTION')}${strip(g.months,'month','Months of the year','MONTH OF YEAR DISTRIBUTION')}</div>`;
 }
@@ -222,8 +264,8 @@ function timelineGraph(g){
  const dateLabel=date=>new Date(date+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
  const fullDate=date=>new Date(date+'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
  const gapLabel=days=>days===0?'Same day':days===1?'1 day later':days+' days later';
- const groups=[...years].map(([year,rows])=>`<section class="cadence-year"><div class="cadence-year-heading"><h3>${escape(year)}</h3><span>${rows.length} ${rows.length===1?'season':'seasons'}</span></div><div class="cadence-events">${rows.map(r=>`<a class="cadence-event ${r.days>=180?'cadence-hiatus':''}" href="#season-${r.season}" aria-label="Season ${r.season}, ${escape(fullDate(r.date))}${r.days==null?'':', '+r.days+' days since the previous season'}"><div class="cadence-event-top"><strong>S${String(r.season).padStart(2,'0')}</strong><time datetime="${escape(r.date)}">${escape(dateLabel(r.date))}</time><span aria-hidden="true">↗</span></div><div class="cadence-gap">${r.days==null?'The first recorded season':r.days>=180?`<i aria-hidden="true"></i>After ${r.days.toLocaleString()} days away`:gapLabel(r.days)}</div></a>`).join('')}</div></section>`).join('');
- return `<div class="outcome-visual cadence"><div class="outcome-chart-meta"><span>THE MATCH CALENDAR</span><span>${entries.length} SEASONS · ${years.size} ACTIVE YEARS</span></div><div class="cadence-summary"><div><span>HYALUS UHC</span><strong>${entries[0]?.date.slice(0,4)||'—'}<small> — </small>${entries.at(-1)?.date.slice(0,4)||'—'}</strong></div><div><span>TYPICAL GAP · MEDIAN</span><strong>${median}<small> days</small></strong></div><div><span>LONGEST HIATUS</span><strong>${longest?longest.days.toLocaleString():'—'}<small> days</small></strong>${longest?`<a href="#season-${longest.season}">S${entries[entries.indexOf(longest)-1].season} → S${longest.season}</a>`:''}</div></div><div class="cadence-years">${groups}</div></div>`;
+ const groups=[...years].map(([year,rows])=>`<section class="cadence-year"><div class="cadence-year-heading"><h3>${escape(year)}</h3><span>${rows.length} ${rows.length===1?'season':'seasons'}</span></div><div class="cadence-events">${rows.map(r=>`<a class="cadence-event ${r.days>=180?'cadence-hiatus':''}" href="#season-${r.season}" style="--cadence-color:${calendarPalette[Number(r.date.slice(5,7))-1]}" aria-label="Season ${r.season}, ${escape(fullDate(r.date))}${r.days==null?'':', '+r.days+' days since the previous season'}"><div class="cadence-event-top"><strong>S${String(r.season).padStart(2,'0')}</strong><time datetime="${escape(r.date)}">${escape(dateLabel(r.date))}</time></div><div class="cadence-gap">${r.days==null?'':r.days>=180?`<i aria-hidden="true"></i>${r.days.toLocaleString()} days later`:gapLabel(r.days)}</div></a>`).join('')}</div></section>`).join('');
+ return `<div class="outcome-visual cadence"><div class="cadence-overview"><div class="cadence-summary"><div><span>TYPICAL GAP · MEDIAN</span><strong>${median}<small> days</small></strong></div><div><span>LONGEST HIATUS</span><strong>${longest?longest.days.toLocaleString():'—'}<small> days</small></strong>${longest?`<a href="#season-${longest.season}">S${entries[entries.indexOf(longest)-1].season} → S${longest.season}</a>`:''}</div></div><div class="cadence-total">${entries.length} SEASONS · ${years.size} ACTIVE YEARS</div></div><div class="cadence-years">${groups}</div></div>`;
 }
 function statsGraph(){
  const target=$('stats-content'),g=statsData.graphs.find(g=>g.id===statsTab);
@@ -291,6 +333,7 @@ function updateStatsHeaderBlur(){
  header.style.setProperty('--stats-blur-mask',`url("data:image/svg+xml,${encodeURIComponent(mask)}")`);
 }
 function initializeStats(){
+ initializeMobDamageBars();
  const header=document.querySelector('#stats-view .stats-header');
  if(header&&typeof ResizeObserver==='function'){
   const observer=new ResizeObserver(updateStatsHeaderBlur);

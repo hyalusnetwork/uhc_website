@@ -1,5 +1,39 @@
 [
-  {"season":37,"player":"Nickitar","type":"fall","recordingElapsedMs":11203072,"category":"pvp-environment","causedBy":"Karova"},
-  {"season":37,"player":"Nickitar","type":"fall","recordingElapsedMs":11983471,"category":"pve"},
-  {"season":37,"player":"Karova","type":"fall","recordingElapsedMs":11927971,"category":"pve"}
+  {
+    "season": 37,
+    "player": "Nickitar",
+    "type": "fall",
+    "recordingElapsedMs": 11203072,
+    "category": "pvp-environment",
+    "causedBy": "Karova"
+  },
+  {
+    "season": 37,
+    "player": "Nickitar",
+    "type": "fall",
+    "recordingElapsedMs": 11983471,
+    "category": "pve"
+  },
+  {
+    "season": 37,
+    "player": "Karova",
+    "type": "fall",
+    "recordingElapsedMs": 11927971,
+    "category": "pve"
+  },
+  {
+    "id": "s39-coleam-lava-combat",
+    "season": 39,
+    "player": "coleam",
+    "type": "lava",
+    "timestampUtcFrom": "2026-12-05T04:35:07.550769543Z",
+    "timestampUtcTo": "2026-12-05T04:35:16.849444685Z",
+    "category": "pvp-environment",
+    "causedBy": "Nickitar",
+    "expectedEvents": 13,
+    "expectedTotalRedHearts": 3.66811225,
+    "expectedTotalAbsorptionHearts": 0.5006002,
+    "pveRedHeartsToMove": 3.41620025,
+    "pveAbsorptionHeartsToMove": 0.5006002
+  }
 ]

@@ -35,7 +35,8 @@ for(const part of ['red','yellow']){
  for(const player of Object.values(report.players))for(const field of Object.keys(player.damage[part]))assert(Math.abs(player.damage[part][field]-player.damage.breakdown[field].reduce((n,e)=>n+e[part],0))<1e-8);
 }
 assert(Number.isInteger(report.players.Nickitar.metrics[0]));assert(report.players.Caenum_.metrics[0]===0);
-assert(report.players.coleam.damage.breakdown.pvpEnvironment.some(entry=>entry.name==='Lava'&&entry.red>0));
+assert(report.players.coleam.damage.breakdown.pvpEnvironment.some(entry=>entry.name==='Fire Damage'&&entry.sources.includes('lava')&&entry.red>0));
+assert(!report.players.coleam.damage.breakdown.pve.some(entry=>entry.sources.includes('lava')));
 assert(window.UHC_PLAYER_RANKINGS.seasonGrades.seasons.includes(39));
 assert.deepEqual(Array.from(profiles.winnerSources.find(s=>s.season===39).teams),['color:Red']);
 console.log('Passed S39 official end, results, roamer, disconnect, awards, aliases across S38/history, faces, damage conservation, missing mining and Modern ranking inclusion.');

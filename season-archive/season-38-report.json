@@ -1193,7 +1193,7 @@
           "taken": [],
           "pve": [
             {
-              "name": "magic",
+              "name": "Magic",
               "red": 1,
               "yellow": 0,
               "sources": [
@@ -1256,7 +1256,7 @@
           "taken": [],
           "pve": [
             {
-              "name": "stalagmite",
+              "name": "Stalagmite",
               "red": 0.9200001,
               "yellow": 0,
               "sources": [
@@ -1665,19 +1665,19 @@
               ]
             },
             {
-              "name": "stalagmite",
-              "red": 0.5,
-              "yellow": 0,
-              "sources": [
-                "stalagmite"
-              ]
-            },
-            {
               "name": "Falling",
               "red": 0.5,
               "yellow": 0,
               "sources": [
                 "fall"
+              ]
+            },
+            {
+              "name": "Stalagmite",
+              "red": 0.5,
+              "yellow": 0,
+              "sources": [
+                "stalagmite"
               ]
             }
           ],
@@ -1746,7 +1746,7 @@
               ]
             },
             {
-              "name": "stalagmite",
+              "name": "Stalagmite",
               "red": 0.5,
               "yellow": 0,
               "sources": [

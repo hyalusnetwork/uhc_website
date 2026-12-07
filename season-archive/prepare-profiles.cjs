@@ -1,6 +1,8 @@
 const fs=require('node:fs'),vm=require('node:vm');
 const {currentName,currentNames}=require('./current-player-names.cjs');
 const {buildProfiles}=require('./profile-engine.cjs');
+const {sourceName}=require('./damage-source-names.cjs');
+const {correctModernReport}=require('./modern-damage-corrections.cjs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
 const window={};vm.runInNewContext(fs.readFileSync('dist/data.js','utf8'),{window});
 const raw=read('../workbook-extracted.json');
@@ -47,7 +49,7 @@ for(const season of window.UHC_DATA)for(const player of season.players){
  player.debut=debutSeasons.get(canonical)===season.id;
 }
 fs.writeFileSync('dist/data.js','window.UHC_DATA = '+JSON.stringify(window.UHC_DATA)+';\n');
-const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(file=>currentNames(read(file)));
+const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(file=>currentNames(correctModernReport(read(file))));
 for(const report of modernReports)for(const [name,record] of Object.entries(report.players)){
  const person=output.allPlayers.find(p=>(output.identities[name.toLowerCase()]||name)===p.name);
  const game=person?.history.find(h=>h.season===report.season);
@@ -157,7 +159,7 @@ for(const [name,[dealt,taken,pveHealthLost]] of Object.entries(damage.players)){
    for(const h of heartHits.filter(matches)){
      const red=h.red/2,yellow=h.yellow/2;
      if(red+yellow<=0)continue;
-     const label=['pve','pvpEnvironment'].includes(field)?group(h):identity(participant(group(h))?.name||group(h));
+     const label=['pve','pvpEnvironment'].includes(field)?sourceName(group(h),field):identity(participant(group(h))?.name||group(h));
      if(!entries.has(label))entries.set(label,{name:label,red:0,yellow:0,sources:new Set()});
      const entry=entries.get(label);
      entry.red+=red;entry.yellow+=yellow;entry.sources.add(h.type);
@@ -199,7 +201,7 @@ for(const event of pveSources){
  // Reconcile the full input report, then exclude pearl costs from PvE totals.
  damageTotals.set(event.player,(damageTotals.get(event.player)||0)+event.hearts);
  if(isPvpEnvironment(event))continue;
- const cause=event.source==='Environment'?environment[event.type]||event.type:event.source;
+ const cause=sourceName(event.source==='Environment'?environment[event.type]||event.type:event.source);
  if(!causes.has(cause))causes.set(cause,new Map());
  const people=causes.get(cause);
  people.set(player.name,(people.get(player.name)||0)+event.hearts);
@@ -228,7 +230,7 @@ stats.tables.splice(stats.tables.findIndex(t=>t.id==='pve')+1,0,{
 const combatEnvironment=new Map();
 for(const hit of heartHits){
  if(!isPvpEnvironment(hit)||(hit.attacker&&hit.attacker!==hit.target))continue;
- const source=pvpEnvironmentLabel(hit.type),name=identity(participant(hit.target)?.name||hit.target);
+ const source=sourceName(pvpEnvironmentLabel(hit.type),'pvpEnvironment'),name=identity(participant(hit.target)?.name||hit.target);
  if(!combatEnvironment.has(source))combatEnvironment.set(source,new Map());
  const people=combatEnvironment.get(source),entry=people.get(name)||{red:0,yellow:0};
  entry.red+=hit.red/2;entry.yellow+=hit.yellow/2;people.set(name,entry);
@@ -242,7 +244,7 @@ for(const report of modernReports)for(const [name,record] of Object.entries(repo
 }
 stats.tables.splice(stats.tables.findIndex(t=>t.id==='mob-damage')+1,0,{
  id:'pvp-environment',title:'PVP Environmental Damage',menuTitle:'PVP Enviro. Damage',
- note:'Seasons '+[37,...modernReports.map(report=>report.season)].join(', ')+' · Combat-related burning, confirmed combat falls, and Ender Pearl damage. Excluded from ranking penalties.',
+ note:'Seasons '+[37,...modernReports.map(report=>report.season)].join(', ')+' · Combat-related fire and lava, confirmed combat falls, and Ender Pearl damage. Excluded from ranking penalties.',
  columns:[['Source','entity'],['Hearts lost','number'],['Players','players']],
  rows:[...combatEnvironment].map(([cause,people])=>[cause,[...people.values()].reduce((n,v)=>n+v.red,0),[...people.keys()]]).sort((a,b)=>b[1]-a[1]),
  breakdown:Object.fromEntries([...combatEnvironment].map(([cause,people])=>[cause,[...people].map(([name,v])=>[name,v.red]).sort((a,b)=>b[1]-a[1])])),

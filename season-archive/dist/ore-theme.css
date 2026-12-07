@@ -9,8 +9,7 @@ h1,h2,h3{font-weight:750}
 .nav nav a:hover{background:#3c3f44;color:white;border-color:#60646b}
 .nav nav a.active{background:#333e50;color:#dbe8ff;border:2px solid #a8c7ff;box-shadow:inset 0 -4px 0 #1a2537}
 :is(.season-card,.player-card,.profile-section,.profile-metrics,.stats-panel,.trivia-record,.trivia-fact,.trivia-sources,.pr-method){border:2px solid var(--line);border-top-color:#62656a;box-shadow:0 4px 0 #08090b,inset 0 1px 0 #ffffff06}
-.season-top{background:#2b2d31}.season-number{border-right:2px solid #4b4e54}
-.season-bottom{background:#202225}.achievement-strip{background:#20252d;border-top-color:#444a54}
+.season-top{background:#2b2d31}.season-number{border-right:2px solid #4b4e54}.achievement-strip{background:#20252d;border-top-color:#444a54}
 thead{background:#111315;color:#c3c8d0}th{font-weight:700}
 :is(button.reset,select,.stats-tabs button,.stats-subtabs button,.trivia-categories button,.season-index a){border:2px solid #595d63;border-top-color:#777b80;border-bottom:4px solid #111315;border-radius:0;background:var(--ore-control);color:#e0e3e8;box-shadow:inset 0 1px 0 #ffffff0c;font-weight:600;transition:background .12s,border-color .12s}
 :is(button.reset,select,.stats-tabs button,.stats-subtabs button,.trivia-categories button,.season-index a):hover{background:#4b5057;border-top-color:#a3a7ac;color:white}
@@ -195,19 +194,19 @@ input::placeholder{color:#a9afb8}
 .team-size-format{display:flex;align-items:center;gap:10px;color:#e1e5eb}.team-size-format i{width:10px;height:10px;flex-shrink:0}.team-size-share-track{grid-column:1/-1;height:3px;background:#ffffff08}.team-size-share-track i{display:block;height:100%}
 @media(max-width:700px){.team-size-layout{grid-template-columns:1fr;gap:6px;padding:0 20px 24px}.team-size-donut{max-width:280px}}
 /* A match calendar instead of bars: explicit dates and intervals at every stop. */
-.cadence-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 24px 30px;border:1px solid #363c45;background:#20242a}
-.cadence-summary>div{padding:20px 24px;border-right:1px solid #363c45;display:flex;flex-direction:column;align-items:flex-start;gap:9px}.cadence-summary>div:last-child{border:0}.cadence-summary span{font-size:9px;letter-spacing:1.3px;color:#929dab}.cadence-summary strong{font:27px Consolas,monospace;color:#eef1f6}.cadence-summary small{font:12px 'Segoe UI',sans-serif;color:#aab4c3}.cadence-summary a{font-size:10px;text-decoration:none;color:var(--green)}
-.cadence-years{margin:0 28px 28px 42px;border-left:2px solid #3d485a;padding-left:28px}.cadence-year{position:relative;padding:0 0 30px}.cadence-year:last-child{padding-bottom:0}.cadence-year:before{content:'';position:absolute;left:-35px;top:8px;width:12px;height:12px;background:#a8c7ff;border:3px solid #191c21;box-shadow:0 0 0 1px #647da3}
+.cadence-overview{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:20px 28px 26px}.cadence-total{font-size:9px;letter-spacing:1.3px;color:#929dab;white-space:nowrap}.cadence-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;border:1px solid #363c45;background:#20242a}
+.cadence-summary>div{padding:14px 20px;border-right:1px solid #363c45;display:flex;flex-direction:column;align-items:flex-start;gap:9px}.cadence-summary>div:last-child{border:0}.cadence-summary span{font-size:9px;letter-spacing:1.3px;color:#929dab}.cadence-summary strong{font:27px Consolas,monospace;color:#eef1f6}.cadence-summary small{font:12px 'Segoe UI',sans-serif;color:#aab4c3}.cadence-summary a{font-size:10px;text-decoration:none;color:var(--green)}
+.cadence-years{margin:0 28px 28px 42px;border-left:2px solid #3d485a;padding-left:28px}.cadence-year{position:relative;padding:0 0 22px}.cadence-year:last-child{padding-bottom:0}.cadence-year:before{content:'';position:absolute;left:-35px;top:8px;width:12px;height:12px;background:#a8c7ff;border:3px solid #191c21;box-shadow:0 0 0 1px #647da3}
 .cadence-year-heading{display:flex;align-items:center;gap:16px;margin-bottom:14px}.cadence-year-heading h3{margin:0;font:600 22px Consolas,monospace;letter-spacing:-.5px}.cadence-year-heading>span{font-size:10px;color:#8793a5}
-.cadence-events{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.cadence-event{display:block;text-decoration:none;background:#252a32;border:1px solid #414956;border-top-color:#566173;padding:14px;box-shadow:0 3px 0 #101215;transition:background .12s,border-color .12s}.cadence-event:hover{background:#303a49;border-color:#a8c7ff}.cadence-event-top{display:flex;align-items:center;gap:10px}.cadence-event-top strong{font:600 16px Consolas,monospace;color:#d5e3fc}.cadence-event time{font-size:11px;color:#d0d6df}.cadence-event-top>span{margin-left:auto;font-size:12px;color:#8194ae}.cadence-gap{margin-top:13px;font-size:10px;color:#a2adbd;display:flex;gap:6px;align-items:center}.cadence-hiatus{border-top:2px solid #c7a66b;background:#2c2925}.cadence-hiatus .cadence-gap{color:#e3c58f}.cadence-gap i{width:5px;height:5px;background:#d9b673;flex-shrink:0}
-@media(max-width:1100px){.cadence-events{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:750px){.cadence-events{grid-template-columns:repeat(2,minmax(0,1fr))}.cadence-summary{margin:16px}.cadence-summary>div{padding:14px 12px}.cadence-summary strong{font-size:21px}.cadence-years{margin:0 18px 24px 26px;padding-left:20px}.cadence-year:before{left:-27px}}@media(max-width:450px){.cadence-summary{grid-template-columns:1fr}.cadence-summary>div{border-right:0;border-bottom:1px solid #363c45}.cadence-events{grid-template-columns:1fr}}
-/* Timeline season links follow OreUI secondary-button states. */
-.cadence-event,.cadence-event.cadence-hiatus{position:relative;background:#d0d1d4;border:3px solid #1e1e1f;border-top-color:#1e1e1f;border-bottom-width:7px;padding:14px;box-shadow:inset 0 0 0 3px #e6e7e9,0 1px 0 #1e1e1f;border-radius:0;transition:none;color:#1e1e1f}
-.cadence-event:after{content:'';position:absolute;left:0;right:0;bottom:-4px;height:4px;background:#58595b;pointer-events:none}
-.cadence-event .cadence-event-top strong{color:#202122}.cadence-event time{color:#343638}.cadence-event .cadence-event-top>span{color:#55585c}.cadence-event .cadence-gap,.cadence-event.cadence-hiatus .cadence-gap{color:#484a4e}.cadence-event .cadence-gap i{background:#88611d}
-.cadence-event:hover,.cadence-event.cadence-hiatus:hover{background:#f4f6fa;border-color:#1e1e1f;box-shadow:inset 0 0 0 3px #fafbfc,0 1px 0 #1e1e1f}
+.cadence-events{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,118px),1fr));gap:7px}.cadence-event{display:block;text-decoration:none;background:#252a32;border:1px solid #414956;border-top-color:#566173;padding:14px;box-shadow:0 3px 0 #101215;transition:background .12s,border-color .12s}.cadence-event:hover{background:#303a49;border-color:#a8c7ff}.cadence-event-top{display:flex;align-items:center;gap:7px;white-space:nowrap}.cadence-event-top strong{font:600 16px Consolas,monospace;color:#d5e3fc}.cadence-event time{font-size:11px;color:#d0d6df}.cadence-event-top>span{margin-left:auto;font-size:12px;color:#8194ae}.cadence-gap{min-height:13px;margin-top:6px;font-size:10px;color:#a2adbd;display:flex;gap:6px;align-items:center}.cadence-hiatus{border-top:2px solid #c7a66b;background:#2c2925}.cadence-hiatus .cadence-gap{color:#e3c58f}.cadence-gap i{width:5px;height:5px;background:#d9b673;flex-shrink:0}
+@media(max-width:750px){.cadence-overview{align-items:flex-start;flex-direction:column;gap:12px;margin:16px 18px 22px}.cadence-summary{width:100%}.cadence-summary>div{padding:12px}.cadence-summary strong{font-size:23px}.cadence-years{margin:0 18px 24px 26px;padding-left:20px}.cadence-year:before{left:-27px}}
+/* Timeline tiles share Calendar's month palette and keep OreUI bevels. */
+.cadence-event,.cadence-event.cadence-hiatus{position:relative;background:var(--cadence-color);border:3px solid #1e1e1f;border-bottom-width:7px;padding:9px 10px;box-shadow:inset 0 0 0 3px color-mix(in srgb,var(--cadence-color),white 32%),0 1px 0 #1e1e1f;border-radius:0;transition:none;color:#1e1e1f}
+.cadence-event:after{content:'';position:absolute;left:0;right:0;bottom:-4px;height:4px;background:color-mix(in srgb,var(--cadence-color),#1e1e1f 48%);pointer-events:none}
+.cadence-event .cadence-event-top strong{color:#202122;font-size:15px}.cadence-event time{color:#292b2e;font-size:10px}.cadence-event .cadence-gap,.cadence-event.cadence-hiatus .cadence-gap{color:#292b2e}.cadence-event .cadence-gap i{background:#292b2e}
+.cadence-event:hover,.cadence-event.cadence-hiatus:hover{background:color-mix(in srgb,var(--cadence-color),white 18%);border-color:#1e1e1f;box-shadow:inset 0 0 0 3px color-mix(in srgb,var(--cadence-color),white 48%),0 1px 0 #1e1e1f}
 .cadence-event:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.cadence-event:active,.cadence-event.cadence-hiatus:active{background:#b1b2b5;border-bottom-width:3px;box-shadow:inset 0 0 0 3px #d7d8da;transform:translateY(4px);padding-bottom:18px}
+.cadence-event:active,.cadence-event.cadence-hiatus:active{background:color-mix(in srgb,var(--cadence-color),#1e1e1f 12%);border-bottom-width:3px;transform:translateY(4px);padding-bottom:13px}
 .cadence-event:active:after{display:none}
 /* Season ledgers: compact identities, legible metrics and a quiet table surface. */
 .season-stat-frame{border:1px solid #454d59;background:#191c21;box-shadow:0 4px 0 #111317}.season-stat-scroll{max-height:none;overflow-x:auto}.season-stat-table{min-width:570px;font-size:12px}.season-stat-table thead{position:static;background:#20252d}.season-stat-table th{padding:15px 18px;border-bottom:2px solid #465266;letter-spacing:1px;color:#b7c4d6;font-size:9px}.season-stat-table th button{color:inherit;display:flex;align-items:center;gap:10px;min-height:24px}.season-stat-table th button:hover{color:#fff}.season-stat-table th button>span{color:#7489a8}
@@ -777,29 +776,16 @@ body{width:100%}
 .season-replay-controls button:hover::before{filter:brightness(1.16)}
 .season-replay-controls button:active{transform:translateY(2px)}
 .season-replay-controls button:active::before{bottom:4px}
-.season-replay-controls button:focus-visible{outline:2px solid #dbe8ff;outline-offset:2px}
-.season-footer-actions{display:inline-flex;align-items:center;gap:8px}.season-footer-actions button{display:grid;place-items:center;border:0;background:none;color:#afbdd0;padding:4px;cursor:pointer;width:32px;height:32px}.season-footer-actions svg{width:24px;height:24px}.season-footer-actions button:hover{color:#fff;background:#ffffff0a}.season-menu-dialog{width:min(620px,calc(100vw - 32px));max-height:80dvh;overflow:auto;box-sizing:border-box;background:#24282f;color:#e4ebf5;border:2px solid #697689;padding:22px}.season-menu-dialog::backdrop{background:#0009}.season-menu-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.season-menu-heading h2{font-size:20px;margin:0}.season-menu-heading button{background:#394454;color:#fff;border:1px solid #71809a;font-size:22px;cursor:pointer;width:32px;height:32px;flex:none}.season-menu-videos{list-style:none;padding:0;margin:0 0 18px}.season-menu-videos li+li{border-top:1px solid #ffffff12}.season-menu-videos a{display:block;padding:12px 0;text-decoration:none}.season-menu-videos a:hover{text-decoration:underline}.season-menu-info{font-size:13px;line-height:1.7}.season-menu-info dt{color:#acbad0;font-size:11px}.season-menu-info dd{margin:2px 0 16px}.season-playlist-link{font-size:12px}
+.season-replay-controls button:focus-visible{outline:2px solid #dbe8ff;outline-offset:2px}.season-menu-dialog{width:min(620px,calc(100vw - 32px));max-height:80dvh;overflow:auto;box-sizing:border-box;background:#24282f;color:#e4ebf5;border:2px solid #697689;padding:22px}.season-menu-dialog::backdrop{background:#0009}.season-menu-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.season-menu-heading h2{font-size:20px;margin:0}.season-menu-heading button{background:#394454;color:#fff;border:1px solid #71809a;font-size:22px;cursor:pointer;width:32px;height:32px;flex:none}.season-menu-videos{list-style:none;padding:0;margin:0 0 18px}.season-menu-videos li+li{border-top:1px solid #ffffff12}.season-menu-videos a{display:block;padding:12px 0;text-decoration:none}.season-menu-videos a:hover{text-decoration:underline}.season-menu-info{font-size:13px;line-height:1.7}.season-menu-info dt{color:#acbad0;font-size:11px}.season-menu-info dd{margin:2px 0 16px}.season-playlist-link{font-size:12px}
 .season-card:has(.season-animation-launch) .time-box{display:flex;flex-direction:column;align-items:flex-end;gap:6px;align-self:stretch;justify-content:flex-start}.season-animation-launch{position:relative;isolation:isolate;--trophy-color:#394454;color:#eef4fc;font:600 11px 'Segoe UI',sans-serif;border:2px solid #202630;background:#25303e;padding:7px 12px 13px;margin-top:auto;cursor:pointer}.season-animation-launch::before{content:'';position:absolute;inset:0 0 6px;z-index:-1;background:#394454;box-shadow:inset 0 0 0 2px #ffffff38}.season-animation-launch:hover::before{filter:brightness(1.16)}.season-animation-launch:active{transform:translateY(2px)}.season-animation-launch:active::before{bottom:4px}
 .season-replay-controls{display:grid;grid-template-rows:0fr;padding:0;border:0;transition:grid-template-rows .24s ease;background:#20252c}.season-replay-controls.is-open{grid-template-rows:1fr;border-top:1px solid #4b5059}.season-replay-slide{min-height:0;overflow:hidden}.season-replay-tools{flex-wrap:nowrap;gap:9px;padding:10px 20px;margin:0;min-height:36px}.season-replay-tools button{white-space:nowrap;font-size:10px;min-height:32px;padding:6px 10px 12px}.season-replay-tools label{font-size:10px}.season-replay-tools .ore-select-bevel{height:32px;flex:none}.season-replay-tools select,.season-replay-tools select:hover{height:100%;min-height:0;max-width:none;padding:0 24px 6px 9px;background:transparent;border:0;box-shadow:none;font:600 10px 'Segoe UI',sans-serif;color:#e5edfa;cursor:pointer}.season-replay-tools select option{background:#394454;color:#fff}.season-replay-tools label:has([data-replay-order]){flex:none}.season-replay-tools .season-replay-seek{flex:1 1 140px;min-width:70px}
 @media(max-width:700px){.season-replay-tools{padding:8px 12px;flex-wrap:wrap;gap:7px}.season-replay-tools .season-replay-seek{flex-basis:100%}.season-card:has(.season-animation-launch) .time-box{width:auto;min-width:0;margin-left:auto}.season-animation-launch{margin-top:8px}.season-menu-dialog{padding:16px}}
 @media(prefers-reduced-motion:reduce){.season-replay-controls{transition:none}}
-@media(min-width:701px){.season-replay-controls .season-replay-tools{height:48px;min-height:0;box-sizing:border-box;padding:8px 20px}.season-replay-controls .season-replay-tools button{height:32px;min-height:32px;box-sizing:border-box}.season-replay-controls .season-replay-tools input[type=range]{height:24px;margin:0}}
-/* Footer icons sit within the original text row instead of increasing its height. */
-.season-bottom{position:relative;padding-right:98px}
-.season-footer-actions{position:absolute;right:17px;top:50%;transform:translateY(-50%);gap:6px}
-.season-footer-actions button{position:relative;width:28px;height:28px;padding:3px;transition:background .12s,box-shadow .12s,transform .12s}
-.season-footer-actions svg{width:22px;height:22px}
-.season-footer-actions button:hover,.season-footer-actions button:focus-visible{background:#364352;box-shadow:inset 0 0 0 1px #a8c7ff,0 2px 0 #101318;color:#e4efff;outline:none;transform:translateY(-1px)}
+@media(min-width:701px){.season-replay-controls .season-replay-tools{height:48px;min-height:0;box-sizing:border-box;padding:8px 20px}.season-replay-controls .season-replay-tools button{height:32px;min-height:32px;box-sizing:border-box}.season-replay-controls .season-replay-tools input[type=range]{height:24px;margin:0}}/* Footer icons sit within the original text row instead of increasing its height. */
 .season-footer-actions button[data-season-menu=videos]:is(:hover,:focus-visible){background:#4c3039;box-shadow:inset 0 0 0 1px #e68a96,0 2px 0 #101318}
-.season-footer-actions button::after{content:attr(data-season-hint);position:absolute;bottom:calc(100% + 9px);right:0;z-index:40;padding:8px 11px;white-space:nowrap;background:#252d39;border:1px solid #a8c7ff;border-bottom-width:3px;box-shadow:3px 3px 0 #0008;color:#e4efff;font:11px 'Segoe UI',sans-serif;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
-.season-footer-actions button[data-season-menu=videos]::after{border-color:#e68a96}
 .season-footer-actions button:is(:hover,:focus-visible)::after{opacity:1;transform:translateY(0)}
-@media(prefers-reduced-motion:reduce){.season-footer-actions button,.season-footer-actions button::after{transition:none;transform:none}}
 /* Align to the clock label's right edge without changing the header's layout. */
-.season-card .time-box>.season-animation-launch{align-self:flex-end;margin-inline:0;right:0}
-.season-card .time-box>small{align-self:flex-end}
-/* The small offset is visual only; the button keeps its original layout footprint. */
-.season-card .time-box>.season-animation-launch{translate:6px 0}
+.season-card .time-box>small{align-self:flex-end}/* The small offset is visual only; the button keeps its original layout footprint. */
 .season-replaying tr{will-change:auto}
 .season-replaying tbody td{border-top:0;border-bottom:0}
 .season-menu-dialog{--menu-accent:#a8c7ff;width:min(680px,calc(100vw - 32px));padding:26px;background:linear-gradient(135deg,#2b3545,#1b2029 65%);border:2px solid #546175;border-top:4px solid var(--menu-accent);box-shadow:0 16px 64px #000a,0 4px 0 #090c11}
@@ -838,7 +824,6 @@ body{width:100%}
 .season-replaying .table-wrap>table>tbody>tr>td:first-child{border-left:7.5px solid var(--team)}
 .season-replaying .replay-hearts{max-width:100%}
 .season-replaying .table-wrap>table>tbody>tr>.death{font-size:11px;line-height:16px}
-.season-card .time-box>.season-animation-launch{translate:4px 0}
 .season-replaying .replay-cell-content{min-width:0;width:100%}
 .season-replaying .elapsed .replay-cell-content{white-space:nowrap}
 /* Preserve the normal table's measured row height during playback. */
@@ -914,7 +899,6 @@ body:has(#seasons-view:not([hidden])){
 @media(max-width:850px){.hero-copy-glass>.hero-photo-window{filter:blur(18px)}}
 /* Native page scrollbar. */
 html{scrollbar-color:#697382 #171a1f;scrollbar-gutter:stable}
-
 
 /* Single-row identity, sharing the hero's white and blue lettering. */
 .nav .brand{gap:10px}
@@ -1068,7 +1052,6 @@ body:has(#stats-view:not([hidden])){
 #stats-view .stats-heading{text-shadow:0 2px 4px #000,0 0 14px #0009}
 @media(max-width:700px){body:has(#stats-view:not([hidden])){background-attachment:scroll}}
 
-
 /* Keep the category controls on the title row rather than the eyebrow row. */
 #stats-view .stats-header{padding-top:0}
 #stats-view .stats-heading .eyebrow{margin:0 0 16px}
@@ -1092,8 +1075,6 @@ body:has(#stats-view:not([hidden])){
 #stats-view .stats-header-controls .stats-mode{width:fit-content;max-width:100%}
 
 /* Keep the layout and fixed cave backdrop stable as page height changes. */
-
-
 
 /* Compact player links use the same two-face OreUI construction as the tabs. */
 #player-directory .player-introduction{
@@ -1366,3 +1347,211 @@ body:has(#stats-view:not([hidden])){
 
 .ranking-toolbar-row>.search{flex:1 1 220px;min-width:180px;height:42px}
 .ranking-toolbar-row>.search input{height:100%}
+/* Compact season headers and logs, with game details in the header menu. */
+.season-card .season-top{gap:20px;padding:20px}
+.season-card .season-number{flex:0 0 64px;min-width:0;padding-right:10px;box-sizing:border-box}
+.season-card .season-number strong{font-size:52px;line-height:1.05;letter-spacing:-2px}
+.season-card .season-info h3{margin-bottom:10px}
+.season-card .season-header-actions{display:flex;align-items:center;gap:9px;flex:none;align-self:center;flex-wrap:wrap}
+.season-header-button{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:38px;padding:0 12px 6px;white-space:nowrap;font:600 11px 'Segoe UI',Arial,sans-serif;color:#f4f7fc;--season-button-face:#46556b;background:#283240;border:2px solid #1b2330;border-radius:0;box-shadow:none;cursor:pointer;transition:transform .08s ease}
+.season-header-button::before{content:'';position:absolute;inset:0 0 6px;z-index:-1;background:linear-gradient(color-mix(in srgb,var(--season-button-face) 91%,white),var(--season-button-face));box-shadow:inset 0 0 0 2px #ffffff38;pointer-events:none}
+.season-header-button:hover::before{filter:brightness(1.16)}
+.season-header-button:active{transform:translateY(2px)}
+.season-header-button:active::before{bottom:4px}
+.season-header-button:focus-visible{outline:2px solid #dbe8ff;outline-offset:3px}
+.season-youtube-button{--season-button-face:#b52f38;background:#73212c;border-color:#521b26;width:48px;padding-inline:8px;color:#fff}
+.season-youtube-button svg{display:block;width:25px;height:25px}
+.season-card .table-wrap>table>tbody>tr>td{padding-top:6px;padding-bottom:6px}
+@media(max-width:1100px) and (min-width:801px){.season-card .season-top{gap:14px;padding:17px}.season-card .season-info h3{font-size:13px}.season-card .season-number{flex-basis:58px}.season-header-button{padding-inline:9px}.season-youtube-button{width:42px}}
+@media(max-width:800px){
+ .season-card .season-top{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px 14px;padding:14px}
+ .season-card .season-number{grid-column:1;grid-row:1 / span 2;width:58px;align-self:stretch}
+ .season-card .season-number strong{font-size:46px}
+ .season-card .season-info{grid-column:2;grid-row:1}
+ .season-card .season-header-actions{grid-column:2;grid-row:2;justify-content:flex-start;flex-wrap:wrap}
+ .season-card .time-box{grid-column:2;grid-row:3}
+ .season-card .table-wrap>table>tbody>tr>td{padding-top:6px;padding-bottom:6px}
+}
+@media(prefers-reduced-motion:reduce){.season-header-button{transition:none}}
+.season-card .season-top>.season-info{flex:0 1 280px}
+.season-card .season-header-actions{margin-right:auto}
+@media(max-width:800px){.season-card .season-header-actions{margin-right:0}}
+/* Date, menu actions and clock share the first row; heads get the full row below. */
+@media(min-width:801px){
+ .season-card .season-top{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px 20px;align-items:center}
+ .season-card .season-number{grid-column:1;grid-row:1 / span 2;align-self:stretch;width:64px}
+ .season-card .season-top>.season-info{display:contents}
+ .season-card .season-info h3{grid-column:2;grid-row:1;margin:0}
+ .season-card .season-header-actions{grid-column:3;grid-row:1;align-self:center;margin:0}
+}
+@media(min-width:801px) and (max-width:1100px){
+ .season-card .season-top{grid-template-columns:58px minmax(0,1fr) auto;column-gap:14px}
+ .season-card .season-number{width:58px}
+}
+/* Match time belongs to the date; replay belongs to the other header actions. */
+.season-card .season-date-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 9px;min-width:0}
+.season-card .season-date-line h3{margin:0}
+.season-card .season-date-divider{color:#8c939e}
+.season-card .season-date-line>.time-box{font:600 15px/1.55 'Segoe UI',Arial,sans-serif;display:inline-flex;flex-direction:row;align-items:baseline;gap:6px;padding:0;margin:0;min-width:0;text-align:left;align-self:auto;white-space:nowrap}
+.season-card .season-date-line>.time-box small{align-self:auto;font:400 10px/1.55 'Segoe UI',Arial,sans-serif;letter-spacing:.4px;margin:0}
+.season-card .season-date-line>.time-box strong{font:inherit;font-variant-numeric:tabular-nums}
+.season-card .season-header-actions>.season-animation-launch{margin:0;translate:none;align-self:center;height:38px;padding:0 12px 6px;font:600 11px 'Segoe UI',Arial,sans-serif}
+
+@media(min-width:801px){
+ .season-card .season-date-line{grid-column:2;grid-row:1}
+ .season-card .season-header-actions{grid-column:3;grid-row:1}
+}
+@media(min-width:801px) and (max-width:1100px){.season-card .season-header-actions{max-width:300px}}
+@media(max-width:800px){.season-card .season-info h3{margin-bottom:0}.season-card .season-date-line{gap:5px 7px}.season-card .season-header-actions>.season-animation-launch{padding-inline:9px}}
+/* The roster and playback tools share one header slot and swap on replay. */
+.season-card .season-header-roster{min-width:0;display:grid}
+.season-card .season-header-roster>.faces{display:flex;flex-wrap:wrap;margin:0}
+
+.season-card .season-header-roster>.season-replay-controls{background:none;border:0;padding:0;min-width:0}
+.season-card .season-header-roster .season-replay-tools{box-sizing:border-box;height:auto;min-height:32px;padding:0;margin:0;gap:9px}
+
+@media(min-width:801px){.season-card .season-header-roster{grid-column:2 / -1;grid-row:2}.season-card .season-header-roster .season-replay-tools{flex-wrap:nowrap}}
+@media(max-width:800px){.season-card .season-header-roster{margin-top:12px}.season-card .season-header-roster .season-replay-tools{flex-wrap:wrap}.season-card .season-header-roster .season-replay-seek{flex-basis:100%}}
+/* Use one text baseline and font metrics for the date and running match clock. */
+
+@media(max-width:1100px){.season-card .season-date-line>.time-box{font-size:13px}}
+/* Both alternatives determine the slot size, so switching cannot move the header. */
+
+.season-card .season-header-roster>.faces,
+.season-card .season-header-roster>.season-replay-controls{grid-area:1 / 1;align-self:center}
+.season-card .season-header-roster>.season-replay-controls{grid-template-rows:1fr;transition:none}
+.season-card .season-header-roster>.season-replay-controls[hidden]{display:grid!important;visibility:hidden;pointer-events:none}
+.season-card .season-header-roster>.faces[hidden]{display:flex!important;visibility:hidden;pointer-events:none}
+/* Season logs grow with their rows; vertical motion never creates an inner scrollbar. */
+.season-card>.table-wrap{height:auto;max-height:none;overflow-x:auto;overflow-y:hidden}
+/* Ender Dragon: violet and the magenta sampled from its eyes, over an obsidian tint. */
+.season-card .table-wrap>table:has(>tbody>.season-boss-row){border-collapse:separate;border-spacing:0}
+.season-card .table-wrap>table>tbody>tr.season-boss-row{
+ --dragon-purple:#b294ef;--dragon-magenta:#cc00fa;--dragon-obsidian:#211b29;
+ background-color:#302736;
+ background-image:linear-gradient(110deg,#3d3450 0%,#49284e 32%,#211b29 65%,#3d3450 100%);
+ background-size:300% 100%;background-repeat:no-repeat;
+ animation:dragon-row-drift 9s ease-in-out infinite alternate;
+}
+.season-card .table-wrap>table>tbody>tr.season-boss-row>td:first-child{
+ border-left-color:transparent;
+ background-image:linear-gradient(180deg,var(--dragon-purple),var(--dragon-magenta) 35%,var(--dragon-obsidian) 65%,var(--dragon-purple));
+ background-origin:border-box;background-clip:border-box;background-size:7.5px 300%;background-repeat:no-repeat;
+ animation:dragon-rail-drift 9s ease-in-out infinite alternate;
+}
+@keyframes dragon-row-drift{from{background-position:0% 50%}to{background-position:100% 50%}}
+@keyframes dragon-rail-drift{from{background-position:0% 0%}to{background-position:0% 100%}}
+@media(prefers-reduced-motion:reduce){
+ .season-card .table-wrap>table>tbody>tr.season-boss-row,
+ .season-card .table-wrap>table>tbody>tr.season-boss-row>td:first-child{animation:none;background-position:0% 50%}
+}
+
+/* Damage-source histogram with an icon-only x-axis and one shared player ledger. */
+.mob-vertical-chart{--mob-plot-height:260px;--mob-axis-height:48px;position:relative;padding:20px 18px 0 48px}
+.mob-source-scroll{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#666f7e #14171b}
+.mob-source-columns{position:relative;display:grid;grid-template-columns:repeat(var(--mob-columns),minmax(0,1fr));min-width:calc(var(--mob-columns)*44px);isolation:isolate}
+.mob-source-columns::before{content:'';position:absolute;inset:24px 0 var(--mob-axis-height);z-index:-1;pointer-events:none;background:repeating-linear-gradient(to top,#ffffff16 0 1px,transparent 1px var(--mob-tick-interval));border-bottom:1px solid #59616e}
+.mob-source-y-axis{position:absolute;left:8px;right:calc(100% - 40px);top:44px;height:calc(var(--mob-plot-height) - 24px);color:var(--muted);font:10px Consolas,monospace;text-align:right}
+.mob-source-y-axis>span{position:absolute;right:0;transform:translateY(50%)}
+.mob-source-bar{display:block;min-width:0;padding:0 5px;border:0;background:transparent;color:var(--cream);cursor:pointer;appearance:none;text-align:center;font:inherit;box-shadow:none;user-select:none}
+.mob-source-plot{height:var(--mob-plot-height);display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.mob-source-value{display:block;font:10px Consolas,monospace;line-height:16px;margin-bottom:5px;font-variant-numeric:tabular-nums}
+.mob-source-fill{display:block;width:100%;max-width:38px;height:calc((var(--mob-plot-height) - 24px)*var(--mob-bar-fraction,0));min-height:2px;background:#e5a16a;box-shadow:inset 0 3px #ffffff24}
+.mob-source-icon{height:var(--mob-axis-height);display:flex;align-items:center;justify-content:center;border-top:1px solid #59616e}
+.mob-source-icon .face{display:block;width:28px;height:28px;object-fit:contain;image-rendering:pixelated}
+.mob-source-bar[aria-pressed="true"]{background:#a8c7ff0d}
+.mob-source-bar[aria-pressed="true"] .mob-source-fill,.mob-source-bar:hover .mob-source-fill{background:#fac18e;box-shadow:inset 0 3px #ffffff50,0 0 12px #e5a16a25}
+.mob-source-bar[aria-pressed="true"] .mob-source-icon{background:#a8c7ff18;border-top-color:#a8c7ff}
+.mob-source-bar:focus-visible{outline:2px solid #a8c7ff;outline-offset:-2px}
+.mob-source-breakdown{border-top:1px solid #3a424e;background:#151a21;min-height:150px}
+.mob-source-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 4px}
+.mob-source-name{display:flex;align-items:center;gap:10px}.mob-source-name .face{width:26px;height:26px;object-fit:contain}
+.mob-source-heading h3{font-size:17px;margin:0;color:var(--cream)}.mob-source-heading>span{font-size:11px;color:var(--muted)}
+.mob-source-breakdown .mob-damage-players{padding:12px 18px 18px}
+.mob-source-breakdown .pve-single{flex-wrap:wrap}.mob-source-breakdown .pve-single strong{margin-left:auto;font-weight:500;color:#c6d2e5}
+@media(max-width:600px){.mob-vertical-chart{--mob-plot-height:220px;padding-left:38px;padding-right:10px}.mob-source-y-axis{right:calc(100% - 30px)}.mob-source-heading{padding-inline:12px;flex-wrap:wrap}.mob-source-breakdown .mob-damage-players{padding-inline:12px}.mob-source-columns{min-width:calc(var(--mob-columns)*40px)}}
+
+/* A persistent Wiki-style rail on wide screens; retain the mobile top navigation. */
+@media(min-width:1100px){
+ :root{--site-sidebar-width:208px;scroll-padding-top:24px}
+ body{padding-left:var(--site-sidebar-width)}
+ header.nav{
+  position:fixed;inset:0 auto 0 0;z-index:20;
+  width:var(--site-sidebar-width);height:100dvh;min-height:0;
+  padding:34px 16px 22px;display:flex;flex-direction:column;
+  align-items:stretch;justify-content:flex-start;gap:30px;overflow-y:auto;
+  background:linear-gradient(90deg,#191c21,#23272d);
+  border:0;border-right:3px solid #0a0d11;
+  box-shadow:inset -1px 0 #ffffff16,3px 0 0 #0003
+ }
+ header.nav .brand{flex:none;flex-direction:column;justify-content:center;gap:16px;text-align:center}
+ header.nav .navbar-heart{width:60px;height:60px;filter:drop-shadow(0 4px 0 #0a0c10)}
+ header.nav .nav-wordmark{justify-content:center;gap:6px}
+ header.nav .nav-wordmark-name,header.nav .nav-wordmark-title{font-size:20px;letter-spacing:.2px}
+ header.nav nav{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;width:100%;height:auto}
+ header.nav nav :is(a,.nav-section-toggle){
+  --nav-face:#484b51;--nav-edge:#17191d;--nav-light:#ffffff38;
+  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:flex-start;
+  width:100%;height:auto;min-height:52px;padding:11px 16px 17px;
+  border:2px solid var(--nav-edge);background:#24272d;box-shadow:none;
+  color:#f1f2f5;font-size:14px;font-weight:650;line-height:1.4;text-decoration:none;
+  transition:transform .08s ease-out
+ }
+ header.nav nav :is(a,.nav-section-toggle)::before{
+  content:'';position:absolute;inset:0 0 6px;z-index:-1;pointer-events:none;
+  background:var(--nav-face);box-shadow:inset 0 0 0 2px var(--nav-light)
+ }
+ header.nav nav :is(a,.nav-section-toggle):hover{--nav-face:#5c6068;border-color:var(--nav-edge);background:#24272d;color:#fff}
+ header.nav nav :is(a,.nav-section-toggle).active{
+  --nav-face:#425e80;--nav-edge:#192b42;--nav-light:#adcfff70;
+  color:#fff;background:#24364e;border-color:var(--nav-edge);box-shadow:none
+ }
+ header.nav nav :is(a,.nav-section-toggle).active::after{content:'';position:absolute;left:-11px;top:9px;bottom:15px;width:3px;background:#a8c7ff}
+ header.nav nav :is(a,.nav-section-toggle).active:hover{--nav-face:#506f94}
+ header.nav nav :is(a,.nav-section-toggle):active{transform:translateY(2px)}
+ header.nav nav :is(a,.nav-section-toggle):active::before{bottom:4px}
+ header.nav nav :is(a,.nav-section-toggle):focus-visible{outline:2px solid #dbe8ff;outline-offset:3px}
+ header.nav .nav-note{display:block;margin-top:auto;padding-top:24px;text-align:center;font-size:9px;letter-spacing:2px;color:#929caa}
+ .hero-with-photos{--hero-content-inset:calc(max(0px,(100vw - var(--site-sidebar-width) - 1400px)/2) + (100vw - var(--site-sidebar-width))*.05)}
+ .archive aside,.rankings-aside{top:24px}
+ #stats-view .stats-header::before{left:-32px;right:-32px}
+ .about-index{top:0}
+ .about-page :is(.about-section,.about-dragon-section,#crown-history-title,#crown-history-start){scroll-margin-top:64px}
+ .skip:focus{position:fixed;top:8px;left:calc(var(--site-sidebar-width) + 8px);z-index:30}
+}
+@media(min-width:1100px) and (max-width:1399px){
+ .archive{grid-template-columns:150px minmax(0,1fr);gap:24px}
+ .season-index{grid-template-columns:repeat(5,1fr)}
+ .archive .toolbar{flex-wrap:wrap}
+ .archive .toolbar .search{flex-basis:100%}
+}
+@media(min-width:1100px) and (prefers-reduced-motion:reduce){header.nav nav :is(a,.nav-section-toggle){transition:none}}
+
+/* One animated ranking disclosure; its links remain available on phones. */
+header.nav nav .nav-ranking-link{display:none}
+header.nav .nav-section{display:block;position:relative;min-width:0}
+header.nav .nav-section-toggle{
+ display:flex;align-items:center;gap:5px;height:34px;padding:0 8px;
+ border:2px solid transparent;background:transparent;color:#c8cbd1;
+ font-size:11px;font-weight:650;cursor:pointer
+}
+header.nav .nav-section-toggle.active{background:#333e50;color:#dbe8ff;border-color:#a8c7ff;box-shadow:inset 0 -4px 0 #1a2537}
+header.nav .nav-section-toggle:hover{background:#3c3f44;color:#fff}
+header.nav .nav-section-marker{display:inline-block;font-size:13px;line-height:1;transition:transform .26s ease}
+header.nav .nav-section.is-open .nav-section-marker{transform:rotate(90deg)}
+header.nav .nav-section-reveal{
+ display:grid;grid-template-rows:0fr;opacity:0;pointer-events:none;
+ transition:grid-template-rows .28s cubic-bezier(.2,.7,.2,1),opacity .2s ease;
+ position:absolute;top:100%;left:50%;transform:translateX(-50%);width:180px;z-index:30
+}
+header.nav .nav-section.is-open .nav-section-reveal{grid-template-rows:1fr;opacity:1;pointer-events:auto}
+header.nav .nav-section-clip{min-height:0;overflow:hidden}
+
+@media(min-width:1100px){
+ header.nav .nav-section-toggle{gap:8px}
+ header.nav .nav-section-reveal{position:static;transform:none;width:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ header.nav .nav-section-reveal,header.nav .nav-section-marker{transition:none}
+}
+header.nav nav .nav-section.nav-section-restoring .nav-section-reveal{transition:none}

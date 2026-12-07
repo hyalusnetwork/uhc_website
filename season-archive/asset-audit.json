@@ -1,35 +1,35 @@
 {
-  "files": 299,
-  "totalBytes": 8734878,
+  "files": 296,
+  "totalBytes": 8763618,
   "pages": [
     {
       "path": "about.html",
-      "bytes": 55211,
+      "bytes": 55603,
       "embeddedImageOccurrences": 0
     },
     {
       "path": "index.html",
-      "bytes": 55217,
+      "bytes": 55609,
       "embeddedImageOccurrences": 0
     },
     {
       "path": "players.html",
-      "bytes": 55304,
+      "bytes": 55696,
       "embeddedImageOccurrences": 0
     },
     {
       "path": "rankings.html",
-      "bytes": 55220,
+      "bytes": 55612,
       "embeddedImageOccurrences": 0
     },
     {
       "path": "stats.html",
-      "bytes": 55235,
+      "bytes": 55627,
       "embeddedImageOccurrences": 0
     },
     {
       "path": "trivia.html",
-      "bytes": 55208,
+      "bytes": 55600,
       "embeddedImageOccurrences": 0
     }
   ],
@@ -38,13 +38,13 @@
   "largest": [
     {
       "path": "player-rankings-data.js",
-      "bytes": 617831,
-      "sha256": "fbd29784a94e47f756708d5623c1a9721f0365cf0c13ce9fa2b1c828cc75b9f5"
+      "bytes": 617842,
+      "sha256": "1336b52918c92edf40be756ae7cd63a3638db644d1f86fdc7e9abfcc6c4907e0"
     },
     {
       "path": "profiles.js",
-      "bytes": 427893,
-      "sha256": "b147b36098dc57fe38844f60c5114dce8b25f95e9c18ce6d15861427d0a7d314"
+      "bytes": 427822,
+      "sha256": "d67d89c4c616336d690bc004e300bd29cde80db15a8dcc6e1a225fff4a4eb343"
     },
     {
       "path": "images/social/seasons.webp",
@@ -53,8 +53,8 @@
     },
     {
       "path": "season-replay-data.js",
-      "bytes": 314609,
-      "sha256": "97b747d2fcad0661a1af86574153bd4a03a79e8c957e9ba92dcce593e7192175"
+      "bytes": 315259,
+      "sha256": "a0cd88715bb8f99d4ff5c81a95623da2cfed15e6934cfb27eab477e978f9d18b"
     },
     {
       "path": "images/hero-season-42.webp",
@@ -87,6 +87,11 @@
       "sha256": "1abcee761f08a25c11eea1144c6e116be3094f58f8c908dbac30a5331884da8b"
     },
     {
+      "path": "ore-theme.css",
+      "bytes": 167028,
+      "sha256": "85be9435e84922bd4edc11f7b5ec1111de6128dcc750475bc6a6ad0ca8593775"
+    },
+    {
       "path": "images/uhc-nether.webp",
       "bytes": 166844,
       "sha256": "06c8035c0fea4333169edf0e086b93459a6db1c8db9fc761af8b7466a7bbf9c0"
@@ -105,11 +110,6 @@
       "path": "images/ranking-wall.svg",
       "bytes": 153297,
       "sha256": "e991e51b926244fd8de1121770d47f12f1290c312fd935fc73b85d772041e8b2"
-    },
-    {
-      "path": "ore-theme.css",
-      "bytes": 152215,
-      "sha256": "e181c8bf3c8cc49b861c21d579b6bbcdfbe1ef8da2ea99e05f7690ea60a34c77"
     },
     {
       "path": "images/hero-season-17.webp",
@@ -145,13 +145,13 @@
     },
     {
       "path": "about.html",
-      "bytes": 55211,
-      "sha256": "2f51c5def68c210dbdd5b4d6a0cdb03bf0b06f24761f33a41ddabd3b6f55a578"
+      "bytes": 55603,
+      "sha256": "b4a1e34ea0b771db24983900aeda5fdb5d52b2f6eaefeaab3e0b34e468f25e4c"
     },
     {
       "path": "app.js",
-      "bytes": 28793,
-      "sha256": "1b3eb9daf31e862936b2a8caa2be24340121b2e09f3071db7717fab03dfdc510"
+      "bytes": 32819,
+      "sha256": "3bb1ae5c5950104f32713ea0a31d9de3b4df8cbc684f404186d94b45d7cfb6e7"
     },
     {
       "path": "assets/027fa89e979783381f7aa39f.webp",
@@ -684,11 +684,6 @@
       "sha256": "715da7d70611fb4c88ab813b18576826a1e6c96579f245d51b37dd70b9e95242"
     },
     {
-      "path": "faces/92.webp",
-      "bytes": 334,
-      "sha256": "7a105a437612d4a701899e1e35234943457eeca7a871a73783bf14ee2e82f21d"
-    },
-    {
       "path": "faces/AdaTheLynn.webp",
       "bytes": 182,
       "sha256": "a023cba05fad603577ef6e245041cd58a5120c12d45d4368209b500650974cbd"
@@ -737,11 +732,6 @@
       "path": "faces/HunterB4ll.webp",
       "bytes": 134,
       "sha256": "538516c2c021f3c3bd407a6567bf857f53cc4ac71666ddf0f897a9881d6606c1"
-    },
-    {
-      "path": "faces/iron_golem.webp",
-      "bytes": 148,
-      "sha256": "4517c5911762c47a8f9eb2e21184b5c861b5e8ed0cac80691fd42f2cc3ae90c5"
     },
     {
       "path": "faces/lava.webp",
@@ -834,24 +824,9 @@
       "sha256": "547cb62a50f8eb34f7338b9ca6b6a81c8aa7685af519ddff9b473f534a35e48b"
     },
     {
-      "path": "faces/wither_skeleton.webp",
-      "bytes": 114,
-      "sha256": "1aae48aff53a1c9573ddfe1039fa5f6babc9d9321739ad48ee5040e4a14ef149"
-    },
-    {
-      "path": "faces/world_border.webp",
-      "bytes": 144,
-      "sha256": "c2dbffc440c3a543545a81bb431f1b7676eecafc0ec1adff4878fb9ece8d5e36"
-    },
-    {
       "path": "faces/zombie.webp",
       "bytes": 156,
       "sha256": "62e4018ac6f83a9fbb88e8dd752a8994364b708c26ba854d3412cac10fa87b42"
-    },
-    {
-      "path": "faces/zombified_piglin.webp",
-      "bytes": 200,
-      "sha256": "526d0f1b62c7695aedd46cbccd347fff89ff3cbcea1e7332e5fb80dff933b78b"
     },
     {
       "path": "faces.js",
@@ -1154,6 +1129,11 @@
       "sha256": "e30a4d4599b5cc1e5db4d4442af300eda24677d143ea84fb97dfc0ef606a9128"
     },
     {
+      "path": "icons/sweet-berries.png",
+      "bytes": 202,
+      "sha256": "eca8f2ed6069b0312031aa215ffea05c0d63575b5768c99308d7694b6c491093"
+    },
+    {
       "path": "icons/sword.webp",
       "bytes": 168,
       "sha256": "e294d64deaf0ef3c351e65b7c854143fc4ae879934dacf3e7bded807cf868e1c"
@@ -1215,8 +1195,8 @@
     },
     {
       "path": "icons.js",
-      "bytes": 23536,
-      "sha256": "bdaeb88e413fb50d0b6862fc87c5d772dbbbd80e2e9a1f69c103b7e3ed9dd74e"
+      "bytes": 23069,
+      "sha256": "df7ae254d3234cb2de5dec5328dc4ae8028f99245ebfb2748bb7050f2828a292"
     },
     {
       "path": "images/end-portal.webp",
@@ -1495,13 +1475,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 55217,
-      "sha256": "913ff7633612f726d1d5755591b63e1ed370325e3ac8cdc1d27bc1240bf9d531"
+      "bytes": 55609,
+      "sha256": "fbede74b3f58582645b4932cebf26edebf63860c0386088860b51b2099368b5d"
     },
     {
       "path": "ore-theme.css",
-      "bytes": 152215,
-      "sha256": "e181c8bf3c8cc49b861c21d579b6bbcdfbe1ef8da2ea99e05f7690ea60a34c77"
+      "bytes": 167028,
+      "sha256": "85be9435e84922bd4edc11f7b5ec1111de6128dcc750475bc6a6ad0ca8593775"
     },
     {
       "path": "player-faces.css",
@@ -1510,8 +1490,8 @@
     },
     {
       "path": "player-rankings-data.js",
-      "bytes": 617831,
-      "sha256": "fbd29784a94e47f756708d5623c1a9721f0365cf0c13ce9fa2b1c828cc75b9f5"
+      "bytes": 617842,
+      "sha256": "1336b52918c92edf40be756ae7cd63a3638db644d1f86fdc7e9abfcc6c4907e0"
     },
     {
       "path": "player-rankings.css",
@@ -1530,8 +1510,8 @@
     },
     {
       "path": "players.html",
-      "bytes": 55304,
-      "sha256": "f72b72a5c455480cbbe12ec50fff37aff948db09eb839f9ca60425ef8d9f32b5"
+      "bytes": 55696,
+      "sha256": "98c2e42dc7d0b0fa699e7d810de60e587e7493d135a521007b1b1a6637db5a04"
     },
     {
       "path": "players.js",
@@ -1550,8 +1530,8 @@
     },
     {
       "path": "profiles.js",
-      "bytes": 427893,
-      "sha256": "b147b36098dc57fe38844f60c5114dce8b25f95e9c18ce6d15861427d0a7d314"
+      "bytes": 427822,
+      "sha256": "d67d89c4c616336d690bc004e300bd29cde80db15a8dcc6e1a225fff4a4eb343"
     },
     {
       "path": "rankings-data.js",
@@ -1565,8 +1545,8 @@
     },
     {
       "path": "rankings.html",
-      "bytes": 55220,
-      "sha256": "1a4831814181ec71f5ad020bcea72539bb8efbc156f999812ed2b20f6771080b"
+      "bytes": 55612,
+      "sha256": "f5808489e5021a4cd38d0536e432f468ac04e3e617ef8593f98217e4940f13ef"
     },
     {
       "path": "rankings.js",
@@ -1575,18 +1555,18 @@
     },
     {
       "path": "season-replay-data.js",
-      "bytes": 314609,
-      "sha256": "97b747d2fcad0661a1af86574153bd4a03a79e8c957e9ba92dcce593e7192175"
+      "bytes": 315259,
+      "sha256": "a0cd88715bb8f99d4ff5c81a95623da2cfed15e6934cfb27eab477e978f9d18b"
     },
     {
       "path": "season-replay.js",
-      "bytes": 13324,
-      "sha256": "efd2acdec44dca9ba392ce8300b7f505a146b4866ac9d187ecb4a7d57b9f0fde"
+      "bytes": 13775,
+      "sha256": "efbb3a6cff684c28c009e90ffbfdf0cf097f300ac6a1a07e7adaaaa8e88453a6"
     },
     {
       "path": "stats-data.js",
-      "bytes": 56960,
-      "sha256": "10ff6bccb32fd21f5cbe70e4b8bf353da8378a673450e188cf377a58b7370ae9"
+      "bytes": 56785,
+      "sha256": "98d018e11bbd6e78ce709d190d6ee251aedc1cd2966de33c2ecef3c4e176025f"
     },
     {
       "path": "stats.css",
@@ -1595,13 +1575,13 @@
     },
     {
       "path": "stats.html",
-      "bytes": 55235,
-      "sha256": "856f890cf0afafb6a4aaffe78028c621d28254d60f4b5cdbd88342c3c3768f7c"
+      "bytes": 55627,
+      "sha256": "92324fe56939c3c677acc6b4bde53578f67b1809159ee1de1c0ab6b12b5084a6"
     },
     {
       "path": "stats.js",
-      "bytes": 41241,
-      "sha256": "92490628eb6e693ec121a3914057b89bfa594385ab99b2e221a7f564cd359275"
+      "bytes": 45635,
+      "sha256": "fe32684f88a11eac21235c87378d1cf5b558add14adfbfb325d6a4337898b81c"
     },
     {
       "path": "steve.webp",
@@ -1625,13 +1605,18 @@
     },
     {
       "path": "trivia.html",
-      "bytes": 55208,
-      "sha256": "7e0714604b5eeff808c6182c78bc761684f9f7e971156d370ad5e60a1d7dc5e4"
+      "bytes": 55600,
+      "sha256": "4b18b96275ae8c07c5aa1fb246fc5fc4a9541b4f50a3d06126db8418370772a8"
     },
     {
       "path": "trivia.js",
       "bytes": 10621,
       "sha256": "4d96a45b9ef6d976129961d3043edf9c7d18c2d1e6b7e7c82e80e2a0c23c4524"
+    },
+    {
+      "path": "wiki-sidebar.css",
+      "bytes": 3494,
+      "sha256": "fd4e598a2973b2a4948c9d04a695149a849120a3192221a8333bedc0b5b47c45"
     }
   ]
 }
