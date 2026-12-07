@@ -41,5 +41,14 @@
  {"id":41,"players":["Toastfish","Happy_Guy555","Karova"],"season":31},
  {"id":42,"players":["TheMachine729","TheUnkn0wnFactor"],"season":11},
  {"id":43,"players":["OyGod","coleam"],"season":13},
- {"id":44,"players":["Happy_Guy555","Toasty_boii","TitaniumGodzilla"],"season":18}
+ {"id":44,"players":["Happy_Guy555","Toasty_boii","TitaniumGodzilla"],"season":18},
+ {"id":45,"players":["Enzo_","THEEXV","HunterB4ll"],"season":38,"hero":true,"width":2560,"height":1440,"source":"2026-12-07T00_16_34.png"},
+ {"id":46,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_18_49.png"},
+ {"id":47,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_20_27.png"},
+ {"id":48,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_22_02.png"},
+ {"id":49,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_25_36.png"},
+ {"id":50,"players":["THEEXV"],"season":38,"hero":true,"width":2560,"height":1369,"source":"2026-12-07_00.28.32.png"},
+ {"id":51,"players":["Enzo_","HunterB4ll"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_30_43.png"},
+ {"id":52,"players":["Enzo_","HunterB4ll"],"season":38,"hero":true,"width":2560,"height":1369,"source":"2026-12-07_00.31.52.png"},
+ {"id":53,"players":["Enzo_","HunterB4ll"],"season":38,"hero":false,"width":2560,"height":1369,"source":"2026-12-07_00.32.37.png"}
 ]

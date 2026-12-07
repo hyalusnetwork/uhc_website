@@ -9,7 +9,7 @@ const categories=actual.seasonGrades.categories;
 const source=(games,score,seasons)=>({
  categories,metrics:actual.seasonGrades.metrics,seasons,
  players:['A','B'].map(name=>({
-  name,games,results:{},
+  name,games,results:Object.fromEntries(Object.keys(actual.seasonGrades.metrics).map(key=>[key,{score,total:0,games,scoredGames:games}])),
   grades:Object.fromEntries(categories.map(category=>[category.id,{score,games}]))
  }))
 });
@@ -45,8 +45,34 @@ assert.equal(a.results.blazeKills.scoredGames,1);
 assert.equal(a.results.blazeKills.score,350/6);
 assert.equal(b.results.blazeKills.score,250/6);
 assert(a.grades['team-contribution'].score>b.grades['team-contribution'].score);
+assert.equal(enabled.modes.all.players[0].grades['team-contribution'].score,
+ (20*80+5*a.grades['team-contribution'].score)/25);
 assert.equal(enabled.modes.classic.players[0].results.blazeKills.games,0);
-assert.equal(enabled.modes.classic.players[0].results.blazeKills.score,50);
+assert.equal(enabled.modes.classic.players[0].results.blazeKills.score,null);
+for(const p of enabled.modes.classic.players){
+ assert.equal(p.grades['team-contribution'].score,80);
+ assert.equal(p.grades.overall.score,80);
+}
+const blazeOnly=buildCombinedRankings(classic,modern,profiles,{
+ 37:{nether:true,end:false,players:{A:{blazeKills:10},B:{blazeKills:0}}}
+});
+assert(Math.abs(blazeOnly.modes.modern.players[0].grades['team-contribution'].score-((1-36.7/300)*20+(36.7/300)*(350/6)))<1e-9);
+assert.equal(blazeOnly.modes.modern.players[0].results.dragonDamage.score,null);
+const withUnknownPlayer={...profiles,allPlayers:[...profiles.allPlayers,{name:'C',history:[{season:37}]}]};
+const anotherSource=source(5,20,[37,38]);
+anotherSource.players.push({...anotherSource.players[1],name:'C'});
+const missing=buildCombinedRankings(classic,anotherSource,withUnknownPlayer,{
+ 37:{nether:true,end:false,players:{A:{blazeKills:10},C:{blazeKills:0}}}
+});
+const missingPlayer=missing.modes.all.players.find(p=>p.name==='B');
+assert.equal(missingPlayer.results.blazeKills.score,null);
+assert.equal(missingPlayer.grades['team-contribution'].score,68);
+assert.equal(missingPlayer.grades.overall.score,68);
+const zeroLater=buildCombinedRankings(classic,modern,profiles,{
+ ...report,38:{nether:true,end:true,players:{A:{blazeKills:0,dragonDamage:0,endCrystals:0},B:{blazeKills:0,dragonDamage:0,endCrystals:0}}}
+});
+assert.equal(zeroLater.modes.all.players[0].grades['team-contribution'].score,enabled.modes.all.players[0].grades['team-contribution'].score);
+assert.equal(zeroLater.modes.all.players[0].results.blazeKills.scoredGames,1);
 const zeroReport={37:{nether:true,end:true,players:{A:{blazeKills:0},B:{blazeKills:0}}}};
 const zero=buildCombinedRankings(classic,modern,profiles,zeroReport);
 assert.equal(zero.objectiveActive.blazeKills,false);
@@ -60,6 +86,14 @@ for(const mode of Object.values(actual.combinedGrades.modes)){
   for(const mark of Object.values(p.grades)){
    if(mark)assert(Number.isFinite(mark.score)&&mark.score>=0&&mark.score<=100);
   }
+ }
+}
+for(const p of actual.combinedGrades.modes.classic.players){
+ const original=actual.classicGrades.players.find(record=>record.name===p.name);
+ if(p.grades['team-contribution'])assert(Math.abs(p.grades['team-contribution'].score-original.grades['team-contribution'].score)<1e-9);
+ if(original.results.wins.score!=null&&original.results.teamKills.score!=null){
+  const expected=(2*original.results.wins.score+original.results.teamKills.score)/3;
+  assert(Math.abs(p.grades['team-contribution'].score-expected)<1e-9,'Classic must retain its established win/team-kill split');
  }
 }
 console.log('Passed combined era weighting, filtered scores, objective exposure, neutral missing/disabled data, all-zero fields, and generated scores.');

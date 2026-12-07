@@ -1,8 +1,9 @@
 const {grade}=require('./season-grades.cjs');
+const {objectiveKeys,teamContributionWeights}=require('./team-contribution-weights.cjs');
 
 const objectiveMetrics={
  blazeKills:{label:'Blazes killed',dimension:'nether'},
- dragonDamage:{label:'Dragon damage',dimension:'end'},
+ dragonDamage:{label:'Dragon damage (HP)',dimension:'end'},
  endCrystals:{label:'End crystals destroyed',dimension:'end'}
 };
 
@@ -42,6 +43,27 @@ function buildCombinedRankings(classic,modern,profiles,report={}){
    scores.get(key)[metric]=100*points/(field.length-1);
   }
  }
+ function objectiveResult(name,seasonIds,metric){
+  const entries=[...objectiveGames].filter(([key])=>{
+   const separator=key.lastIndexOf('|');
+   return key.slice(0,separator)===name&&seasonIds.has(Number(key.slice(separator+1)));
+  });
+  const observed=entries.filter(([,values])=>Number.isFinite(values[metric]));
+  const measured=entries.map(([key])=>scores.get(key)?.[metric]).filter(Number.isFinite);
+  return {total:observed.reduce((sum,[,values])=>sum+values[metric],0),games:observed.length,
+   scoredGames:measured.length,score:measured.length?
+    (250+measured.reduce((sum,value)=>sum+value,0))/(5+measured.length):null};
+ }
+ function objectiveAdjustedTeam(mark,player,source){
+  const results={...player.results};
+  for(const metric of objectiveKeys)results[metric]=objectiveResult(player.name,new Set(source.seasons),metric);
+  const measured=[...source.categories.find(category=>category.id==='team-contribution').metrics,...objectiveKeys]
+   .filter(metric=>Number.isFinite(results[metric]?.score));
+  const weights=teamContributionWeights(measured);
+  if(!objectiveKeys.some(metric=>weights[metric]>0))return mark;
+  const score=measured.reduce((sum,metric)=>sum+weights[metric]*results[metric].score/100,0);
+  return {...mark,score,grade:grade(score)};
+ }
  const objectiveActive=Object.fromEntries(Object.keys(objectiveMetrics).map(metric=>[metric,[...scores.values()].some(row=>Number.isFinite(row[metric]))]));
  const categories=modern.categories.map(category=>({...category}));
  const datasets={classic,modern};
@@ -57,31 +79,19 @@ function buildCombinedRankings(classic,modern,profiles,report={}){
     return [metric,{total:observed.reduce((sum,r)=>sum+r.total,0),games:observed.reduce((sum,r)=>sum+r.games,0)}];
    }));
    const grades=Object.fromEntries(categories.map(category=>{
-    const measured=records.map(player=>player.grades[category.id]).filter(Boolean);
+    const measured=sources.map(source=>{
+     const player=source.players.find(player=>player.name===name);
+     const mark=player?.grades[category.id];
+     if(!mark)return null;
+     return category.id==='team-contribution'?objectiveAdjustedTeam(mark,player,source):mark;
+    }).filter(Boolean);
     const count=measured.reduce((sum,mark)=>sum+mark.games,0);
     const score=count?measured.reduce((sum,mark)=>sum+mark.score*mark.games,0)/count:null;
     return [category.id,score==null?null:{score,games:count,grade:grade(score),provisional:count<5}];
    }));
    const selectedSeasons=new Set(sources.flatMap(source=>source.seasons));
    for(const metric of Object.keys(objectiveMetrics)){
-    const entries=[...objectiveGames].filter(([key])=>{
-     const separator=key.lastIndexOf('|');
-     return key.slice(0,separator)===name&&selectedSeasons.has(Number(key.slice(separator+1)));
-    });
-    const observed=entries.filter(([,values])=>Number.isFinite(values[metric]));
-    const measured=entries.map(([key])=>scores.get(key)?.[metric]).filter(Number.isFinite);
-    // Five neutral prior appearances keep a single objective game modest.
-    results[metric]={total:observed.reduce((sum,[,values])=>sum+values[metric],0),games:observed.length,
-     scoredGames:measured.length,score:(250+measured.reduce((sum,value)=>sum+value,0))/(5+measured.length)};
-   }
-   const team=grades['team-contribution'];
-   if(team){
-    const blazeWeight=objectiveActive.blazeKills?10:0;
-    const dragonWeight=objectiveActive.dragonDamage?6:0;
-    const crystalWeight=objectiveActive.endCrystals?4:0;
-    team.score=team.score*(100-blazeWeight-dragonWeight-crystalWeight)/100+
-     (blazeWeight*results.blazeKills.score+dragonWeight*results.dragonDamage.score+crystalWeight*results.endCrystals.score)/100;
-    team.grade=grade(team.score);
+    results[metric]=objectiveResult(name,selectedSeasons,metric);
    }
    const complete=categories.every(category=>grades[category.id]);
    const score=complete?categories.reduce((sum,category)=>sum+grades[category.id].score*category.overallWeight/100,0):null;
@@ -111,6 +121,15 @@ function buildCombinedRankings(classic,modern,profiles,report={}){
   modes[mode]={seasons:sources.flatMap(source=>source.seasons),players};
  }
  return {categories,metrics:{...modern.metrics,...objectiveMetrics},modes,objectiveActive,
+  teamWeightExamples:Object.fromEntries(['classic','modern'].map(era=>{
+   const category=datasets[era].categories.find(category=>category.id==='team-contribution');
+   const base=category.metrics;
+   const objectives=objectiveKeys.filter(metric=>modes[era].players.some(player=>player.results[metric].scoredGames>0));
+   return [era,Object.fromEntries(['all','blaze','none'].map(example=>{
+    const active=objectives.filter(metric=>example==='all'||example==='blaze'&&metric==='blazeKills');
+    return [example,active.length?teamContributionWeights([...base,...active]):category.weights];
+   }))];
+  })),
   eraCategories:{classic:classic.categories,modern:modern.categories}};
 }
 

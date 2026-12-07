@@ -76,6 +76,27 @@ input::placeholder{color:#a9afb8}
 .grade-cutoffs dt{font-weight:750}
 .grade-cutoffs dd{margin:0;color:#c8cdd6;font-size:12px}
 .grade-dialog-body .grade-dialog-note{font-size:12px}
+#season-grade-dialog{width:min(900px,calc(100% - 24px))}
+.grade-dialog-body [hidden]{display:none!important}
+.ranking-weight-scenario{margin-bottom:18px;padding:12px 14px;border-left:3px solid #a8c7ff;background:#293344}
+.ranking-weight-scenario label{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-weight:600}
+#ranking-objective-example{max-width:100%;min-height:40px;border:0;box-shadow:none;background:transparent;color:var(--cream);font:inherit;font-size:12px;padding:6px 26px 10px 10px}
+#ranking-objective-example option{background:#394454;color:#f5f7fa}
+.grade-dialog-body .ranking-weight-scenario p{font-size:12px;margin:7px 0 0}
+.ranking-era-weight-panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.ranking-era-weight-card{min-width:0;background:#252c36;border:1px solid #566274;border-bottom:4px solid #111720}
+.ranking-era-weight-card header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:#354258;border-bottom:1px solid #64748b}
+.ranking-era-weight-card h4{margin:0;font-size:16px}
+.ranking-era-weight-card header>span{font-size:12px;color:#c8d8ee;white-space:nowrap}
+.ranking-era-weight-card ul{list-style:none;margin:0;padding:0 14px}
+.ranking-era-weight-card li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 12px;min-height:76px;padding:10px 0;border-bottom:1px solid #435064}
+.ranking-era-weight-card li:last-child{border-bottom:0}
+.ranking-era-weight-card li b{display:block;font-size:13px;font-weight:600}
+.ranking-era-weight-card li small{display:block;color:var(--muted);font-size:11px;line-height:1.4}
+.ranking-era-weight-card li strong{color:#c3d8ff;font-variant-numeric:tabular-nums}
+.ranking-era-weight-card .weight-unavailable{opacity:.45}
+#season-grade-objectives{margin-top:14px;font-size:12px;border-top:1px solid #485261;padding-top:10px}
+#season-grade-objectives summary{cursor:pointer;color:#c3d8ff;font-weight:600}
 .season-grade-table-wrap{overflow:auto;border:2px solid #62666e;border-bottom:5px solid #0b0c0e;background:#242629}
 :is(#season-grade-table,#ranking-history-table){width:100%;min-width:520px;border-collapse:collapse;font-variant-numeric:tabular-nums}
 :is(#season-grade-table,#ranking-history-table) :is(th,td){padding:11px 14px;text-align:left;white-space:nowrap;border-bottom:1px solid #474a4f}

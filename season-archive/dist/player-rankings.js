@@ -78,32 +78,7 @@ function renderSeasonGrades(hash){
   button.classList.toggle('active',active);
   button.setAttribute('aria-pressed',String(active));
  }
- const helpLabel=overall?'How the tiers work':`How ${category.label} is scored`;
- $('season-grade-help-label').textContent=helpLabel;
- $('season-grade-dialog-label').textContent=helpLabel.toUpperCase();
- $('season-grade-method-name').textContent=category.label;
- const eraWeights=era==='all'?['classic','modern']:[era];
- const weightRows=overall?categories.map(item=>[item.label,item.overallWeight]):
-  eraWeights.flatMap(key=>{
-   const item=combined.eraCategories[key].find(item=>item.id===category.id);
-   return item.metrics.map(metric=>[(key==='classic'?'Classic · ':'Modern · ')+metrics[metric].label,item.weights[metric]]);
-  });
- $('season-grade-weights').innerHTML=weightRows.map(([label,weight],index)=>{
-  const contents='<span>'+label+'</span><strong>'+Number(weight.toFixed(1))+'%</strong><span class="grade-weight-track" aria-hidden="true"><i style="width:'+weight+'%"></i></span>';
-  return overall?'<li class="grade-weight-item"><button type="button" class="ranking-bevel grade-weight-tile" data-grade-target="'+categories[index].id+'">'+contents+'</button></li>':
-   '<li class="grade-weight-item"><div class="grade-weight-tile grade-weight-static">'+contents+'</div></li>';
- }).join('');
- const objectives=category.id==='team-contribution'?
-  ' Blaze kills are a separate contribution for gathering potion materials. Once measured records are available, they receive 10% of Team Contribution. End objectives receive up to 10%, split 60% Dragon damage and 40% crystals. These shares come from the existing Team Contribution score. Disabled dimensions, missing records, and all-zero objective fields add no evidence. Objective ratings start at 50 with five neutral prior games, so limited opportunities have a modest effect. ' + (Object.values(combined.objectiveActive).some(Boolean)?'Objective records are included where usable comparisons exist.':'No objective records have been imported yet.'):
-  '';
- const explanation=category.id==='survival'?
-  'Lower PvE damage and fewer PvE deaths earn higher scores. Ironman rewards staying untouched. Self-inflicted deaths count as PvE. Disconnects and disqualifications are excluded from the PvE death rate.':
-  category.id==='combat'?'More enemy damage and enemy kills earn higher scores. Player combat is measured here.':
-  category.id==='team-contribution'?'Wins, avoiding friendly fire, and mining support your team. Classic uses recorded wins and team kills. Modern also measures friendly damage and ore mined.':
-  'Overall is 30% PvE Survival, 30% Enemy Combat, and 40% Team Contribution.';
- $('season-grade-explanation').textContent=explanation+objectives;
- $('season-grade-era-method').textContent=
-  'First, each stat is compared with players in the same season. Ties earn half credit. Each era produces a category score from its recorded stats. The weights shown for each era total 100% independently. In All seasons, the two era scores are averaged using your comparable game counts in that category. For example, 20 Classic games and 5 Modern games give that category an 80/20 split. Overall then combines the category scores. Missing stats are omitted and the available weights are rescaled within the era.';
+ renderRankingHelp(combined,era,category,overall);
  const {key,descending}=gradeSort;
  const sortValue=player=>{
   if(key==='player')return player.name;
@@ -146,12 +121,66 @@ function renderSeasonGrades(hash){
   }).join('')||`<tr><td colspan="${headers.length}">No players match this search.</td></tr>`}</tbody>`;
  if(!$('ranking-history-view').hidden)renderRankingHistory();
 }
+let rankingHelpContext;
+function renderRankingHelp(combined,era,category,overall){
+ rankingHelpContext={combined,era,category,overall};
+ const {categories,metrics}=combined;
+ const helpLabel=overall?'How the tiers work':`How ${category.label} is scored`;
+ $('season-grade-help-label').textContent=helpLabel;
+ $('season-grade-dialog-label').textContent=helpLabel.toUpperCase();
+ $('season-grade-method-name').textContent=category.label;
+ const eraWeights=era==='all'?['classic','modern']:[era];
+ const team=category.id==='team-contribution';
+ $('season-grade-weights').hidden=!overall;
+ $('ranking-era-weight-panels').hidden=overall;
+ $('ranking-weight-scenario').hidden=!team;
+ const weightRows=overall?categories.map(item=>[item.label,item.overallWeight]):
+  eraWeights.flatMap(key=>{
+   const item=combined.eraCategories[key].find(item=>item.id===category.id);
+   return item.metrics.map(metric=>[(key==='classic'?'Classic · ':'Modern · ')+metrics[metric].label,item.weights[metric]]);
+  });
+ $('season-grade-weights').innerHTML=weightRows.map(([label,weight],index)=>{
+  const contents='<span>'+label+'</span><strong>'+Number(weight.toFixed(1))+'%</strong><span class="grade-weight-track" aria-hidden="true"><i style="width:'+weight+'%"></i></span>';
+  return overall?'<li class="grade-weight-item"><button type="button" class="ranking-bevel grade-weight-tile" data-grade-target="'+categories[index].id+'">'+contents+'</button></li>':
+   '<li class="grade-weight-item"><div class="grade-weight-tile grade-weight-static">'+contents+'</div></li>';
+ }).join('');
+ if(!overall){
+  const example=$('ranking-objective-example').value||'all';
+  const descriptions={wins:'Credited team wins',friendlyDamage:'Less friendly damage earns more credit',teamKills:'Fewer teammate kills earns more credit',blazeKills:'Potion-material gathering',dragonDamage:'Damage dealt to the Ender Dragon'};
+  $('ranking-era-weight-panels').innerHTML=eraWeights.map(key=>{
+   const item=combined.eraCategories[key].find(item=>item.id===category.id);
+   const objectiveKeys=team?['blazeKills','dragonDamage','endCrystals']:[];
+   const active=objectiveKeys.filter(metric=>example!=='none'&&(example!=='blaze'||metric==='blazeKills')&&
+    combined.modes[key].players.some(player=>player.results[metric]?.scoredGames>0));
+
+   const keys=team?['wins','friendlyDamage','teamKills','diamondOre','goldOre',...objectiveKeys]:item.metrics;
+   return `<section class="ranking-era-weight-card"><header><h4>${key==='classic'?'Classic Era':'Modern Era'}</h4><span>Total 100%</span></header><ul>${keys.map(metric=>{
+    const isObjective=objectiveKeys.includes(metric);
+    const available=isObjective?active.includes(metric):item.metrics.includes(metric);
+    const weight=available?(team?combined.teamWeightExamples[key][example][metric]||0:item.weights[metric]):0;
+    const label=metric==='dragonDamage'?'Ender Dragon damage':metric==='endCrystals'?'End crystals destroyed':metrics[metric].label;
+    return `<li class="${available?'':'weight-unavailable'}"><span><b>${label}</b>${descriptions[metric]?`<small>${descriptions[metric]}</small>`:''}</span><strong title="${available?weight+'%':'Unavailable in this example'}">${available?Number(weight.toFixed(2))+'%':'—'}</strong><span class="grade-weight-track" aria-hidden="true"><i style="width:${weight}%"></i></span></li>`;
+   }).join('')}</ul></section>`;
+  }).join('');
+ }
+ const explanation=category.id==='survival'?
+  'Fewer PvE hearts lost and fewer PvE deaths earn higher scores. Self-inflicted deaths count as PvE; disconnects and disqualifications are excluded from the death rate. Combat-related environmental damage and pearl costs are excluded from PvE damage. Ironman rewards staying untouched; disqualification forfeits it.':
+  category.id==='combat'?'Enemy damage includes regular and absorption hearts. Enemy kills exclude teammate kills. Higher results earn higher scores.':
+  category.id==='team-contribution'?'Modern uses wins (33.3%), avoiding friendly fire (30%), and resources (36.7%). Classic retains wins (66.7%) and team kills (33.3%). Diamond ore, Gold ore and Blaze kills share the gathering portion equally. Dragon damage and crystals use 6% and 4% when available; gathering shares the remainder. Within a group, missing stats share their weight with the remaining stats. Entirely unavailable groups are omitted and the remaining groups rescaled. Dead or disconnected winning teammates receive win credit; disqualified players do not.':
+  'Overall combines PvE Survival (30%), Enemy Combat (30%), and Team Contribution (40%). Material tiers show relative standing within the selected era filter and ranking category.';
+ $('season-grade-explanation').textContent=explanation;
+ const objectives=category.id==='team-contribution';
+ $('season-grade-objectives').hidden=!objectives;
+ $('season-grade-era-method').textContent=
+  'Each stat compares players in the same season; ties earn half credit. All seasons combines each category’s era scores by comparable game count. For example, 20 Classic games and 5 Modern games give that category an 80/20 split.';
+}
 let historySort={key:'grade',descending:true};
 function renderRankingHistory(){
  const history=playerRankingData.history;
  const index=Number($('ranking-history-season').value);
  const snapshot=history[index];
  if(!snapshot)return;
+ renderRankingHelp(playerRankingData.combinedGrades,'all',{id:'overall',label:'Overall'},true);
  $('ranking-history-previous').disabled=index===0;
  $('ranking-history-next').disabled=index===history.length-1;
  $('season-grades-meta').textContent=`Rankings through Season ${snapshot.season} · Five appearances required`;
@@ -239,6 +268,10 @@ function initializeRankingHistory(){
 function initializePlayerRankings(){
  initializeRankingHistory();
  const gradeDialog=$('season-grade-dialog');
+ $('ranking-objective-example').addEventListener('change',()=>{
+  const {combined,era,category,overall}=rankingHelpContext;
+  renderRankingHelp(combined,era,category,overall);
+ });
  $('ranking-era-filter').addEventListener('change',()=>{
   const suffix=gradeSort.category==='overall'?'':'-'+gradeSort.category;
   const hash='#rankings-players'+suffix;
@@ -300,7 +333,9 @@ function initializePlayerRankings(){
  const button=event.target.closest('[data-grade-target]');if(!button)return;
  const category=button.dataset.gradeTarget;
  const base=getRankingsMode(location.hash)==='players'?rankingModeHashes.players:rankingModeHashes.grades;
- gradeDialog.close();location.hash=base+'-'+category;
+ gradeDialog.close();
+ if(!$('ranking-history-view').hidden)$('ranking-history-toggle').click();
+ location.hash=base+'-'+category;
  requestAnimationFrame(()=>document.querySelector('#season-grade-categories [data-grade-category="'+category+'"]')?.focus({preventScroll:true}));
  });
  $('season-grade-search').addEventListener('input',()=>{

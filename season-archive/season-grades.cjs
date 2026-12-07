@@ -1,16 +1,17 @@
 const {isAdministrativeDeath,isRecordedDeath}=require('./death-types.cjs');
+const {baseWeights,teamContributionWeights}=require('./team-contribution-weights.cjs');
 
 const categories=[
  {id:'survival',label:'PvE Survival',overallWeight:30,metrics:['pveDamage','pveDeaths','ironman'],
   weights:{pveDamage:42.5,pveDeaths:42.5,ironman:15},
   explanation:'Fewer regular hearts lost to mobs, environmental hazards, or other non-combat damage earns a higher damage score. Combat-related fire and lava, confirmed combat falls, and Ender Pearl damage are excluded. A lower PvE death rate earns a higher death score. Self-inflicted deaths count as PvE. The death rate omits disconnects and disqualifications. Earning Ironman more often improves the Ironman score. Disqualification forfeits Ironman credit.'},
  {id:'combat',label:'Enemy Combat',overallWeight:30,metrics:['enemyDamage','enemyKills'],
-  weights:{enemyDamage:60,enemyKills:40},
+  weights:{enemyDamage:65,enemyKills:35},
   explanation:'More damage and more kills against opponents earn higher scores. Damage includes regular and absorption hearts. Teammate damage and team kills count under Team Contribution.'},
  {id:'team-contribution',label:'Team Contribution',overallWeight:40,
   metrics:['wins','friendlyDamage','teamKills','diamondOre','goldOre'],
-  weights:{wins:100/3,friendlyDamage:100/6,teamKills:100/6,diamondOre:100/6,goldOre:100/6},
-  explanation:'Match Results, Friendly Fire, and Mining each count for one third. Match Results uses win rate in games with a known winner. Eliminated and disconnected players still receive credit for a team win. Disqualification forfeits win credit. Friendly Fire rewards fewer teammate kills and fewer regular and absorption hearts dealt to teammates in team games. Mining rewards more diamond and gold ore mined.'}
+  weights:baseWeights,
+  explanation:'Team Contribution uses wins (33.3%), avoiding friendly fire (30%), and resources (36.7%). Objectives share the resource portion with mining. Missing groups are omitted and the remaining weights rescaled. Eliminated and disconnected winning teammates receive win credit; disqualification forfeits it.'}
 ];
 const metrics={
  pveDamage:{label:'PvE hearts lost',lower:true},
@@ -32,9 +33,10 @@ function buildSeasonGrades(data,seasons,seasonIds,options={}){
  const excluded=new Set(options.excludeMetrics||[]);
  const activeMetrics=Object.fromEntries(Object.entries(metrics).filter(([key])=>!excluded.has(key)));
  const activeCategories=categories.map(category=>{
-  const included=category.metrics.filter(key=>!excluded.has(key));
-  const total=included.reduce((sum,key)=>sum+category.weights[key],0);
-  return {...category,metrics:included,weights:Object.fromEntries(included.map(key=>[key,100*category.weights[key]/total])),
+  const configured=options.classic&&category.id==='team-contribution'?{wins:2,teamKills:1}:category.weights;
+  const included=category.metrics.filter(key=>!excluded.has(key)&&configured[key]!=null);
+  const total=included.reduce((sum,key)=>sum+configured[key],0);
+  return {...category,metrics:included,weights:category.id==='team-contribution'&&!options.classic?teamContributionWeights(included):Object.fromEntries(included.map(key=>[key,100*configured[key]/total])),
    explanation:options.classic?({
     survival:'Lower PvE death rates and more Ironman awards earn higher grades. Self-inflicted deaths count as PvE. Disconnects and disqualifications count as deaths in the recorded results but are excluded from this PvE-specific rate, just as in Modern. Disqualification forfeits Ironman. Damage is unavailable and omitted.',
     combat:'More enemy kills earn higher grades relative to peers in the same season. Team kills are excluded. Damage is unavailable and omitted.',
@@ -101,8 +103,9 @@ function buildSeasonGrades(data,seasons,seasonIds,options={}){
   }));
   const grades=Object.fromEntries(activeCategories.map(category=>{
    const measured=category.metrics.filter(key=>results[key].score!==null);
-   const weight=measured.reduce((sum,key)=>sum+category.weights[key],0);
-   const score=weight?measured.reduce((sum,key)=>sum+results[key].score*category.weights[key]/weight,0):null;
+   const weights=category.id==='team-contribution'&&!options.classic?teamContributionWeights(measured):category.weights;
+   const weight=measured.reduce((sum,key)=>sum+weights[key],0);
+   const score=weight?measured.reduce((sum,key)=>sum+results[key].score*weights[key]/weight,0):null;
    const comparableGames=games.filter(game=>category.metrics.some(key=>Number.isFinite(game.scores[key]))).length;
    return [category.id,score===null?null:{score,grade:grade(score),
     games:comparableGames,provisional:comparableGames<5}];

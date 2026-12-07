@@ -5,6 +5,12 @@ eval(harness+`
   await send('Page.navigate',{url:pathToFileURL(path.resolve(__dirname,file)).href+'#player-Toasty_boii'});await pause(800);
   const images=await send('Runtime.evaluate',{expression:"Promise.all(window.UHC_PROFILE_PHOTOS.filter(p=>p.id>=40&&p.id<=44).map(async p=>{const image=new Image();image.src=p.src;await image.decode();return {id:p.id,season:p.season,width:image.naturalWidth,height:image.naturalHeight}}))",awaitPromise:true,returnByValue:true});
   assert(!images.exceptionDetails,'All five new images decode');assert.equal(images.result.value.length,5);assert(images.result.value.every(p=>p.width>0&&p.height>0));
+  const s38=await send('Runtime.evaluate',{expression:"Promise.all(window.UHC_PROFILE_PHOTOS.filter(p=>p.id>=45&&p.id<=53).map(async p=>{const image=new Image();image.src=p.src;await image.decode();return {id:p.id,season:p.season,hero:p.hero,width:image.naturalWidth,height:image.naturalHeight,players:p.players,inHero:[...document.querySelectorAll('.hero-photo-group')].map(g=>[...g.querySelectorAll('img')].some(i=>i.src===image.src))}}))",awaitPromise:true,returnByValue:true});
+  assert(!s38.exceptionDetails,'All nine S38 images decode');assert.equal(s38.result.value.length,9);
+  for(const photo of s38.result.value){assert.equal(photo.season,38);assert.equal(photo.width,2560);assert([1369,1440].includes(photo.height));assert(photo.inHero.length>0&&photo.inHero.every(included=>included===photo.hero),'Explicit hero selection and shared source: '+photo.id);}
+  const tags=await evaluate("Object.fromEntries(['Enzo_','THEEXV','HunterB4ll'].map(name=>[name,photosForPlayer({name}).filter(p=>p.id>=45&&p.id<=53).map(p=>p.id).sort((a,b)=>a-b)]))");
+  assert.deepEqual(tags,{Enzo_:[45,46,47,48,49,51,52,53],THEEXV:[45,50],HunterB4ll:[45,51,52,53]});
+  assert.deepEqual(s38.result.value.filter(p=>p.hero).map(p=>p.id),[45,50,52]);
   for(const width of [390,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});await pause(100);
    for(const [season,id,people] of [[30,40,6],[18,44,3]]){
