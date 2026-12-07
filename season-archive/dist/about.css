@@ -77,6 +77,7 @@
 
 .about-crown-body{min-width:0}
 #about-view .crown-history-button{--control-face:#655033;display:inline-flex;align-items:center;gap:10px;margin-top:24px;min-height:44px}
+#about-view .about-crown-intro>.crown-history-button{display:flex;width:fit-content;max-width:100%;margin-inline:auto}
 .crown-history-button img,.crown-history-token{image-rendering:pixelated}
 .crown-history{--line-gold:#c29f5b;display:grid;gap:14px;min-width:0}
 .crown-history-heading{display:flex;justify-content:space-between;align-items:end;gap:8px}

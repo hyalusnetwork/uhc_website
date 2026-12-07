@@ -1,6 +1,6 @@
 const fs=require('node:fs');
 const section=(id,n,label,title,body)=>`<section id="about-${id}" class="about-section"><div class="about-section-title"><span>${n} /</span><div><p class="eyebrow">${label}</p><h2>${title}</h2></div></div>${body}</section>`;
-const img=(name,size=64)=>`<img src="icons/${name}.webp" width="${size}" height="${size}" alt="">`;
+const img=(name,size=64)=>`<img src="${name.includes('/')?name:'icons/'+name+'.webp'}" width="${size}" height="${size}" alt="">`;
 const principle=(icon,title,text)=>`<article>${img(icon,44)}<div><h3>${title}</h3><p>${text}</p></div></article>`;
 const rule=(n,title,text)=>`<article><span>${n}</span><div><h3>${title}</h3><p>${text}</p></div></article>`;
 const mode=(icon,label,title,text,extra='')=>`<article class="${extra}"><div class="about-mode-art">${img(icon,76)}</div><div><p class="eyebrow">${label}</p><h3>${title}</h3>${text}</div></article>`;
@@ -15,12 +15,12 @@ const gallery=`<section id="about-game" class="about-section about-gallery" aria
     <div class="about-slate"><p class="eyebrow">SURVIVAL &amp; VICTORY</p>
       ${principle('apple','Healing','Golden Apples and Health Potions restore health. A full hunger bar won’t. Strength and Regeneration Potions cannot be crafted.')}
       ${principle('diamond-sword','Winning as a Team','The last team with a living player wins. All teammates share the win, even those who died.')}
-      ${principle('helmet','The Ironman Award','The last player to take damage earns Ironman.')}
+      ${principle('armor','The Ironman Award','The last player to take damage earns Ironman.')}
     </div>
     <div class="about-slate" inert><p class="eyebrow">MATCH SETTINGS</p>
-      ${principle('diamond-block','World Border','The border sets the playable area and gradually shrinks during the match, bringing players closer together.')}
+      ${principle('faces/pve-world-border.webp','World Border','The border sets the playable area and gradually shrinks during the match, bringing players closer together.')}
       ${principle('ender-eye','Locator Bar','The locator bar starts off. When it activates later in the match, markers show the direction of other players.')}
-      ${principle('armor','Grace Period','At the start, players have time to gather supplies and prepare before PvP begins.')}
+      ${principle('golden-sword','Grace Period','At the start, players have time to gather supplies and prepare before PvP begins.')}
     </div>
   </div>
   <button class="about-slate-arrow about-slate-prev" type="button" data-slate-step="-1" aria-label="Previous rules panel" hidden><span aria-hidden="true"></span></button>
@@ -30,7 +30,7 @@ let html=`<section id="about-view" class="about-page" hidden>
 <header class="about-hero"><div><p class="eyebrow">RULES, TRADITIONS &amp; GAMEMODES</p><h1>About Hyalus <em>UHC.</em></h1></div><div class="about-heart-art" aria-hidden="true"><img src="hardcore-heart.webp" width="180" height="180" alt=""></div></header>
 <nav class="about-index" aria-label="About sections"><a class="about-bevel" href="#about-game"><span aria-hidden="true">01</span>The Essentials</a><a class="about-bevel" href="#about-crown"><span aria-hidden="true">02</span>The Crown</a><a class="about-bevel" href="#about-modes"><span aria-hidden="true">03</span>Special Gamemodes</a></nav>
 ${gallery}
-<section id="about-crown" class="about-section about-crown-section"><div class="about-crown-intro"><div class="about-section-title"><span>02 /</span><div><p class="eyebrow">A TRADITION SINCE SEASON 1</p><h2>The Crown.</h2></div></div><p class="about-lead">A match ends.<br>The title lives on.</p><p>The Crown follows its holder from season to season. It can pass <strong>only once per season.</strong></p><div class="about-crown-art" aria-hidden="true">${img('crown',168)}<span>ONE TITLE. A LONG HISTORY.</span></div></div><div class="about-crown-body"><div class="about-crown-guide" id="crown-rules">${rule('01','Defeat the holder.','Kill the Crown holder in PVP and the Crown passes to you.')}${rule('02','Survive to keep it.','If the holder survives, they retain the Crown. If they miss consecutive matches, it transfers retroactively in the first match they missed.')}${rule('03','If the world claims the holder…','When the holder dies outside combat, the Crown goes to a winner who is still alive. Ties are resolved in this order:')}<ol class="about-tiebreakers"><li>Most kills</li><li>Most health</li><li>Most damage dealt to players</li><li>Coin flip</li></ol><button class="about-bevel crown-history-button" type="button" id="crown-history-start" aria-controls="crown-history"><img src="icons/crown.webp" width="22" height="14" alt=""> Watch Crown History</button></div>
+<section id="about-crown" class="about-section about-crown-section"><div class="about-crown-intro"><div class="about-section-title"><span>02 /</span><div><p class="eyebrow">A TRADITION SINCE SEASON 1</p><h2>The Crown.</h2></div></div><p>The Crown follows its holder from season to season. It can pass <strong>only once per season.</strong></p><div class="about-crown-art" aria-hidden="true">${img('crown',168)}<span>ONE TITLE. A LONG HISTORY.</span></div><button class="about-bevel crown-history-button" type="button" id="crown-history-start" aria-controls="crown-history"><img src="icons/crown.webp" width="22" height="14" alt=""> Watch Crown History</button></div><div class="about-crown-body"><div class="about-crown-guide" id="crown-rules">${rule('01','Defeat the holder.','Kill the Crown holder in PVP and the Crown passes to you.')}${rule('02','Survive to keep it.','If the holder survives, they retain the Crown. If they miss consecutive matches, it transfers retroactively in the first match they missed.')}${rule('03','If the world claims the holder…','When the holder dies outside combat, the Crown goes to a winner who is still alive. Ties are resolved in this order:')}<ol class="about-tiebreakers"><li>Most kills</li><li>Most health</li><li>Most damage dealt to players</li><li>First Damage</li><li>Coin flip</li></ol></div>
   <div id="crown-history" class="crown-history" hidden>
     <header class="crown-history-heading"><div><p class="eyebrow">THE LINE OF SUCCESSION</p><h3 id="crown-history-title" tabindex="-1">Crown History</h3></div><span id="crown-history-progress"></span></header>
     <div class="crown-history-event" aria-live="off"><strong id="crown-history-event-title"></strong><p id="crown-history-reason"></p></div>

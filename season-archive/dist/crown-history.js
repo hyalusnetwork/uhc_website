@@ -17,8 +17,8 @@
   const death=season.players?.find(p=>p.name===former&&p.type==='PVE')?.death;
   let description=crown.method||'No transfer reason was recorded.';
   if(!changed){
-   if(/did not play/i.test(description))description='The holder did not play. The Crown stayed with them.';
-   else if(/did not die/i.test(description))description='The holder survived. The Crown stayed with them.';
+   if(/did not play/i.test(description))description='The holder did not play. The Crown stayed with him.';
+   else if(/did not die/i.test(description))description='The holder survived. The Crown stayed with him.';
   }else if(death&&/winner/i.test(description)){
    description=`${former} ${death.replace(/[.!]$/,'')}. Awarded to ${crown.name}: ${description}.`;
   }
@@ -113,7 +113,7 @@
   timer=setTimeout(step<events.length?tick:finish,event.changed?1700:1000);
  }
  function run(){
-  stop();rules.hidden=true;view.hidden=false;replay.hidden=true;skip.hidden=false;
+  stop();start.hidden=true;rules.hidden=true;view.hidden=false;replay.hidden=true;skip.hidden=false;
   title.parentElement.setAttribute('aria-live','off');
   grid.replaceChildren();trail.removeAttribute('d');token.hidden=true;
   cards=[];visited=0;step=0;viewport.scrollTop=0;
@@ -121,7 +121,7 @@
  }
  start.addEventListener('click',run);replay.addEventListener('click',run);
  back.addEventListener('click',()=>{
-  stop();view.hidden=true;rules.hidden=false;focusControl(start);
+  stop();view.hidden=true;rules.hidden=false;start.hidden=false;focusControl(start);
  });
  skip.addEventListener('click',()=>{
   stop();

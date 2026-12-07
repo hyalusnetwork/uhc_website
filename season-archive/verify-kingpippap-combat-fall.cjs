@@ -1,0 +1,32 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const before=JSON.parse(fs.readFileSync('../../analysis/damage-fixes-2026-12-07/kingpippap-before.json','utf8'));
+const report=JSON.parse(fs.readFileSync('season-39-report.json','utf8'));
+const window={};
+for(const name of ['profiles','stats-data','player-rankings-data','season-replay-data'])vm.runInNewContext(fs.readFileSync('dist/'+name+'.js','utf8'),{window});
+const close=(a,b)=>assert(Math.abs(a-b)<1e-7,`${a} != ${b}`);
+const old=before.report.players.KingPipPap.damage,now=report.players.KingPipPap.damage;
+close(old.red.pve-now.red.pve,2.2);close(now.red.pvpEnvironment-old.red.pvpEnvironment,2.2);
+assert.deepEqual(now.yellow,old.yellow);
+for(const field of ['dealt','taken','friendlyDealt','friendlyTaken'])close(now.red[field],old.red[field]);
+close(now.red.pve+now.red.pvpEnvironment,old.red.pve+old.red.pvpEnvironment);
+close(now.breakdown.pve.find(e=>e.name==='Falling')?.red||0,old.breakdown.pve.find(e=>e.name==='Falling').red-2.2);
+close(now.breakdown.pvpEnvironment.find(e=>e.name==='Falling').red,2.2);
+for(const name of Object.keys(report.players))if(name!=='KingPipPap')assert.deepEqual(report.players[name],before.report.players[name],name+' unchanged');
+const bio=window.UHC_PROFILES.profiles.find(p=>p.name==='KingPipPap').history.find(h=>h.season===39).damage;
+close(bio.red.pve,now.red.pve);close(bio.red.pvpEnvironment,now.red.pvpEnvironment);
+const ranking=window.UHC_PLAYER_RANKINGS.seasonGrades.players.find(p=>p.name==='KingPipPap');
+close(before.ranking.results.pveDamage.total-ranking.results.pveDamage.total,2.2);
+assert(ranking.results.pveDamage.score>=before.ranking.results.pveDamage.score);
+const tables=window.UHC_STATS.tables;
+for(const [id,delta] of [['mob-damage',-2.2],['pvp-environment',2.2]]){
+ const oldTable=before.stats.find(t=>t.id===id),table=tables.find(t=>t.id===id);
+ close(table.rows.reduce((n,r)=>n+r[1],0)-oldTable.rows.reduce((n,r)=>n+r[1],0),delta);
+ const amount=t=>t.breakdown.Falling.find(r=>r[0]==='KingPipPap')?.[1]||0;
+ close(amount(table)-amount(oldTable),delta);
+}
+const fall=window.UHC_REPLAYS[39].events.filter(e=>e.kind==='damage'&&e.name==='KingPipPap'&&e.source==='minecraft:fall'&&Math.abs(e.t-4875.359)<.002);
+assert.equal(fall.length,1);assert.equal(fall[0].category,'pvp-environment');assert.equal(fall[0].combat,true);assert.equal(fall[0].causedBy,'Enzo_');
+const {correctModernReport}=require('./modern-damage-corrections.cjs');
+assert.deepEqual(correctModernReport(structuredClone(report)),report,'Idempotent');
+assert.deepEqual(correctModernReport(structuredClone(before.report)),report,'Reapplying from the previous report transfers only the confirmed hit');
+console.log(`Passed KingPipPap Stats/Bios/Rankings/replay classification; other players and damage conserved. Ranking PvE hearts: ${before.ranking.results.pveDamage.total} -> ${ranking.results.pveDamage.total}`);

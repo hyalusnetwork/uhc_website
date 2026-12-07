@@ -6,6 +6,8 @@ const window={};
 vm.runInNewContext(fs.readFileSync('dist/player-rankings-data.js','utf8'),{window});
 const actual=window.UHC_PLAYER_RANKINGS;
 const categories=actual.seasonGrades.categories;
+assert.deepEqual(JSON.parse(JSON.stringify(actual.classicGrades.categories.find(c=>c.id==='survival').weights)),{pveDeaths:75,ironman:25});
+assert.deepEqual(JSON.parse(JSON.stringify(actual.seasonGrades.categories.find(c=>c.id==='survival').weights)),{pveDamage:50,pveDeaths:40,ironman:10});
 const source=(games,score,seasons)=>({
  categories,metrics:actual.seasonGrades.metrics,seasons,
  players:['A','B'].map(name=>({

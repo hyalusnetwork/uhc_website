@@ -35,5 +35,20 @@
     "expectedTotalAbsorptionHearts": 0.5006002,
     "pveRedHeartsToMove": 3.41620025,
     "pveAbsorptionHeartsToMove": 0.5006002
+  },
+  {
+    "id": "s39-kingpippap-combat-fall",
+    "season": 39,
+    "player": "KingPipPap",
+    "type": "fall",
+    "timestampUtcFrom": "2026-12-05T04:22:25.435585973Z",
+    "timestampUtcTo": "2026-12-05T04:22:25.435585973Z",
+    "category": "pvp-environment",
+    "causedBy": "Enzo_",
+    "expectedEvents": 1,
+    "expectedTotalRedHearts": 2.2,
+    "expectedTotalAbsorptionHearts": 0,
+    "pveRedHeartsToMove": 2.2,
+    "pveAbsorptionHeartsToMove": 0
   }
 ]

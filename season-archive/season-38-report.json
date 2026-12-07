@@ -302,7 +302,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Dragon B4llz"
     },
     "HunterB4ll": {
       "color": "Navy",
@@ -397,7 +398,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Dragon B4llz"
     },
     "Misrok": {
       "color": "Navy",
@@ -468,7 +470,8 @@
         "emerald": 1,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Dragon B4llz"
     },
     "THEEXV": {
       "color": "Navy",
@@ -531,7 +534,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Dragon B4llz"
     },
     "Nickitar": {
       "color": "Turquoise",
@@ -1925,7 +1929,7 @@
   "miningSource": "Saved match counters for diamond, all gold ores, and iron; saved player mining statistics for the remaining ores. Player-placed diamond/gold ores are subtracted. Gold blocks are not ore blocks.",
   "notes": [
     "Results stop at the recorded dragon victory. Later combat is excluded.",
-    "Mining uses the saved ore totals. Purple Team was Brookings Gang; the other team names are not recorded.",
+    "Mining uses the saved ore totals. Purple Team was Brookings Gang; Navy Team was Dragon B4llz.",
     "Times show real elapsed time from the automatic match-start damage recording, including downtime. Console logs verify the start marker. Recipe grants during spreading are not used."
   ],
   "teamNames": {

@@ -1020,7 +1020,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Alexa, Find Me Diamonds"
     },
     "ButterToastfish": {
       "color": "Red",
@@ -1198,7 +1199,8 @@
         "ancient_debris": 0
       },
       "gameSeconds": 4691,
-      "timestampUtc": "2026-12-05T04:45:03.244795524Z"
+      "timestampUtc": "2026-12-05T04:45:03.244795524Z",
+      "team": "Alexa, Find Me Diamonds"
     },
     "Enzo_": {
       "color": "Red",
@@ -1366,7 +1368,8 @@
         "ancient_debris": 0
       },
       "gameSeconds": 4085,
-      "timestampUtc": "2026-12-05T04:34:56.981288397Z"
+      "timestampUtc": "2026-12-05T04:34:56.981288397Z",
+      "team": "Alexa, Find Me Diamonds"
     },
     "Misrok": {
       "color": "Red",
@@ -1600,7 +1603,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Alexa, Find Me Diamonds"
     },
     "THEEXV": {
       "color": "Red",
@@ -1739,7 +1743,8 @@
         "emerald": 0,
         "nether_quartz": 0,
         "ancient_debris": 0
-      }
+      },
+      "team": "Alexa, Find Me Diamonds"
     },
     "wolf401ofCA": {
       "color": null,
@@ -2908,8 +2913,8 @@
         "red": {
           "dealt": 0,
           "taken": 7.04999999,
-          "pve": 4.95,
-          "pvpEnvironment": 0,
+          "pve": 2.75,
+          "pvpEnvironment": 2.2,
           "friendlyDealt": 0,
           "friendlyTaken": 0
         },
@@ -2953,14 +2958,6 @@
           ],
           "pve": [
             {
-              "name": "Falling",
-              "red": 2.2,
-              "yellow": 0,
-              "sources": [
-                "fall"
-              ]
-            },
-            {
               "name": "Skeleton",
               "red": 1.5,
               "yellow": 0,
@@ -2977,7 +2974,16 @@
               ]
             }
           ],
-          "pvpEnvironment": [],
+          "pvpEnvironment": [
+            {
+              "name": "Falling",
+              "red": 2.2,
+              "yellow": 0,
+              "sources": [
+                "fall"
+              ]
+            }
+          ],
           "friendlyDealt": [],
           "friendlyTaken": []
         },
@@ -3046,6 +3052,7 @@
     "method": "Real elapsed UTC time, rounded to nearest second. Includes downtime. Start uses the automatic damage-recording session opened immediately after gamestart; verified against the supplied console logs. Recipe grants occur earlier during player spreading and are not match-start markers."
   },
   "damageCorrectionsApplied": [
-    "s39-coleam-lava-combat"
+    "s39-coleam-lava-combat",
+    "s39-kingpippap-combat-fall"
   ]
 }

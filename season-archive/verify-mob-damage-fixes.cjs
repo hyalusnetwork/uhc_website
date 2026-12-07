@@ -17,7 +17,8 @@ close(before.ranking.results.pveDamage.total-rank.results.pveDamage.total,3.4162
 assert(rank.results.pveDamage.score>=before.ranking.results.pveDamage.score);
 const mob=window.UHC_STATS.tables.find(t=>t.id==='mob-damage'),env=window.UHC_STATS.tables.find(t=>t.id==='pvp-environment');
 const sum=t=>t.rows.reduce((n,r)=>n+r[1],0);
-close(sum(before.mob)-sum(mob),3.41620025,'Mob Damage reduction');close(sum(env)-sum(before.environment),3.41620025,'Environmental total increase');
+const kingFall=require('./damage-classifications.json').find(c=>c.id==='s39-kingpippap-combat-fall').pveRedHeartsToMove;
+close(sum(before.mob)-sum(mob),3.41620025+kingFall,'Mob Damage reduction');close(sum(env)-sum(before.environment),3.41620025+kingFall,'Environmental total increase');
 for(const table of [mob,env])assert.equal(new Set(table.rows.map(r=>r[0].toLowerCase())).size,table.rows.length,'No duplicate source names');
 for(const label of ['Stalagmite','Magic']){
  const expected=before.mob.rows.filter(r=>r[0].toLowerCase()===label.toLowerCase()).reduce((n,r)=>n+r[1],0);

@@ -3,7 +3,7 @@ const {baseWeights,teamContributionWeights}=require('./team-contribution-weights
 
 const categories=[
  {id:'survival',label:'PvE Survival',overallWeight:30,metrics:['pveDamage','pveDeaths','ironman'],
-  weights:{pveDamage:42.5,pveDeaths:42.5,ironman:15},
+  weights:{pveDamage:50,pveDeaths:40,ironman:10},
   explanation:'Fewer regular hearts lost to mobs, environmental hazards, or other non-combat damage earns a higher damage score. Combat-related fire and lava, confirmed combat falls, and Ender Pearl damage are excluded. A lower PvE death rate earns a higher death score. Self-inflicted deaths count as PvE. The death rate omits disconnects and disqualifications. Earning Ironman more often improves the Ironman score. Disqualification forfeits Ironman credit.'},
  {id:'combat',label:'Enemy Combat',overallWeight:30,metrics:['enemyDamage','enemyKills'],
   weights:{enemyDamage:65,enemyKills:35},
@@ -33,7 +33,7 @@ function buildSeasonGrades(data,seasons,seasonIds,options={}){
  const excluded=new Set(options.excludeMetrics||[]);
  const activeMetrics=Object.fromEntries(Object.entries(metrics).filter(([key])=>!excluded.has(key)));
  const activeCategories=categories.map(category=>{
-  const configured=options.classic&&category.id==='team-contribution'?{wins:2,teamKills:1}:category.weights;
+  const configured=options.classic&&category.id==='survival'?{pveDeaths:75,ironman:25}:options.classic&&category.id==='team-contribution'?{wins:2,teamKills:1}:category.weights;
   const included=category.metrics.filter(key=>!excluded.has(key)&&configured[key]!=null);
   const total=included.reduce((sum,key)=>sum+configured[key],0);
   return {...category,metrics:included,weights:category.id==='team-contribution'&&!options.classic?teamContributionWeights(included):Object.fromEntries(included.map(key=>[key,100*configured[key]/total])),

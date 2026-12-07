@@ -1,54 +1,552 @@
 [
- {"id":1,"players":["Enzo_"],"season":37},
- {"id":2,"players":["coleam"],"season":37},
- {"id":3,"players":["coleam","OyGod","THE_CORN_GOD"],"season":37},
- {"id":4,"players":["Enzo_","Lukeyvonswaggle","toastiertooth88"],"season":37},
- {"id":5,"players":["Enzo_","Lukeyvonswaggle"],"season":37},
- {"id":6,"players":["coleam","OyGod","THE_CORN_GOD"],"season":37},
- {"id":7,"players":["Enzo_","OyGod","THE_CORN_GOD"],"season":37},
- {"id":8,"players":["coleam","OyGod","THE_CORN_GOD"],"season":37},
- {"id":9,"players":["pontoonman","Caenum_"],"season":37},
- {"id":10,"players":["ButterDuckys"],"season":37},
- {"id":11,"players":["Pecus","Nickitar","Wegsway"],"season":37},
- {"id":12,"players":["coleam","Karova"],"season":37},
- {"id":13,"players":["Caenum_"],"season":37},
- {"id":14,"players":["Pecus","Nickitar","Wegsway"],"season":37},
- {"id":15,"players":["pontoonman","Caenum_","ButterDuckys"],"season":37},
- {"id":16,"players":["Pecus","Enzo_","Wegsway"],"season":37},
- {"id":17,"players":["Caenum_","pontoonman"],"season":37},
- {"id":18,"players":["Karova","Enzo_"],"season":37},
- {"id":19,"players":["Pecus","Nickitar","Wegsway"],"season":37},
- {"id":20,"players":["Pecus","Nickitar"],"season":37},
- {"id":21,"players":["Enzo_","Nickitar"],"season":37},
- {"id":22,"players":["Wegsway"],"season":37},
- {"id":23,"players":["Enzo_","Wegsway","Nickitar"],"season":37},
- {"id":24,"players":["Nickitar","Enzo_"],"season":37},
- {"id":25,"players":["Nickitar","Enzo_"],"season":37},
- {"id":27,"players":["Nickitar","Enzo_"],"season":37},
- {"id":28,"players":["pontoonman","ButterDuckys","coleam","OyGod","THE_CORN_GOD"],"season":37},
- {"id":29,"players":["Karova"],"season":37},
- {"id":30,"players":["ButterDuckys","Nickitar"],"season":37},
- {"id":31,"players":["pontoonman","Caenum_","Karova"],"season":37},
- {"id":32,"players":["Caenum_","Karova"],"season":37},
- {"id":33,"players":["ButterDuckys","Karova"],"season":37},
- {"id":34,"players":["Caenum_","Karova","ButterDuckys"],"season":37},
- {"id":35,"players":["OyGod","coleam"],"season":37},
- {"id":36,"players":["coleam","OyGod","THE_CORN_GOD"],"season":37},
- {"id":37,"players":["pontoonman","ButterDuckys","coleam","THE_CORN_GOD"],"season":37},
- {"id":38,"players":["ButterDuckys","coleam"],"season":37},
- {"id":39,"players":["ButterDuckys","coleam"],"season":37},
- {"id":40,"players":["Enzo_","Toasty_boii","Happy_Guy555","Thiccraft","Spoof_The_Cat","Frozeninthesnow"],"season":30},
- {"id":41,"players":["Toastfish","Happy_Guy555","Karova"],"season":31},
- {"id":42,"players":["TheMachine729","TheUnkn0wnFactor"],"season":11},
- {"id":43,"players":["OyGod","coleam"],"season":13},
- {"id":44,"players":["Happy_Guy555","Toasty_boii","TitaniumGodzilla"],"season":18},
- {"id":45,"players":["Enzo_","THEEXV","HunterB4ll"],"season":38,"hero":true,"width":2560,"height":1440,"source":"2026-12-07T00_16_34.png"},
- {"id":46,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_18_49.png"},
- {"id":47,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_20_27.png"},
- {"id":48,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_22_02.png"},
- {"id":49,"players":["Enzo_"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_25_36.png"},
- {"id":50,"players":["THEEXV"],"season":38,"hero":true,"width":2560,"height":1369,"source":"2026-12-07_00.28.32.png"},
- {"id":51,"players":["Enzo_","HunterB4ll"],"season":38,"hero":false,"width":2560,"height":1440,"source":"2026-12-07T00_30_43.png"},
- {"id":52,"players":["Enzo_","HunterB4ll"],"season":38,"hero":true,"width":2560,"height":1369,"source":"2026-12-07_00.31.52.png"},
- {"id":53,"players":["Enzo_","HunterB4ll"],"season":38,"hero":false,"width":2560,"height":1369,"source":"2026-12-07_00.32.37.png"}
+  {
+    "id": 1,
+    "players": [
+      "Enzo_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 2,
+    "players": [
+      "coleam"
+    ],
+    "season": 37
+  },
+  {
+    "id": 3,
+    "players": [
+      "coleam",
+      "OyGod",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 4,
+    "players": [
+      "Enzo_",
+      "Lukeyvonswaggle",
+      "toastiertooth88"
+    ],
+    "season": 37
+  },
+  {
+    "id": 5,
+    "players": [
+      "Enzo_",
+      "Lukeyvonswaggle"
+    ],
+    "season": 37
+  },
+  {
+    "id": 6,
+    "players": [
+      "coleam",
+      "OyGod",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 7,
+    "players": [
+      "Enzo_",
+      "OyGod",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 8,
+    "players": [
+      "coleam",
+      "OyGod",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 9,
+    "players": [
+      "pontoonman",
+      "Caenum_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 10,
+    "players": [
+      "ButterDuckys"
+    ],
+    "season": 37
+  },
+  {
+    "id": 11,
+    "players": [
+      "Pecus",
+      "Nickitar",
+      "Wegsway"
+    ],
+    "season": 37
+  },
+  {
+    "id": 12,
+    "players": [
+      "coleam",
+      "Karova"
+    ],
+    "season": 37
+  },
+  {
+    "id": 13,
+    "players": [
+      "Caenum_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 14,
+    "players": [
+      "Pecus",
+      "Nickitar",
+      "Wegsway"
+    ],
+    "season": 37
+  },
+  {
+    "id": 15,
+    "players": [
+      "pontoonman",
+      "Caenum_",
+      "ButterDuckys"
+    ],
+    "season": 37
+  },
+  {
+    "id": 16,
+    "players": [
+      "Pecus",
+      "Enzo_",
+      "Wegsway"
+    ],
+    "season": 37
+  },
+  {
+    "id": 17,
+    "players": [
+      "Caenum_",
+      "pontoonman"
+    ],
+    "season": 37
+  },
+  {
+    "id": 18,
+    "players": [
+      "Karova",
+      "Enzo_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 19,
+    "players": [
+      "Pecus",
+      "Nickitar",
+      "Wegsway"
+    ],
+    "season": 37
+  },
+  {
+    "id": 20,
+    "players": [
+      "Pecus",
+      "Nickitar"
+    ],
+    "season": 37
+  },
+  {
+    "id": 21,
+    "players": [
+      "Enzo_",
+      "Nickitar"
+    ],
+    "season": 37
+  },
+  {
+    "id": 22,
+    "players": [
+      "Wegsway"
+    ],
+    "season": 37
+  },
+  {
+    "id": 23,
+    "players": [
+      "Enzo_",
+      "Wegsway",
+      "Nickitar"
+    ],
+    "season": 37
+  },
+  {
+    "id": 24,
+    "players": [
+      "Nickitar",
+      "Enzo_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 25,
+    "players": [
+      "Nickitar",
+      "Enzo_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 27,
+    "players": [
+      "Nickitar",
+      "Enzo_"
+    ],
+    "season": 37
+  },
+  {
+    "id": 28,
+    "players": [
+      "pontoonman",
+      "ButterDuckys",
+      "coleam",
+      "OyGod",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 29,
+    "players": [
+      "Karova"
+    ],
+    "season": 37
+  },
+  {
+    "id": 30,
+    "players": [
+      "ButterDuckys",
+      "Nickitar"
+    ],
+    "season": 37
+  },
+  {
+    "id": 31,
+    "players": [
+      "pontoonman",
+      "Caenum_",
+      "Karova"
+    ],
+    "season": 37
+  },
+  {
+    "id": 32,
+    "players": [
+      "Caenum_",
+      "Karova"
+    ],
+    "season": 37
+  },
+  {
+    "id": 33,
+    "players": [
+      "ButterDuckys",
+      "Karova"
+    ],
+    "season": 37
+  },
+  {
+    "id": 34,
+    "players": [
+      "Caenum_",
+      "Karova",
+      "ButterDuckys"
+    ],
+    "season": 37
+  },
+  {
+    "id": 35,
+    "players": [
+      "OyGod",
+      "coleam"
+    ],
+    "season": 37
+  },
+  {
+    "id": 36,
+    "players": [
+      "coleam",
+      "OyGod",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 37,
+    "players": [
+      "pontoonman",
+      "ButterDuckys",
+      "coleam",
+      "THE_CORN_GOD"
+    ],
+    "season": 37
+  },
+  {
+    "id": 38,
+    "players": [
+      "ButterDuckys",
+      "coleam"
+    ],
+    "season": 37
+  },
+  {
+    "id": 39,
+    "players": [
+      "ButterDuckys",
+      "coleam"
+    ],
+    "season": 37
+  },
+  {
+    "id": 40,
+    "players": [
+      "Enzo_",
+      "Toasty_boii",
+      "Happy_Guy555",
+      "Thiccraft",
+      "Spoof_The_Cat",
+      "Frozeninthesnow"
+    ],
+    "season": 30
+  },
+  {
+    "id": 41,
+    "players": [
+      "Toastfish",
+      "Happy_Guy555",
+      "Karova"
+    ],
+    "season": 31
+  },
+  {
+    "id": 42,
+    "players": [
+      "TheMachine729",
+      "TheUnkn0wnFactor"
+    ],
+    "season": 11
+  },
+  {
+    "id": 43,
+    "players": [
+      "OyGod",
+      "coleam"
+    ],
+    "season": 13
+  },
+  {
+    "id": 44,
+    "players": [
+      "Happy_Guy555",
+      "Toasty_boii",
+      "TitaniumGodzilla"
+    ],
+    "season": 18
+  },
+  {
+    "id": 45,
+    "players": [
+      "Enzo_",
+      "THEEXV",
+      "HunterB4ll"
+    ],
+    "season": 38,
+    "hero": true,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T00_16_34.png"
+  },
+  {
+    "id": 46,
+    "players": [
+      "Enzo_"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T00_18_49.png"
+  },
+  {
+    "id": 47,
+    "players": [
+      "Enzo_"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T00_20_27.png"
+  },
+  {
+    "id": 48,
+    "players": [
+      "Enzo_"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T00_22_02.png"
+  },
+  {
+    "id": 49,
+    "players": [
+      "Enzo_"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T00_25_36.png"
+  },
+  {
+    "id": 50,
+    "players": [
+      "THEEXV"
+    ],
+    "season": 38,
+    "hero": true,
+    "width": 2560,
+    "height": 1369,
+    "source": "2026-12-07_00.28.32.png"
+  },
+  {
+    "id": 51,
+    "players": [
+      "Enzo_",
+      "HunterB4ll"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T00_30_43.png"
+  },
+  {
+    "id": 52,
+    "players": [
+      "Enzo_",
+      "HunterB4ll"
+    ],
+    "season": 38,
+    "hero": true,
+    "width": 2560,
+    "height": 1369,
+    "source": "2026-12-07_00.31.52.png"
+  },
+  {
+    "id": 53,
+    "players": [
+      "Enzo_",
+      "HunterB4ll"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1369,
+    "source": "2026-12-07_00.32.37.png"
+  },
+  {
+    "id": 54,
+    "players": [
+      "Misrok"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_26_42.png"
+  },
+  {
+    "id": 55,
+    "players": [
+      "Misrok",
+      "HunterB4ll",
+      "THEEXV"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_28_36.png"
+  },
+  {
+    "id": 56,
+    "players": [
+      "Enzo_",
+      "HunterB4ll",
+      "THEEXV"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_35_26.png"
+  },
+  {
+    "id": 57,
+    "players": [
+      "Caenum_"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_37_13.png"
+  },
+  {
+    "id": 58,
+    "players": [
+      "Caenum_",
+      "OyGod"
+    ],
+    "season": 38,
+    "hero": true,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_37_38.png"
+  },
+  {
+    "id": 59,
+    "players": [
+      "Caenum_",
+      "OyGod"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_38_41.png"
+  },
+  {
+    "id": 60,
+    "players": [
+      "Enzo_"
+    ],
+    "season": 38,
+    "hero": false,
+    "width": 2560,
+    "height": 1440,
+    "source": "2026-12-07T16_43_17.png"
+  }
 ]
