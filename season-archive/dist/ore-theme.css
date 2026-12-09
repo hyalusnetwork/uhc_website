@@ -993,6 +993,14 @@ html{scrollbar-color:#697382 #171a1f;scrollbar-gutter:stable}
 .stats-grouped-table .stats-count span{display:block}
 @media(max-width:600px){.stats-grouped-table thead tr:not(.stats-title-row) th:first-child,.stats-grouped-table .stats-count{width:66px}}
 .stats-grouped-table col.stats-total-column{width:100px}
+.stats-pvp-table{min-width:0}
+.stats-pvp-table tbody .stats-count{display:table-cell;vertical-align:middle;text-align:center;padding:16px 6px;border-right:2px solid var(--line);background:#202226}
+.stats-pvp-table .stats-count strong{font-size:clamp(16px,2vw,24px);white-space:nowrap}
+.stats-pvp-table .pvp-tier-people{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:8px;padding:14px}
+.stats-pvp-table .pvp-tier-player{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:10px;padding:8px 10px;background:#11151b55;border:1px solid #ffffff0b;min-width:0}
+.stats-pvp-table .pvp-tier-player .stat-person{display:flex;flex-wrap:nowrap;gap:8px;min-width:0}
+.stats-pvp-table .pvp-tier-player .stat-person :is(a,span){min-width:0;overflow-wrap:anywhere}
+.stats-pvp-table .pvp-player-count{font:700 16px Consolas,monospace;color:var(--green);flex-shrink:0}
 @media(max-width:600px){.stats-grouped-table col.stats-total-column{width:66px}}
 
 #stats-content.stats-graph-surface{padding:0;border:0;background:transparent}
@@ -1448,15 +1456,18 @@ body:has(#stats-view:not([hidden])){
 /* Season logs grow with their rows; vertical motion never creates an inner scrollbar. */
 .season-card>.table-wrap{height:auto;max-height:none;overflow-x:auto;overflow-y:hidden}
 /* Ender Dragon: violet and the magenta sampled from its eyes, over an obsidian tint. */
-.season-card .table-wrap>table:has(>tbody>.season-boss-row){border-collapse:separate;border-spacing:0}
-.season-card .table-wrap>table>tbody>tr.season-boss-row{
+.season-card .table-wrap>table:has(>tbody>.season-boss-row),
+.season-stat-table:has(>tbody>.season-boss-row){border-collapse:separate;border-spacing:0}
+.season-card .table-wrap>table>tbody>tr.season-boss-row,
+.season-stat-table>tbody>tr.season-boss-row{
  --dragon-purple:#b294ef;--dragon-magenta:#cc00fa;--dragon-obsidian:#211b29;
  background-color:#302736;
  background-image:linear-gradient(110deg,#3d3450 0%,#49284e 32%,#211b29 65%,#3d3450 100%);
  background-size:300% 100%;background-repeat:no-repeat;
  animation:dragon-row-drift 9s ease-in-out infinite alternate;
 }
-.season-card .table-wrap>table>tbody>tr.season-boss-row>td:first-child{
+.season-card .table-wrap>table>tbody>tr.season-boss-row>td:first-child,
+.season-stat-table>tbody>tr.season-boss-row>td:first-child{
  border-left-color:transparent;
  background-image:linear-gradient(180deg,var(--dragon-purple),var(--dragon-magenta) 35%,var(--dragon-obsidian) 65%,var(--dragon-purple));
  background-origin:border-box;background-clip:border-box;background-size:7.5px 300%;background-repeat:no-repeat;
@@ -1466,7 +1477,9 @@ body:has(#stats-view:not([hidden])){
 @keyframes dragon-rail-drift{from{background-position:0% 0%}to{background-position:0% 100%}}
 @media(prefers-reduced-motion:reduce){
  .season-card .table-wrap>table>tbody>tr.season-boss-row,
- .season-card .table-wrap>table>tbody>tr.season-boss-row>td:first-child{animation:none;background-position:0% 50%}
+ .season-stat-table>tbody>tr.season-boss-row,
+ .season-card .table-wrap>table>tbody>tr.season-boss-row>td:first-child,
+.season-stat-table>tbody>tr.season-boss-row>td:first-child{animation:none;background-position:0% 50%}
 }
 
 /* Damage-source histogram with an icon-only x-axis and one shared player ledger. */

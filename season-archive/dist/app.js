@@ -67,9 +67,12 @@ function teamJoinRow(s,event){
  const label=event.kind==='formed'?'Team formed':event.kind==='roamer'?'Roamer joined':'Team joined';
  return `<tr class="team-join-row" style="--team:${colors[event.color]||'#b0b6c2'};--join-accent:${event.color==='Black'?'#b7c5da':event.color==='Navy'?'#9ab7ff':colors[event.color]||'#b0b6c2'}" data-join-seconds="${event.seconds}"><td colspan="${matchMedia('(max-width:800px)').matches?2:3}"><div class="team-join-content"><span class="team-join-marker" aria-hidden="true">+</span><div class="team-join-body"><div class="team-join-heading"><span>${label}</span><strong title="${escape(event.color)}">${historyTeamLink(event.team,event.color,s.id)}</strong><small class="mobile-season-time">${duration(event.seconds)}</small></div><div class="team-join-members">${event.names.map(name=>`<span class="team-join-person">${playerFace(name)}<button class="player-name" data-player="${escape(name)}">${escape(name)}</button></span>`).join('')}</div></div></div></td><td class="elapsed team-join-time">${duration(event.seconds)}</td></tr>`;
 }
+function seasonBossIdentity(event){
+ return `<div class="player-cell"><img class="face" src="${window.UHC_ICONS['dragon-head']}" alt="" width="25" height="25"><span>${escape(event.name)}</span></div>`;
+}
 function seasonBossDeathRow(s,event){
  const time=duration(event.seconds);
- return `<tr class="season-boss-row" data-boss-death="${escape(event.id)}" style="--team:#b294ef"><td><div class="player-cell"><img class="face" src="${window.UHC_ICONS['dragon-head']}" alt="" width="25" height="25"><span>${escape(event.name)}</span></div></td>${s.teamSize===1?'':'<td class="season-team-cell"><span class="unknown">—</span></td>'}<td class="death"><div class="season-result">was slain by ${escape(event.killer)}</div><small class="mobile-season-time">${time}</small></td><td class="elapsed">${time}</td></tr>`;
+ return `<tr class="season-boss-row" data-boss-death="${escape(event.id)}" style="--team:#b294ef"><td>${seasonBossIdentity(event)}</td>${s.teamSize===1?'':'<td class="season-team-cell"><span class="unknown">—</span></td>'}<td class="death"><div class="season-result">was slain by ${escape(event.killer)}</div><small class="mobile-season-time">${time}</small></td><td class="elapsed">${time}</td></tr>`;
 }
 function seasonWinningSurvivor(s,p){
  if(p.type||p.death)return false;

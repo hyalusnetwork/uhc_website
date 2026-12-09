@@ -26,7 +26,7 @@ function buildTrivia(seasons,data,stats,references){
  top('season-team-kills','Most Team Kills in a match','combat',players.flatMap(p=>p.history.map(h=>({name:p.name,season:h.season,value:h.teamKills}))), 'Team Kills','Explicit Team Kill deaths in one match.','Single season','tnt');
  top('iron-field','Most players beaten for Ironman','ironman',players.flatMap(p=>p.history.filter(h=>h.iron).map(h=>({name:p.name,season:h.season,value:h.participants-1}))), 'players','All other participants in that season.','Single season','armor');
  const statTable=id=>stats.tables.find(t=>t.id===id).rows;
- const firstDeath=statTable('first-death'),firstBlood=statTable('first-blood');
+ const firstDeath=statTable('first-death'),firstBlood=statTable('first-blood').filter(row=>row[3]!=null);
  const parseTime=t=>t.split(':').reduce((n,x)=>n*60+Number(x),0);
  for(const [id,label,rows,timeColumn,nameColumn,category] of [['first-death','First Death',firstDeath,2,1,'survival'],['first-blood','First Blood',firstBlood,3,2,'combat']]){
   for(const [direction,prefix] of [['min','Fastest'],['max','Latest']]){const times=rows.map(r=>parseTime(r[timeColumn])),extreme=Math[direction](...times);addRecord(`${direction}-${id}`,`${prefix} ${label}`,category,extreme,'time',rows.filter(r=>parseTime(r[timeColumn])===extreme).flatMap(r=>(Array.isArray(r[nameColumn])?r[nameColumn]:[r[nameColumn]]).map(name=>({name,season:r[0]}))),'Elapsed time from the beginning of the match.','Single season',id==='first-blood'?'golden-sword':'creeper');}
