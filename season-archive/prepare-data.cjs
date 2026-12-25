@@ -1,11 +1,10 @@
 const fs = require('node:fs');
 const {currentName,currentNames}=require('./current-player-names.cjs');
 const raw = JSON.parse(fs.readFileSync('../workbook-extracted.json', 'utf8').replace(/^\uFEFF/, ''));
-const displayName=value=>typeof value==='string'?currentName(value.replace(/\barecue\b/gi,'Happy_Guy555')):value;
 const survivorHearts = currentNames(require('./references/survivor-hearts.json'));
 const confirmedSettings = require('./references/season-settings.json');
 const modernReports=fs.readdirSync('.').filter(name=>/^season-\d+-report\.json$/.test(name)).map(name=>currentNames(JSON.parse(fs.readFileSync(name,'utf8'))));
-const rows = s => raw[s - 1].rows.slice(1).map(r => Object.fromEntries(r.cells.map(c => [c.cell.replace(/\d/g, ''), displayName(c.value)]))).filter(r => r.A);
+const rows = s => raw[s - 1].rows.slice(1).map(r => Object.fromEntries(r.cells.map(c => [c.cell.replace(/\d/g, ''), currentName(c.value)]))).filter(r => r.A);
 const namedRows = s => {
   if(!raw[s-1])return [];
   const headings=Object.fromEntries(raw[s-1].rows[0].cells.map(c=>[c.cell.replace(/\d/g,''),c.value]));
@@ -21,7 +20,7 @@ const players = namedRows(1).filter(r=>r['Player Name']).map(row => {
   if(metrics.some(v=>v!==null&&(!Number.isInteger(v)||v<0)))throw Error('Invalid activity counts: '+A+' '+B);
   const season = Number(r.A);
   // Season 30: the Jokers' self-inflicted TNT death is PVE, not a Team Kill.
-  if(season===30&&r.B==='Lukeyvonswaggel'&&r.C==='Team Kill'&&r.E===r.B){
+  if(season===30&&r.B===currentName('Lukeyvonswaggel')&&r.C==='Team Kill'&&r.E===r.B){
     r.C='PVE';r.D='blew up';r.E='TNT';
   }
   if (!first.has(r.B)) first.set(r.B, season);
@@ -30,6 +29,7 @@ const players = namedRows(1).filter(r=>r['Player Name']).map(row => {
 const crowns = rows(3);
 const seasons = namedRows(2).map(r => {
   const id = Number(r.Season), roster=players.filter(p=>p.season===id);
+  if(new Set(roster.map(p=>p.name)).size!==roster.length)throw Error('Duplicate player identity in season '+id);
   const c = crowns.find(c=>Number(c.A.replace('Season ',''))===id);
   const crown = c ? {name:c.C || c.B, method:c.D, previous:c.B, acquired:!!c.C} : null;
   const mode=r.Gamemode,hasRoamers=Number(r['Roamer(s)']||0)>0,joins=new Map();

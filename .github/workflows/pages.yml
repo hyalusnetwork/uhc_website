@@ -22,6 +22,9 @@ jobs:
       artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v4
+      - name: Check published CSS and script versions
+        working-directory: season-archive
+        run: node verify-asset-versioning.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         id: upload

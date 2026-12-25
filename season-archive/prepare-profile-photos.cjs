@@ -16,9 +16,9 @@ html=html.replace(/<img\b[^>]*>/g,img=>img.includes('src="'+duplicate+'"')||img.
 // Explicit selections share the bio asset; omitted hero settings preserve older selections.
 const managed=photos.filter(photo=>photo.hero!==undefined);
 html=html.replace(/(<div class="hero-photo-group">)([\s\S]*?)(<\/div>)/g,(_,open,images,close)=>{
- images=images.replace(/<img\b[^>]*>/g,img=>managed.some(photo=>img.includes('src="'+photo.src+'"'))?'':img);
+ images=images.replace(/<img\b[^>]*>/g,img=>managed.some(photo=>img.includes('="'+photo.src+'"'))?'':img);
  const additions=managed.filter(photo=>photo.hero).map(photo=>`<img src="${photo.src}" alt="" width="${photo.width}" height="${photo.height}" decoding="async" draggable="false">`).join('');
- return open+images+additions+close;
+ return open+(images+additions).replace(/(?:data-hero|src)="images\/hero-season-/g,'data-hero="images/hero-season-')+close;
 });
 if(!/src="profile-photos-data\.js(?:\?[^"\s]*)?"/.test(html))html=html.replace(/<script defer src="players\.js(?:\?[^"\s]*)?"><\/script>/,'<script defer src="profile-photos-data.js"></script><script defer src="players.js"></script>');
 fs.writeFileSync('dist/index.html',html);

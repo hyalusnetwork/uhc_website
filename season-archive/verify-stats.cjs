@@ -1,23 +1,40 @@
-const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const w={};for(const file of ['data','profiles','stats-data','faces'])vm.runInNewContext(fs.readFileSync(`dist/${file}.js`,'utf8'),{window:w});
-const stats=w.UHC_STATS;const legacy=JSON.parse(fs.readFileSync('stats-category-reference.json','utf8'));
-assert.equal(stats.tables.length,12);assert.equal(stats.graphs.length,6);
-assert.equal(JSON.stringify(stats.tables.map(t=>t.title)),JSON.stringify(legacy.tables));
-assert.equal(JSON.stringify(stats.graphs.map(t=>t.title)),JSON.stringify(legacy.graphs));
-const sum=rows=>rows.reduce((n,r)=>n+r[1],0),raw=w.UHC_DATA.flatMap(s=>s.players);
-assert.equal(sum(stats.tables.find(t=>t.id==='pvp').rows),raw.filter(p=>p.type==='PVP').length);
-assert.equal(sum(stats.tables.find(t=>t.id==='pve').rows),raw.filter(p=>p.type==='PVE').length);
-assert.equal(sum(stats.tables.find(t=>t.id==='ironmen').rows),raw.filter(p=>p.achievement==='Ironman').length);
-assert.equal(stats.graphs.find(g=>g.id==='death-time').bins.reduce((n,b)=>n+b.groups.reduce((n,g)=>n+g.players.length,0),0),raw.filter(p=>['PVP','PVE','Team Kill'].includes(p.type)&&p.death&&p.seconds!=null).length);
-stats.graphs.find(g=>g.id==='death-type').data.forEach((r,i)=>assert.equal(Object.values(r.counts).reduce((a,b)=>a+b,0),w.UHC_DATA[i].players.length));
-assert.equal(stats.graphs.find(g=>g.id==='team-size').data.reduce((n,r)=>n+r.count,0),36);
-assert.equal(w.UHC_DATA.at(-1).id,36);
-assert.equal(w.UHC_DATA.at(-1).date,'2024-06-15');
-const timeline=stats.graphs.find(g=>g.id==='timeline').data;
-assert.equal(timeline.length,36);assert.equal(timeline[0].days,null);
-assert.equal(timeline.at(-1).days,1259);
-assert.equal(timeline.at(-1).date,'2024-06-15');
-assert.equal(stats.graphs[0].bins.flatMap(b=>b.groups).filter(g=>g.season===36).reduce((n,g)=>n+g.players.length,0),15);
-assert(w.UHC_FACES.Enzo_!==w.UHC_FACES._default);assert(w.UHC_FACES.arecue!==w.UHC_FACES._default);
-const manifest=JSON.parse(fs.readFileSync('face-manifest.json','utf8'));assert.equal(manifest.downloads.filter(d=>d.error).length,0);
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const {isRecordedDeath}=require('./death-types.cjs');
+const window={};
+for(const file of ['data','profiles','stats-data','faces'])vm.runInNewContext(fs.readFileSync('dist/'+file+'.js','utf8'),{window});
+const {UHC_DATA:seasons,UHC_STATS:stats,UHC_FACES:faces}=window;
+const expected=require('./stats-category-reference.json');
+for(const group of ['tables','graphs'])assert.deepEqual(Array.from(stats[group],item=>item.title),expected[group]);
+const rows=seasons.flatMap(s=>s.players);
+const total=id=>stats.tables.find(table=>table.id===id).rows.reduce((sum,row)=>sum+row[1],0);
+const graph=id=>stats.graphs.find(g=>g.id===id);
+assert.equal(stats.counts.seasons,seasons.length);
+assert.equal(total('pvp'),rows.filter(p=>p.type==='PVP').length);
+assert.equal(total('pve'),rows.filter(p=>p.type==='PVE').length);
+assert.equal(total('ironmen'),rows.filter(p=>p.achievement==='Ironman'&&!/^Disqualif/i.test(p.type)).length);
+const outcomes=graph('death-type').data,timeline=graph('timeline').data;
+assert.equal(outcomes.length,seasons.length);
+assert.equal(timeline.length,seasons.length);
+const histogram=graph('death-time').bins;
+for(const [i,season] of seasons.entries()){
+ const outcome=outcomes[i],point=timeline[i];
+ assert.equal(outcome.season,season.id);
+ assert.equal(Object.values(outcome.counts).reduce((a,b)=>a+b,0),season.players.length);
+ for(const [kind,count] of Object.entries(outcome.counts)){
+  assert.equal(count,season.players.filter(p=>(p.type==='Disqualified'?'Disqualification':p.type||'Lived')===kind).length);
+ }
+ const timed=season.players.filter(p=>isRecordedDeath(p.type)&&p.seconds!=null);
+ const actual=histogram.flatMap(bin=>bin.groups.filter(g=>g.season===season.id).flatMap(g=>g.players.map(name=>bin.start+' '+name)));
+ assert.deepEqual(Array.from(actual).sort(),Array.from(timed,p=>300*Math.floor(p.seconds/300)+' '+p.name).sort());
+ assert.equal(point.season,season.id);
+ assert.equal(point.date,season.date);
+ assert.equal(point.days,i?Math.round((Date.parse(season.date)-Date.parse(seasons[i-1].date))/86400000):null);
+}
+for(const id of ['team-size','game-version','day-of-week']){
+ assert.equal(graph(id).data.reduce((n,r)=>n+r.count,0),seasons.length);
+}
+assert(faces.Enzo_!==faces._default&&faces.arecue!==faces._default);
+const manifest=require('./face-manifest.json');
+assert.equal(manifest.downloads.filter(d=>d.error).length,0);
 assert.equal(manifest.downloads.length,110);
-console.log('Passed: all 12 original table categories, all 6 graphs, ledger totals, histogram coverage, outcome totals, team sizes, matched faces and 110 verified PNG downloads.');
+console.log('Passed '+stats.tables.length+' tables and '+stats.graphs.length+' graphs, outcomes, histogram and timeline for '+seasons.length+' seasons.');

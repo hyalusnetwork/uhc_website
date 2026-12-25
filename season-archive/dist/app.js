@@ -91,8 +91,12 @@ function seasonLogRows(s){
  log.sort((a,b)=>Number(!!a.player&&seasonWinningSurvivor(s,a.player))-Number(!!b.player&&seasonWinningSurvivor(s,b.player))||a.seconds-b.seconds||(a.join?0:1)-(b.join?0:1)||a.index-b.index);
  return log.map(e=>e.join?teamJoinRow(s,e.join):e.boss?seasonBossDeathRow(s,e.boss):seasonPlayerRow(s,e.player)).join('');
 }
+const mobileSeasons=matchMedia('(max-width:800px)');
+function rosterHeads(s){
+ return mobileSeasons.matches?'':seasonDisplayPlayers(s).map(p=>`<span title="${escape(p.name)}">${playerFace(p.name)}</span>`).join('');
+}
 function card(s){
-  return `<article class="season-card" id="season-${s.id}"><header class="season-top"><div class="season-number"><small>SEASON</small><strong>${String(s.id).padStart(2,'0')}</strong></div><div class="season-info"><div class="season-date-line"><h3>${date(s.date)}</h3><span class="season-date-divider" aria-hidden="true">|</span><div class="time-box"><small>MATCH TIME</small><strong>${duration(s.seconds)}</strong></div></div><div class="season-header-roster"><div class="faces" aria-label="Season participants">${seasonDisplayPlayers(s).map(p=>`<span title="${escape(p.name)}">${playerFace(p.name)}</span>`).join('')}</div></div></div>${seasonHeaderActions(s.id)}</header><div class="table-wrap" tabindex="0" role="region" aria-label="Season ${s.id} results"><table><caption>Season ${s.id} results${s.teamJoins?.length?' and team-joining events in chronological order':' with surviving winners last'}</caption><thead><tr><th scope="col">Player</th>${s.teamSize===1?'':'<th scope="col">Team</th>'}<th scope="col">Death / result</th><th scope="col">Time</th></tr></thead><tbody>${seasonLogRows(s)}</tbody></table></div></article>`;
+  return `<article class="season-card" id="season-${s.id}"><header class="season-top"><div class="season-number"><small>SEASON</small><strong>${String(s.id).padStart(2,'0')}</strong></div><div class="season-info"><div class="season-date-line"><h3>${date(s.date)}</h3><span class="season-date-divider" aria-hidden="true">|</span><div class="time-box"><small>MATCH TIME</small><strong>${duration(s.seconds)}</strong></div></div><div class="season-header-roster"><div class="faces" aria-label="Season participants">${rosterHeads(s)}</div></div></div>${seasonHeaderActions(s.id)}</header><div class="table-wrap" tabindex="0" role="region" aria-label="Season ${s.id} results"><table><caption>Season ${s.id} results${s.teamJoins?.length?' and team-joining events in chronological order':' with surviving winners last'}</caption><thead><tr><th scope="col">Player</th>${s.teamSize===1?'':'<th scope="col">Team</th>'}<th scope="col">Death / result</th><th scope="col">Time</th></tr></thead><tbody>${seasonLogRows(s)}</tbody></table></div></article>`;
 }
 function seasonFilterValue(season,category){
  return category==='size'?String(season.teamSize):category==='mode'?season.mode:category==='version'?minecraftVersion(season.version):season.date.slice(0,4);
@@ -109,10 +113,104 @@ function updateSeasonFilterOptions(){
 function filtered(){
   const q=$('search').value.trim().toLowerCase(),filterValue=$('year').value,category=$('season-filter-category').value||'year';
   const seasonQuery=q.match(/^(?:s|season\s*)?(\d+)$/);
-  return seasons.filter(s=>(!filterValue||seasonFilterValue(s,category)===filterValue)&&(!q||(seasonQuery?s.id===Number(seasonQuery[1]):s.players.some(p=>[p.name,p.team,p.color,p.moleFor,p.roamer?'roamer':null].some(v=>v?.toLowerCase().includes(q)))))).sort((a,b)=>$('order').value==='new'?b.id-a.id:a.id-b.id);
+  return seasons.filter(s=>(!filterValue||seasonFilterValue(s,category)===filterValue)&&(!q||(seasonQuery?s.id===Number(seasonQuery[1]):s.players.some(p=>matchesPlayer(p.name,q)||[p.team,p.color,p.moleFor,p.roamer?'roamer':null].some(v=>v?.toLowerCase().includes(q)))))).sort((a,b)=>$('order').value==='new'?b.id-a.id:a.id-b.id);
 }
-let observer;
-function render(){const visible=filtered();$('result-count').textContent=`${visible.length} of ${seasons.length} seasons`;$('season-list').innerHTML=visible.map(card).join('')||'<div class="empty">No seasons found. Try another search or filter.</div>';document.querySelectorAll('.season-index a').forEach(a=>a.classList.toggle('filtered',!visible.some(s=>s.id===Number(a.dataset.season))));observer?.disconnect();observer=new IntersectionObserver(entries=>{const current=entries.find(e=>e.isIntersecting);if(current)document.querySelectorAll('.season-index a').forEach(a=>a.classList.toggle('selected',a.hash===`#${current.target.id}`));},{rootMargin:'-90px 0px -65% 0px'});document.querySelectorAll('.season-card').forEach(c=>observer.observe(c));}
+// Keep each card alive across filters, including its replay controls and focus state.
+const seasonCards=new Map();
+const seasonObserver=new IntersectionObserver(entries=>{
+ const current=entries.find(e=>e.isIntersecting);
+ if(current)document.querySelectorAll('.season-index a').forEach(a=>a.classList.toggle('selected',a.hash==='#'+current.target.id));
+},{rootMargin:'-90px 0px -65% 0px'});
+let renderedOrder,renderedIds,renderFrame;
+function render(jumpId){
+ if(typeof jumpId!=='number')jumpId=null;
+ const list=$('season-list'),visible=filtered(),ids=new Set(visible.map(s=>s.id));
+ const order=$('order').value,key=order+':'+[...ids].join(',');
+ if(renderedIds===key&&(!jumpId||!renderFrame))return;
+ renderedIds=key;
+ cancelAnimationFrame(renderFrame);
+ renderFrame=0;
+ $('result-count').textContent=visible.length+' of '+seasons.length+' seasons';
+ document.querySelectorAll('.season-index a').forEach(a=>a.classList.toggle('filtered',!ids.has(Number(a.dataset.season))));
+ let empty=list.querySelector('.empty');
+ if(!visible.length&&!empty){
+  empty=document.createElement('div');empty.className='empty';
+  empty.textContent='No seasons found. Try another search or filter.';list.append(empty);
+ }else if(visible.length)empty?.remove();
+ const sorted=order==='new'?[...seasons].reverse():seasons;
+ if(renderedOrder!==order){
+  for(const season of sorted){
+   const el=seasonCards.get(season.id);
+   if(el)list.append(el);
+  }
+  renderedOrder=order;
+ }
+ for(const [id,el] of seasonCards){
+  const hidden=!ids.has(id);
+  if(el.hidden!==hidden)el.hidden=hidden;
+ }
+ // Finish in small batches for browser Find. A deep link needs all preceding rows immediately.
+ const pending=visible.filter(s=>!seasonCards.has(s.id));
+ function batch(){
+  renderFrame=0;
+  if($('seasons-view').hidden){renderedIds=null;return;}
+  const count=jumpId?pending.length:3;
+  for(const season of pending.splice(0,count)){
+   const index=sorted.indexOf(season);
+   const next=sorted.slice(index+1).find(s=>seasonCards.has(s.id));
+   const box=document.createElement('template');
+   box.innerHTML=card(season);
+   const el=box.content.firstElementChild;
+   el.style.setProperty('--estimated-rows',season.players.length+season.teamJoins.length);
+   list.insertBefore(el,next?seasonCards.get(next.id):null);
+   seasonCards.set(season.id,el);
+   seasonObserver.observe(el);
+  }
+  if(pending.length)renderFrame=requestAnimationFrame(batch);
+ }
+ batch();
+}
+
+const bundles=new Map();
+function loadBundle(key){
+ const template=document.querySelector('template[data-bundle="'+key+'"]');
+ if(!template)return Promise.resolve(); // Offline data is already embedded.
+ if(!bundles.has(key)){
+  const script=document.createElement('script');
+  script.src=template.content.querySelector('script').getAttribute('src');
+  bundles.set(key,new Promise((resolve,reject)=>{
+   script.onload=()=>resolve();
+   script.onerror=()=>{bundles.delete(key);script.remove();reject(new Error('Unable to load '+key));};
+   document.head.append(script);
+  }));
+ }
+ return bundles.get(key);
+}
+let rankingRequest=0;
+async function openRankings(){
+ const request=++rankingRequest,teams=getRankingsMode(location.hash)==='teams';
+ const view=$('rankings-view');
+ switchRankingsMode(teams?'teams':'grades');
+ view.querySelector('.ranking-load-error')?.remove();
+ view.setAttribute('aria-busy','true');
+ try{
+  if(teams&&!rankingsData){
+   await loadBundle('rankings');
+   if(!rankingsData){rankingsData=window.UHC_RANKINGS;initializeRankings();}
+  }else if(!teams&&!playerRankingData){
+   await loadBundle('player-rankings');
+   if(!playerRankingData){playerRankingData=window.UHC_PLAYER_RANKINGS;initializePlayerRankings();}
+  }
+  if(request===rankingRequest&&!view.hidden)rankingsRoute();
+ }catch(error){
+  console.error(error);
+  if(request!==rankingRequest)return;
+  const retry=document.createElement('button');
+  retry.className='ranking-load-error';retry.textContent='Rankings unavailable. Retry';
+  retry.onclick=openRankings;view.prepend(retry);
+ }finally{if(request===rankingRequest)view.removeAttribute('aria-busy');}
+}
+
 const sidebarDesktop=matchMedia('(min-width:1100px)');
 const sidebar=document.querySelector('header.nav');
 const sidebarStateKey='uhc.sidebar.state';
@@ -164,11 +262,20 @@ function tab(){
  const hash=location.hash.slice(1)||pageRoute;
  const switchingModernCategory=visibleRankingEra==='modern'&&getRankingsMode(location.hash)==='grades';
  updateRankingEraBanner(location.hash);
- const selected=hash==='about'||hash.startsWith('about-')?'about':hash==='rankings'||hash.startsWith('rankings-')||hash.startsWith('rank-player-')||hash.startsWith('team-color-')?'rankings':hash==='players'||hash.startsWith('player-')?'players':['stats','trivia'].includes(hash)?hash:'seasons';
+ const selected=hash==='about'||hash.startsWith('about-')?'about':
+  /^(rankings(?:-|$)|rank-player-|team-color-)/.test(hash)?'rankings':
+  hash==='players'||hash.startsWith('player-')?'players':
+  ['stats','trivia','seasons'].includes(hash)?hash:
+  /^season-\d+$/.test(hash)?'seasons':pageRoute.split('-')[0];
  document.title=selected[0].toUpperCase()+selected.slice(1)+' | Hyalus UHC';
  for(const page of ['seasons','players','stats','rankings','trivia','about'])$(page+'-view').hidden=selected!==page;
  $('placeholder-view').hidden=true;
- if(selected==='trivia')renderTrivia();if(selected==='rankings')rankingsRoute();if(selected==='stats')renderStats();if(selected==='players')playersRoute();
+ if(selected==='seasons')showSeasons();
+ if(selected==='trivia')renderTrivia();
+ if(selected==='rankings')openRankings();
+ if(selected==='stats')renderStats();
+ if(selected==='players')playersRoute();
+ else profilePhotosCleanup();
  if(!switchingModernCategory&&(Object.values(rankingModeHashes).includes(location.hash)||['rankings','rankings-players','rankings-grades'].includes(hash)))window.scrollTo({top:0,behavior:'instant'});
  document.querySelectorAll('[data-tab]').forEach(a=>{a.classList.toggle('active',a.dataset.tab===selected);if(a.dataset.tab===selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  const rankingNav=document.getElementById('nav-rankings');
@@ -192,11 +299,48 @@ document.addEventListener('click',event=>{
   return;
  }
  event.preventDefault();
- tab();
+ route();
  if(link.hasAttribute('data-ranking-nav')&&!matchMedia('(min-width:1100px)').matches)setRankingNavOpen(false);
  window.scrollTo({top:0,behavior:'instant'});
 });
-window.addEventListener('popstate',()=>tab());
+// Keep a single render per navigation even when both history events fire.
+let routedURL;
+function route(){
+ if(routedURL===location.href)return;
+ routedURL=location.href;
+ tab();
+ if(location.hash==='#players'||location.hash==='#seasons'||location.hash.startsWith('#player-'))window.scrollTo({top:0,behavior:'instant'});
+}
+window.addEventListener('popstate',route);
+window.addEventListener('hashchange',route);
+
+document.querySelector('.skip').addEventListener('click',event=>{
+ event.preventDefault();
+ const main=$('main');main.tabIndex=-1;main.focus({preventScroll:true});
+ window.scrollTo({top:0,behavior:'instant'});
+});
+function showSeasons(){
+ const id=Number(location.hash.match(/^#season-(\d+)$/)?.[1]);
+ if(id&&seasons.some(s=>s.id===id)){
+  if(!filtered().some(s=>s.id===id)){
+   $('search').value='';$('year').value='';$('year').title=$('year').selectedOptions[0].textContent;
+  }
+  render(id);
+  const url=location.href;
+  requestAnimationFrame(()=>{
+   if(location.href===url)$('season-'+id)?.scrollIntoView({behavior:'instant',block:'start'});
+  });
+ }else render();
+}
+function syncNavHeight(){
+ const height=sidebarDesktop.matches?0:Math.ceil(sidebar.getBoundingClientRect().height);
+ document.documentElement.style.setProperty('--archive-nav-height',height+'px');
+}
+syncNavHeight();
+new ResizeObserver(syncNavHeight).observe(sidebar);
+sidebarDesktop.addEventListener('change',syncNavHeight);
+
+
 $('unique-count').textContent=profileData.recordedPlayers;
 $('season-index').innerHTML=seasons.map(s=>`<a href="#season-${s.id}" data-season="${s.id}" aria-label="Go to season ${s.id}">${String(s.id).padStart(2,'0')}</a>`).join('');
 const originalFilterWidth=$('year').getBoundingClientRect?.().width;
@@ -205,21 +349,27 @@ updateSeasonFilterOptions();
 $('season-filter-category').addEventListener('change',()=>{updateSeasonFilterOptions();render();});
 $('search').addEventListener('input',render);$('year').addEventListener('change',()=>{$('year').title=$('year').selectedOptions[0]?.textContent||'';render();});$('order').addEventListener('change',render);
 $('reset').addEventListener('click',()=>{$('search').value='';$('season-filter-category').value='year';updateSeasonFilterOptions();$('order').value='old';render();});
-$('season-index').addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();if(!filtered().some(s=>s.id===Number(a.dataset.season))){$('search').value='';$('year').value='';render();}if(location.hash!==a.hash)history.pushState(null,'',a.hash);tab();document.getElementById('season-'+a.dataset.season)?.scrollIntoView({behavior:'instant',block:'start'});});
+$('season-index').addEventListener('click',e=>{
+ const link=e.target.closest('a');
+ if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ if(location.hash===link.hash){showSeasons();return;}
+ history.pushState(null,'',link.hash);
+ route();
+});
 document.addEventListener('click',e=>{
   const player=e.target.closest('[data-player]');if(!player)return;
   const name=player.dataset.player,profile=profileByName(name);
   if(profile){location.hash=profileHref(profile.name);return;}
   const identity=profileIdentity(name);
-  const formerName=identity==='Wheellerr'?'Wheelin_n_Dealin':'';
+  const formerName=profileData.formerNames[identity]?.join(', ')||'';
   const appearances=seasons.filter(s=>s.players.some(p=>profileIdentity(p.name)===profileIdentity(name)));
   $('player-content').innerHTML=`<p class="eyebrow">PLAYER RECORD</p><h2>${escape(identity)}</h2>${formerName?'<p>Former name: '+escape(formerName)+'</p>':''}<p>${appearances.length} recorded appearances · Debut in Season ${appearances[0].id}</p><table><thead><tr><th>Season</th><th>Team</th><th>Achievement</th></tr></thead><tbody>${appearances.map(s=>{const p=s.players.find(p=>profileIdentity(p.name)===identity);return `<tr><td><a href="#season-${s.id}" class="history-link">S${s.id}</a></td><td>${escape(p.team||p.color||'N/A')}</td><td>${escape(p.achievement||'—')}</td></tr>`;}).join('')}</tbody></table>`;$('player-dialog').showModal();
 });
 $('player-dialog').querySelector('.close').addEventListener('click',()=>$('player-dialog').close());
-$('player-dialog').addEventListener('click',e=>{if(e.target.closest('.history-link')){$('player-dialog').close();$('search').value='';$('year').value='';render();tab();}if(e.target===$('player-dialog')){const r=$('player-dialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('player-dialog').close();}});
+$('player-dialog').addEventListener('click',e=>{if(e.target.closest('.history-link')){$('player-dialog').close();}if(e.target===$('player-dialog')){const r=$('player-dialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('player-dialog').close();}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.crown.open').forEach(c=>{c.classList.remove('open');c.querySelector('button').setAttribute('aria-expanded','false');});});
-window.addEventListener('hashchange',()=>{tab();if(location.hash==='#players'||location.hash.startsWith('#player-'))window.scrollTo({top:0,behavior:'instant'});if(/^#season-\d+$/.test(location.hash)){const id=Number(location.hash.split('-')[1]);if(seasons.some(s=>s.id===id)&&!document.getElementById(`season-${id}`)){$('search').value='';$('year').value='';render();}document.getElementById(`season-${id}`)?.scrollIntoView({behavior:'instant',block:'start'});}});
-$('season-total').textContent=seasons.length;$('archive-years').textContent=seasons[0].date.slice(0,4)+'–'+seasons.at(-1).date.slice(0,4);$('season-range').textContent=String(seasons[0].id).padStart(2,'0')+'—'+String(seasons.at(-1).id).padStart(2,'0');initializeStats();initializePlayers();initializeRankings();initializePlayerRankings();initializeTrivia();render();tab();if(/^#season-\d+$/.test(location.hash))requestAnimationFrame(()=>document.querySelector(location.hash)?.scrollIntoView({behavior:'instant',block:'start'}));
+$('season-total').textContent=seasons.length;$('archive-years').textContent=seasons[0].date.slice(0,4)+'–'+seasons.at(-1).date.slice(0,4);$('season-range').textContent=String(seasons[0].id).padStart(2,'0')+'—'+String(seasons.at(-1).id).padStart(2,'0');initializeStats();initializePlayers();initializeTrivia();route();
 
 function initializeBackToTopPearl(){
  const button=$('back-to-top-pearl'),icon=button.querySelector('img');
@@ -325,32 +475,67 @@ document.querySelector('.hero-motion-toggle')?.addEventListener('click',event=>{
  new ResizeObserver(alignHeart).observe(letters);
  document.fonts.ready.then(alignHeart);
 })();
-/* A synchronized image copy keeps the blur independent of browser backdrop repaints. */
+// One shuffled loop shared by the clear and blurred layers. Fetch only nearby slides.
 (()=>{
  const hero=document.querySelector('.hero-with-photos');
- const glass=hero?.querySelector('.hero-copy-glass');
- const scene=hero?.querySelector(':scope>.hero-photo-window');
- if(!glass||!scene)return;
- // Shuffle once, then repeat that same order for a continuous loop and matching blur.
- const groups=[...scene.querySelectorAll('.hero-photo-group')];
- const images=[...groups[0].children];
- for(let i=images.length-1;i>0;i--){
-  const j=Math.floor(Math.random()*(i+1));
-  [images[i],images[j]]=[images[j],images[i]];
- }
- groups[0].replaceChildren(...images);
- for(const group of groups.slice(1))group.replaceChildren(...images.map(image=>image.cloneNode(true)));
- glass.replaceChildren(scene.cloneNode(true),hero.querySelector(':scope>.hero-photo-shade').cloneNode(true));
+ const glass=hero.querySelector('.hero-copy-glass');
+ const scene=hero.querySelector(':scope>.hero-photo-window');
  const original=scene.querySelector('.hero-photo-track');
- const blurred=glass.querySelector('.hero-photo-track');
- const sync=()=>{
+ const motion=matchMedia('(prefers-reduced-motion:reduce)');
+ let blurred,slides,nearby,inView=false;
+ function sync(){
+  if(!blurred)return;
   hero.style.setProperty('--hero-scene-width',hero.getBoundingClientRect().width+'px');
   const source=original.getAnimations()[0],copy=blurred.getAnimations()[0];
-  if(source&&copy)copy.currentTime=source.currentTime;
- };
- new ResizeObserver(sync).observe(hero);
- requestAnimationFrame(sync);
- matchMedia('(prefers-reduced-motion:reduce)').addEventListener('change',()=>requestAnimationFrame(sync));
+  if(source&&copy){
+   if(source.startTime!==null&&source.playState==='running')copy.startTime=source.startTime;
+   else copy.currentTime=source.currentTime;
+  }
+ }
+ function prepare(){
+  const groups=[...original.children],images=[...groups[0].children];
+  for(let i=images.length-1;i>0;i--){
+   const j=Math.floor(Math.random()*(i+1));
+   [images[i],images[j]]=[images[j],images[i]];
+  }
+  const first=document.getElementById('first-photo')?.getAttribute('href');
+  const index=first?images.findIndex(img=>img.dataset.hero===first):-1;
+  if(index>0)[images[0],images[index]]=[images[index],images[0]];
+  groups[0].replaceChildren(...images);
+  for(const group of groups.slice(1))group.replaceChildren(...images.map(img=>img.cloneNode(true)));
+  glass.replaceChildren(scene.cloneNode(true),hero.querySelector(':scope>.hero-photo-shade').cloneNode(true));
+  blurred=glass.querySelector('.hero-photo-track');
+  const copies=blurred.querySelectorAll('img');
+  slides=new Map([...original.querySelectorAll('img')].map((img,i)=>[img,copies[i]]));
+  nearby=new IntersectionObserver(entries=>{
+   if(!inView||document.hidden)return;
+   for(const {target,isIntersecting} of entries){
+    if(!isIntersecting)continue;
+    nearby.unobserve(target);
+    if(target.dataset.hero){
+     target.src=target.dataset.hero;
+     slides.get(target).src=target.src;
+    }
+   }
+  },{root:scene,rootMargin:'0px 100px 0px 700px'});
+  new ResizeObserver(sync).observe(hero);
+ }
+ function update(){
+  const active=inView&&!document.hidden;
+  hero.classList.toggle('hero-offscreen',!active);
+  if(!active){nearby?.disconnect();return;}
+  if(!blurred)prepare();
+  for(const img of slides.keys())if(!img.hasAttribute('src'))nearby.observe(img);
+  sync();
+ }
+ new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;update();}).observe(hero);
+ document.addEventListener('visibilitychange',update);
+ motion.addEventListener('change',()=>requestAnimationFrame(sync));
 })();
 
-matchMedia('(max-width:800px)').addEventListener('change',event=>{document.querySelectorAll('.season-card .team-join-row>td:first-child').forEach(cell=>cell.colSpan=event.matches?2:3);});
+mobileSeasons.addEventListener('change',event=>{
+ for(const season of seasons){
+  const faces=seasonCards.get(season.id)?.querySelector('.season-header-roster>.faces');
+  if(faces)faces.innerHTML=rosterHeads(season);
+ }
+ document.querySelectorAll('.season-card .team-join-row>td:first-child').forEach(cell=>cell.colSpan=event.matches?2:3);});

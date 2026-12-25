@@ -618,7 +618,7 @@ table:has(>tbody>.mole-row){border-collapse:separate;border-spacing:0}
 .trophy-hover-hint{display:none}
 @media(hover:hover) and (pointer:fine){.trophy-hover-hint{display:inline}.trophy-tap-hint{display:none}}
 .profile-primary .trophy-grid{gap:8px}
-.profile-primary .trophy-tile,.ranking-index-tile,.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel),#seasons-view #reset,#back-to-top-pearl,.ore-select-bevel{
+.profile-primary .trophy-tile,.ranking-index-tile,.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all),#seasons-view #reset,#back-to-top-pearl,.ore-select-bevel{
  position:relative;isolation:isolate;
  background:color-mix(in srgb,var(--trophy-color) 66%,#101218);
  border:2px solid color-mix(in srgb,var(--trophy-color) 45%,#090a0c);
@@ -631,14 +631,14 @@ table:has(>tbody>.mole-row){border-collapse:separate;border-spacing:0}
 .trophy-tile .trophy-title{display:block;max-width:100%;margin:0;font-size:12px;line-height:inherit;overflow-wrap:anywhere;transform:translateY(-3px)}
 .trophy-tile .trophy-art{display:grid;place-items:center;width:var(--trophy-art-size);height:var(--trophy-art-size);max-width:100%;transform:translateY(-3px)}
 .trophy-tile .trophy-art img{display:block;width:var(--trophy-art-size);height:var(--trophy-art-size);max-width:100%;object-fit:contain}
-.profile-primary .trophy-tile::before,.ranking-index-tile::before,.career-tabs button::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel)::before,.ore-select-bevel::before{
+.profile-primary .trophy-tile::before,.ranking-index-tile::before,.career-tabs button::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all)::before,.ore-select-bevel::before{
  content:'';position:absolute;inset:0 0 6px;z-index:-1;pointer-events:none;
  background:linear-gradient(180deg,color-mix(in srgb,var(--trophy-color) 91%,white),var(--trophy-color));
  box-shadow:inset 0 0 0 2px #ffffff38;
  transition:filter .1s ease
 }
-@media(hover:hover){.profile-primary .trophy-tile:hover::before,.ranking-index-tile:hover::before,.career-tabs button:hover::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:hover::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel):hover::before,.ore-select-bevel:hover::before{filter:brightness(1.16)}}
-.profile-primary .trophy-tile:focus-visible,.ranking-index-tile:focus-visible,.career-tabs button:focus-visible,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:focus-visible,:is(#rankings-view .ranking-bevel,#about-view .about-bevel):focus-visible{outline:2px solid #dbe8ff;outline-offset:2px}
+@media(hover:hover){.profile-primary .trophy-tile:hover::before,.ranking-index-tile:hover::before,.career-tabs button:hover::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:hover::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all):hover::before,.ore-select-bevel:hover::before{filter:brightness(1.16)}}
+.profile-primary .trophy-tile:focus-visible,.ranking-index-tile:focus-visible,.career-tabs button:focus-visible,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:focus-visible,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all):focus-visible{outline:2px solid #dbe8ff;outline-offset:2px}
 .trophy-tile img,.trophy-dialog-header img{filter:drop-shadow(1px 0 #14151a99) drop-shadow(-1px 0 #14151a99) drop-shadow(0 2px #14151ab0)}
 .trophy-tile strong{text-shadow:0 1px 2px #000}
 .profile-primary .trophy-tile small{display:none}
@@ -655,12 +655,12 @@ table:has(>tbody>.mole-row){border-collapse:separate;border-spacing:0}
 .trophy-tile .trophy-count{position:absolute;inset:auto 0 8px;text-align:center;color:color-mix(in srgb,var(--trophy-color) 68%,#101218);font:400 10px/12px 'Minecraft Trophy Count',monospace;font-synthesis:none;text-shadow:none;pointer-events:none;white-space:nowrap}
 .trophy-earned{display:block;margin-top:4px;color:var(--cream);font-size:12px;font-weight:400}
 
-.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel){--trophy-color:var(--control-face,#394454);color:#f5f7fa;font-weight:600;padding:7px 12px 13px}
+.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all){--trophy-color:var(--control-face,#394454);color:#f5f7fa;font-weight:600;padding:7px 12px 13px}
 .career-tabs button[aria-selected="true"],:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button[aria-pressed="true"]{--trophy-color:#a8c7ff;color:#101c2c}
-.profile-primary .trophy-tile,.ranking-index-tile,.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel){transition:transform .08s ease-out}
-.profile-primary .trophy-tile:active,.ranking-index-tile:active,.career-tabs button:active,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:active,:is(#rankings-view .ranking-bevel,#about-view .about-bevel):active{transform:translateY(2px)}
-.profile-primary .trophy-tile:active::before,.ranking-index-tile:active::before,.career-tabs button:active::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:active::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel):active::before{bottom:4px}
-@media(prefers-reduced-motion:reduce){.profile-primary .trophy-tile,.profile-primary .trophy-tile::before,.ranking-index-tile,.ranking-index-tile::before,.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel),.career-tabs button::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel)::before{transition:none}}
+.profile-primary .trophy-tile,.ranking-index-tile,.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all){transition:transform .08s ease-out}
+.profile-primary .trophy-tile:active,.ranking-index-tile:active,.career-tabs button:active,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:active,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all):active{transform:translateY(2px)}
+.profile-primary .trophy-tile:active::before,.ranking-index-tile:active::before,.career-tabs button:active::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button:active::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all):active::before{bottom:4px}
+@media(prefers-reduced-motion:reduce){.profile-primary .trophy-tile,.profile-primary .trophy-tile::before,.ranking-index-tile,.ranking-index-tile::before,.career-tabs button,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all),.career-tabs button::before,:is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button::before,:is(#rankings-view .ranking-bevel,#about-view .about-bevel,#trivia-toggle-all)::before{transition:none}}
 
 :is(#stats-view,#rankings-view) :is(.stats-mode,.stats-subtabs) button{white-space:normal}
 .ore-select-bevel{--trophy-color:var(--control-face,#394454);display:inline-flex;transition:transform .08s ease-out}
@@ -1591,3 +1591,90 @@ header.nav .nav-section-clip{min-height:0;overflow:hidden}
  header.nav .nav-section-reveal,header.nav .nav-section-marker{transition:none}
 }
 header.nav nav .nav-section.nav-section-restoring .nav-section-reveal{transition:none}
+
+/* Delay painting distant results while keeping their text available to Find. */
+.season-card{content-visibility:auto;contain-intrinsic-block-size:auto calc(156px + var(--estimated-rows,14)*38px)}
+.season-card:has(.crown-link:is(:hover,:focus)){content-visibility:visible}
+.hero-offscreen .hero-photo-track{animation-play-state:paused}
+.outcome-jump{background:#35465d;color:#edf4ff;border:1px solid #8aa9cf;padding:8px 14px;min-height:42px;font:600 13px 'Segoe UI',sans-serif;cursor:pointer}
+.outcome-jump:hover{background:#425e80}
+.outcome-visual .outcome-chart-meta{align-items:center;flex-wrap:wrap}
+@media(max-width:1099px){
+ html{scroll-padding-top:calc(var(--archive-nav-height,92px) + 8px)}
+ .about-page :is(.about-section,.about-dragon-section,#crown-history-title,#crown-history-start){scroll-margin-top:0}
+
+}
+@media(max-width:800px){
+ header.nav{padding:6px 2px 4px;gap:3px}
+ header.nav nav{flex-wrap:nowrap;gap:0;max-width:490px;width:100%;justify-content:space-evenly}
+ header.nav nav>a[data-tab],header.nav .nav-section-toggle{justify-content:center;height:42px;font-size:clamp(11px,3.15vw,14px);padding:0 clamp(2px,1.2vw,10px);letter-spacing:0}
+ header.nav nav .nav-section{flex:none}
+ .archive{display:flex;flex-direction:column;gap:0;padding-top:18px}
+ .archive-main{display:contents}
+ .archive .toolbar{order:-2;margin-bottom:14px}
+ .archive .archive-result-summary{order:-1}
+ .archive aside{width:100%}
+ .archive .legend span,.archive .aside-heading,#result-count,.hero-numbers div span{font-size:12px;letter-spacing:.3px}
+ .archive .season-index a{height:39px;font-size:12px}
+ .archive .toolbar input,.archive .toolbar select,.archive .toolbar button{font-size:13px}
+ .archive .toolbar input{font-size:16px}
+ .hero-with-photos .hero-motion-toggle{width:40px;height:40px;bottom:8px;right:8px}
+ .season-card{contain-intrinsic-block-size:auto calc(180px + var(--estimated-rows,14)*61px)}
+ .season-card .season-top{gap:12px;padding:12px}
+ .season-card .season-number{grid-row:1}
+ .season-card .season-number strong{font-size:38px}
+ .season-card .season-info h3{font-size:14px;line-height:1.35}
+ .season-card .season-date-divider{display:none}
+ .season-card .season-date-line>.time-box small,.season-card .season-number small{font-size:12px;letter-spacing:.3px}
+ .season-card .season-header-roster>.faces,.season-card .season-header-roster>.faces[hidden],
+ .season-card:not(.season-replaying) .season-header-roster{display:none!important}
+ .season-card .season-header-actions{grid-column:1/-1;grid-row:2;gap:6px;width:100%;flex-wrap:nowrap}
+ .season-card .season-header-actions>.season-header-button{height:44px;font-size:12px;padding-inline:8px;white-space:normal;line-height:1.15}
+ .season-card .season-header-actions>.season-youtube-button{flex:0 0 46px}
+ .season-card.season-replaying .season-info{display:contents}
+ .season-card.season-replaying .season-date-line{grid-column:2;grid-row:1}
+ .season-card.season-replaying .season-header-roster{grid-column:1/-1;grid-row:3;margin:0}
+ .season-card .season-replay-tools :is(button,select,.ore-select-bevel){height:42px;min-height:42px;font-size:12px}
+ .season-card .season-replay-tools button{padding-block:5px 10px}
+ .season-card .season-replay-tools input[type=range]{min-height:30px}
+ .season-card :is(.replay-heart,.replay-heart img,.season-survivor-hearts img){width:clamp(11px,3.6vw,16px);height:clamp(11px,3.6vw,16px)}
+ .season-card .replay-heart>span{height:100%}
+ .season-card .replay-hearts{gap:1px}
+ .season-card .season-header-actions>.season-header-button:not(.season-youtube-button){flex:1 1 auto;max-width:170px}
+ .season-card .table-wrap>table th{font-size:12px;letter-spacing:.35px}
+ .season-card .mobile-season-team .season-team-label,.season-card .mobile-season-team .mole-cover,
+ .season-card .mobile-season-time,.season-card .team-join-heading>span,.season-card .team-join-heading strong,
+ .season-card .team-join-person .player-name,.season-card .player-name,.season-card .death{font-size:12px}
+ .season-card .player-name,.season-card .season-team-link{display:inline-flex;align-items:center;min-height:24px;overflow-wrap:anywhere}
+ .season-card .mobile-season-team{margin-top:0}
+ .season-card .mobile-season-time{color:#ccd1db}
+ .outcome-chart-meta,.outcome-chart-meta span:last-child{font-size:12px;letter-spacing:.4px;gap:8px;color:#c6cdd8}
+ .outcome-plot .outcome-axis-label,.outcome-plot .outcome-season-label{font-size:18px;fill:#d6deea}
+ .outcome-plot .outcome-axis-title{font-size:15px}
+ .outcome-plot:has(.outcome-scale) .outcome-axis-title{display:none}
+ .outcome-key-item,.outcome-mode-label,.stats-dropdown summary,.stats-dropdown-menu button{font-size:13px}
+ .stats-dropdown-menu button{min-height:42px}
+ .outcome-key-item{gap:6px}
+ .outcome-key{gap:12px;padding:14px 10px}
+ .chart-scroll-rail{height:36px}
+ #player-directory .directory-debut,#ranking-index a,.stats-title-tools>span,
+ .team-score span,.team-metrics span,.team-metrics small,.team-history td small,
+ .team-ranking-header p:last-child,.team-ranking-header .eyebrow,.team-size-breakdown-heading,
+ .stats-grouped-table thead tr:not(.stats-title-row) th,.stats-count>span,
+ .season-stat-table th,.season-stat-table th button,.season-winners-table td,
+ :is(#season-grade-table,#ranking-history-table) thead th,.grade-era-coverage{font-size:12px;letter-spacing:0}
+ .season-stat-table th button{min-height:36px}
+ .team-metrics>div{overflow-wrap:anywhere}
+ #ranking-index a{min-height:40px}
+ .team-score span{display:block;max-width:105px;line-height:1.25}
+ .season-winners-table th button{white-space:normal}
+ .season-winners-table .season-stat-person a{display:inline-flex;align-items:center;min-height:24px}
+ .season-card .mobile-season-team .season-team-link{max-width:100%}
+ .season-card .season-header-actions>.season-header-button:focus-visible{outline-offset:0}
+}
+@media(max-width:370px){
+ header.nav nav>a[data-tab],header.nav .nav-section-toggle{padding-inline:2px;letter-spacing:-.2px}
+ .season-card .season-header-actions>.season-header-button{padding-inline:5px}
+ .outcome-key{grid-template-columns:1fr}
+ #player-directory .player-grid{grid-template-columns:1fr}
+}

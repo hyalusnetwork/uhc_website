@@ -1,22 +1,25 @@
 {
   "graphs": [
+    "Player outcomes by season",
     "Death Time",
-    "Death Type",
-    "Game Length, First Blood, & First Death",
+    "Match Milestones",
     "Team Size",
-    "Timeline",
-    "Season Death Pct"
+    "Game Version",
+    "Calendar",
+    "Timeline"
   ],
   "tables": [
     "Season Winners",
-    "First Damage",
-    "First Death",
-    "First Blood",
     "Top Killer",
-    "Final Boss",
     "Ironman",
+    "Final Boss",
+    "First Blood",
+    "First Death",
+    "First Damage",
     "All-Time Wins",
     "All-Time PVE Kills",
+    "Mob Damage",
+    "PVP Environmental Damage",
     "All-Time PVP Kills",
     "Favorite Victim",
     "All-Time Ironmen"

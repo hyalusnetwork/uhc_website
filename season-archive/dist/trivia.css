@@ -1,217 +1,184 @@
-/* Compact, shared record book. Diamond = all time; emerald = one season. */
-.trivia-page{max-width:1480px;margin:auto;padding:30px 4% 50px}
-.trivia-hero{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:22px}
-.trivia-hero .eyebrow{margin-bottom:8px}
-.trivia-hero h1{font-size:clamp(32px,4vw,48px);letter-spacing:-1.5px;line-height:1.12}
-.trivia-hero>img{width:52px;height:52px;object-fit:contain;image-rendering:pixelated}
-#trivia-summary{font-size:11px;color:var(--muted);margin:10px 0 0}
-.trivia-controls{display:flex;gap:10px;margin-bottom:12px;align-items:center}
-.trivia-controls .search{flex:1;min-width:0}
-.trivia-controls select{font-size:12px}
-.trivia-categories{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
-.trivia-categories button{font-size:10px;padding:8px 12px}
-#trivia-count{font-size:10px;margin:0;color:var(--muted)}
-.trivia-feed-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:16px 0 14px;padding-top:16px;border-top:1px solid var(--line)}
-.trivia-feed-heading h2{font-size:22px;margin:0;letter-spacing:-.5px}
-.trivia-key{display:flex;gap:16px;flex-wrap:wrap;font-size:10px;color:var(--muted)}
-.trivia-key>span{display:inline-flex;align-items:center;gap:6px}
-.trivia-key>span:before{content:'';width:8px;height:8px;background:var(--record-accent,#aeb4bf);box-shadow:inset 2px 2px 0 #ffffff30,inset -2px -2px 0 #0005}
-.trivia-grid{columns:3;column-gap:14px}
-.trivia-entry{break-inside:avoid;margin-bottom:14px;min-width:0}
-.trivia-grid--packed{display:grid;columns:auto;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1px;column-gap:14px;align-items:start}
-.trivia-grid--packed .trivia-entry{margin:0}
-.trivia-page .trivia-record,.trivia-page .trivia-fact{padding:15px 16px;background:var(--panel);display:flex;flex-direction:column;min-width:0;box-shadow:0 3px 0 #08090b,inset 0 1px 0 #ffffff06}
-.trivia-page .trivia-record{position:relative;padding-bottom:22px;border:1px solid var(--record-edge);border-top:3px solid var(--record-accent);background:linear-gradient(135deg,var(--record-wash),var(--panel) 65%)}
-.trivia-page .trivia-fact{border:1px solid #4b5058;border-top:3px solid #aeb4bf}
-.trivia-record-top,.trivia-fact-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:7px;min-height:28px}
-.trivia-record-top>span,.trivia-fact-top>span{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--record-accent,var(--muted));font-weight:650}
-.trivia-record-top img,.trivia-fact-top img{image-rendering:pixelated;object-fit:contain;flex:none}
-.trivia-page .trivia-record h3,.trivia-page .trivia-fact h3{font-size:14px;line-height:1.4;font-weight:650;margin:0 0 10px;letter-spacing:0}
-.trivia-record-value{display:flex;align-items:baseline;gap:8px;margin-bottom:12px;flex-wrap:wrap}
-.trivia-record-value strong{font:30px Consolas,monospace;color:var(--record-accent);letter-spacing:-1px;line-height:1.1}
-.trivia-record-value>span{font-size:10px;color:var(--muted)}
-.trivia-record-holders{margin-bottom:0;padding-right:24px}
-.trivia-instance{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;margin-bottom:7px;line-height:1.5}
-.trivia-instance:last-child{margin-bottom:0}
-.trivia-person{display:inline-flex;gap:6px;align-items:center;overflow-wrap:anywhere;min-width:0;max-width:100%}
-.trivia-person .face{width:21px;height:21px;flex:none}
-.trivia-person a,.trivia-seasons a{color:var(--green);text-decoration:none;overflow-wrap:anywhere}
-.trivia-person a:hover,.trivia-seasons a:hover{text-decoration:underline}
-.trivia-seasons{display:inline-flex;gap:5px;flex-wrap:wrap;font:10px Consolas,monospace;margin-left:4px}
-.trivia-instance-detail{font-size:10px;color:var(--muted);line-height:1.6}
-.trivia-connect{color:var(--muted)}
-.trivia-info{position:absolute;right:14px;bottom:10px;background:none;border:0;font-size:15px;line-height:20px;padding:0 3px;cursor:help}
-.trivia-fact>p{color:#c7ccd5;font-size:12px;line-height:1.65;margin:0 0 12px}
-.trivia-fact-source{border-top:1px solid var(--line);padding-top:10px;margin-top:auto;display:flex;gap:10px;justify-content:space-between;font-size:9px;color:var(--muted);line-height:1.5}
-.trivia-page .trivia-archival{border-top-color:#d5bc79}
-.trivia-archival .trivia-fact-source{color:#d5bc79}
-.trivia-fact-preview{margin-bottom:12px}
-.trivia-instances{border-top:1px solid var(--line);padding-top:10px;margin-bottom:12px;font-size:10px;color:var(--muted)}
-.trivia-instances summary{cursor:pointer;color:var(--green)}
-.trivia-instances>div{margin-top:12px;max-height:300px;overflow:auto;padding-right:8px}
-.trivia-milestone-number{font:11px Consolas,monospace;color:var(--gold);min-width:32px}
-.trivia-sources{margin-top:24px;border:1px solid var(--line);background:var(--panel);padding:16px 18px;color:var(--muted);font-size:11px}
-.trivia-sources summary{color:var(--green);cursor:pointer}
-.trivia-sources p{line-height:1.8}
-.trivia-sources>details{margin:17px 0}
-.trivia-reference-table{min-width:600px;font-size:10px}
-.trivia-reference-table td>span{display:inline-block;margin:3px 12px 3px 0}
-.trivia-reference-table b{font:9px Consolas,monospace;color:var(--green);margin-right:5px}
-.trivia-sources .table-wrap{max-height:450px}
-.trivia-sources td:first-child{border-left:0;width:auto}
-.trivia-sources table{font-size:11px;min-width:500px}
-@media(max-width:1050px){.trivia-grid{columns:2}.trivia-grid--packed{columns:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.trivia-feed-heading{align-items:flex-start}.trivia-key{gap:8px 14px;justify-content:flex-end;max-width:270px}}
-@media(max-width:600px){.trivia-page{padding:24px 4% 40px}.trivia-hero{margin-bottom:18px}.trivia-hero .eyebrow{font-size:8px;letter-spacing:1.5px}.trivia-hero>img{width:36px;height:36px}.trivia-controls{flex-wrap:wrap}.trivia-controls .search{flex-basis:100%}.trivia-controls>label:not(.search){flex:1}.trivia-controls select{width:100%}.trivia-categories{gap:6px}.trivia-categories button{padding:7px 9px}.trivia-feed-heading{flex-direction:column;gap:10px}.trivia-key{justify-content:flex-start;max-width:none;font-size:9px}.trivia-grid{columns:1}.trivia-grid--packed{columns:auto;grid-template-columns:minmax(0,1fr)}.trivia-hero h1{font-size:32px}}
-
-/* Trivia follows the archive's shared width, quiet palette and row layout. */
-#trivia-view{max-width:1400px;margin:auto;padding:52px 5% 70px}
-#trivia-view .trivia-hero{margin-bottom:28px}
-#trivia-view .trivia-hero h1{font-size:clamp(34px,4vw,52px)}
-#trivia-view .trivia-controls{gap:14px;margin-bottom:18px}
-#trivia-view .trivia-subject-label{flex:none}
-#trivia-view #trivia-subject,#trivia-view #trivia-subject:hover{display:block;height:42px;min-width:210px;padding:0 32px 6px 14px;background:transparent;border:0;box-shadow:none;color:#f5f7fa;cursor:pointer;font-size:13px;font-weight:600}
-#trivia-subject option{background:#394454;color:#f5f7fa}
-#trivia-view .trivia-feed-heading{margin:20px 0 16px}
-#trivia-view .trivia-grid{display:flex;flex-direction:column;gap:12px;columns:auto}
-#trivia-view .trivia-entry{margin:0}
-#trivia-view .trivia-record,#trivia-view .trivia-fact{position:relative;display:grid;gap:8px 26px;padding:20px 24px;background:#24272cee;border:1px solid #515863;border-top:1px solid #737b88;box-shadow:0 3px 0 #0b0d10;min-width:0;--record-accent:#e4e8ee}
-#trivia-view .trivia-record{grid-template-columns:minmax(0,1.15fr) minmax(110px,.45fr) minmax(0,1.2fr);grid-template-rows:auto auto;align-items:center;padding-right:54px}
-#trivia-view .trivia-record-top{grid-column:1;grid-row:1;margin:0;justify-content:flex-start;flex-direction:row-reverse;width:fit-content;gap:10px}
-#trivia-view .trivia-record h3{grid-column:1;grid-row:2;margin:0;font-size:17px;line-height:1.5}
-#trivia-view .trivia-record-value{grid-column:2;grid-row:1/3;margin:0;gap:6px}
-#trivia-view .trivia-record-value strong{font-size:30px;color:#f0f2f5}
-#trivia-view .trivia-record-value>span{font-size:12px}
-#trivia-view .trivia-record-holders{grid-column:3;grid-row:1/3;padding:0;margin:0}
-#trivia-view .trivia-record-top>span,#trivia-view .trivia-fact-top>span{color:#b8c3d2;font-size:10px;letter-spacing:.7px}
-#trivia-view .trivia-fact{grid-template-columns:minmax(0,.85fr) minmax(0,1.65fr);align-items:start}
-#trivia-view .trivia-fact-top{grid-column:1;grid-row:1;justify-content:flex-start;flex-direction:row-reverse;width:fit-content;margin:0;gap:10px}
-#trivia-view .trivia-fact h3{grid-column:1;grid-row:2/5;font-size:17px;line-height:1.5;margin:0}
-#trivia-view .trivia-fact>p{grid-column:2;font-size:14px;line-height:1.8;margin:0 0 8px;color:#e0e4eb}
-#trivia-view .trivia-fact-preview,#trivia-view .trivia-instances,#trivia-view .trivia-fact-source{grid-column:2;margin:0}
-#trivia-view .trivia-instance{font-size:13px;line-height:1.65;margin-bottom:7px}
-#trivia-view .trivia-instance:last-child{margin-bottom:0}
-#trivia-view .trivia-instance-detail,#trivia-view .trivia-seasons{font-size:12px}
-#trivia-view .trivia-info{right:16px;bottom:16px;font-size:18px}
-#trivia-view .trivia-instances{font-size:12px;padding-top:12px;margin-top:6px}
-#trivia-view .trivia-instances>div{max-height:none;overflow:visible}
-#trivia-view .trivia-fact-source{font-size:11px;margin-top:8px}
-#trivia-view .trivia-sources{font-size:13px;background:#24272cee}
-@media(max-width:800px){#trivia-view .trivia-record{grid-template-columns:minmax(0,1fr) minmax(100px,.4fr)}#trivia-view .trivia-record-holders{grid-column:1/3;grid-row:3;margin-top:6px}#trivia-view .trivia-fact{grid-template-columns:minmax(0,1fr)}#trivia-view .trivia-fact h3{grid-row:auto}#trivia-view .trivia-fact>*{grid-column:1}}
-@media(max-width:600px){#trivia-view{padding:32px 5% 50px}#trivia-view .trivia-controls{flex-direction:column;align-items:stretch}#trivia-view .trivia-controls .search{flex-basis:auto}#trivia-view .ore-select-bevel,#trivia-view #trivia-subject{width:100%}#trivia-view .trivia-record,#trivia-view .trivia-fact{padding:18px}#trivia-view .trivia-record{padding-bottom:42px;gap:8px 14px}#trivia-view .trivia-record h3,#trivia-view .trivia-fact h3{font-size:16px}#trivia-view .trivia-record-value strong{font-size:25px}#trivia-view .trivia-record-top>span{font-size:9px}}
-@media(max-width:800px){#trivia-view .trivia-fact>:is(.trivia-fact-top,h3,p,.trivia-fact-preview,.trivia-instances,.trivia-fact-source){grid-column:1;grid-row:auto}}
-
-/* A dedicated archive wall, with bookshelves and engraved record tablets. */
-#trivia-view::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/webp;base64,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") center top/960px 864px repeat;image-rendering:pixelated;opacity:.28;mask-image:linear-gradient(to right,#000,transparent min(30%,420px),transparent max(70%,calc(100% - 420px)),#000)}
-#trivia-view .trivia-feed-heading{border-top:0;padding-top:0;margin-top:24px}
-#trivia-view .trivia-record{grid-template-columns:180px minmax(0,1.1fr) minmax(100px,.45fr) minmax(0,1fr) 24px;grid-template-rows:auto;gap:18px;padding:14px 20px}
-#trivia-view .trivia-record>:is(.trivia-record-top,h3,.trivia-record-value,.trivia-record-holders,.trivia-info){grid-row:1;grid-column:auto;margin:0}
-#trivia-view .trivia-record .trivia-info{position:static;justify-self:end;align-self:center;padding:0;font-size:18px}
-#trivia-view .trivia-record-top{gap:8px}
-@media(max-width:1100px) and (min-width:801px){#trivia-view .trivia-record{grid-template-columns:135px minmax(0,1.1fr) 100px minmax(0,1fr) 20px;gap:12px;padding:14px}#trivia-view .trivia-record-top>span{font-size:9px}}
-@media(max-width:800px){#trivia-view .trivia-record{grid-template-columns:minmax(0,1fr) auto 22px;gap:10px 14px;padding:16px}#trivia-view .trivia-record .trivia-record-top{grid-column:1;grid-row:1}#trivia-view .trivia-record h3{grid-column:1;grid-row:2}#trivia-view .trivia-record .trivia-record-value{grid-column:2;grid-row:1/3}#trivia-view .trivia-record .trivia-record-holders{grid-column:1/4;grid-row:3}#trivia-view .trivia-record .trivia-info{grid-column:3;grid-row:1/3}}
-
-/* Tighter row interiors; preserve the existing type and icon sizes. */
-#trivia-view .trivia-record{padding-top:8px;padding-bottom:8px}
-#trivia-view .trivia-fact{padding-top:12px;padding-bottom:12px;row-gap:6px}
-@media(max-width:800px){#trivia-view .trivia-record{padding-top:10px;padding-bottom:10px}}
-
-/* Season-only feats use one wrapping line, including every matching season. */
-#trivia-view .trivia-season-row{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;align-items:center;align-self:center;grid-row:1/5}
-#trivia-view .trivia-season-row .trivia-instance{display:contents}
-#trivia-view .trivia-season-links{display:inline-flex;gap:6px;flex-wrap:wrap;margin:0}
-#trivia-view .trivia-season-links>a{display:inline-grid;place-items:center;min-width:34px;height:34px;font:600 11px Consolas,monospace;text-decoration:none}
-#trivia-view .trivia-season-links>a:hover{text-decoration:none}
-#trivia-view .trivia-instances{border-top:0;padding-top:0}
-@media(max-width:800px){#trivia-view .trivia-fact>.trivia-season-row{grid-column:1;grid-row:auto}}
-
-/* Facts share a single horizontal header with a wrapping list of instances. */
-#trivia-view .trivia-fact{grid-template-columns:180px minmax(0,1.1fr) minmax(0,1.5fr);align-items:center;column-gap:18px}
-#trivia-view .trivia-fact>:is(.trivia-fact-top,h3,.trivia-fact-body){grid-column:auto;grid-row:1;margin:0;min-width:0}
-#trivia-view .trivia-fact .trivia-fact-body{font-size:14px;line-height:1.8}
-#trivia-view .trivia-fact-body>p{margin:0 0 10px;color:#e0e4eb}
-#trivia-view .trivia-fact-body :is(.trivia-fact-preview,.trivia-season-row,.trivia-instances>div){display:flex;flex-wrap:wrap;gap:10px 18px;margin:0;align-items:center}
-#trivia-view .trivia-fact-body .trivia-instance{margin:0;max-width:100%}
-#trivia-view .trivia-fact-body .trivia-instances{margin-top:8px}
-#trivia-view .trivia-fact-body .trivia-instances>div{margin-top:10px}
-@media(max-width:1100px) and (min-width:801px){#trivia-view .trivia-fact{grid-template-columns:135px minmax(0,1fr) minmax(0,1.5fr);gap:12px;padding-inline:14px}}
-@media(max-width:800px){#trivia-view .trivia-fact{grid-template-columns:minmax(0,1fr);gap:10px}#trivia-view .trivia-fact>:is(.trivia-fact-top,h3,.trivia-fact-body){grid-row:auto;grid-column:1}}
-/* Scope sits beneath the stat title; the player column gains the former label space. */
-#trivia-view .trivia-record{grid-template-columns:28px minmax(0,1.1fr) minmax(100px,.45fr) minmax(0,1.5fr) 24px}
-#trivia-view .trivia-record>.trivia-record-heading{grid-column:2;grid-row:1;min-width:0}
-#trivia-view .trivia-record-heading h3{margin:0}
-#trivia-view .trivia-record-scope{display:block;margin-top:3px;font-size:10px;line-height:1.4;letter-spacing:.7px;text-transform:uppercase;color:#b8c3d2;font-weight:650}
-@media(max-width:800px){#trivia-view .trivia-record{grid-template-columns:28px minmax(0,1fr) auto 22px}#trivia-view .trivia-record .trivia-record-top{grid-column:1;grid-row:1}#trivia-view .trivia-record .trivia-record-heading{grid-column:2;grid-row:1}#trivia-view .trivia-record .trivia-record-value{grid-column:3;grid-row:1}#trivia-view .trivia-record .trivia-info{grid-column:4;grid-row:1}#trivia-view .trivia-record .trivia-record-holders{grid-column:2/5;grid-row:2}}
-/* Category filtering remains in the dropdown; rows reserve only an icon slot. */
-#trivia-view .trivia-fact{grid-template-columns:28px minmax(0,1.1fr) minmax(0,2fr)}
-@media(max-width:800px){#trivia-view .trivia-fact{grid-template-columns:28px minmax(0,1fr)}#trivia-view .trivia-fact>.trivia-fact-top{grid-column:1;grid-row:1}#trivia-view .trivia-fact>h3{grid-column:2;grid-row:1}#trivia-view .trivia-fact>.trivia-fact-body{grid-column:2;grid-row:2}}
-#trivia-view .trivia-record-holders{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-#trivia-view .trivia-record-holders .trivia-instance{margin:0}
-#trivia-view .trivia-season-group+.trivia-season-group{margin-top:16px}
-#trivia-view .trivia-season-group-heading{margin-bottom:10px}
-#trivia-view .trivia-fact>.trivia-fact-heading{grid-column:2;grid-row:1;min-width:0}
-#trivia-view .trivia-fact-heading h3{margin:0;font-size:17px;line-height:1.5}
-@media(max-width:800px){#trivia-view .trivia-fact>.trivia-fact-heading{grid-column:2;grid-row:1}#trivia-view .trivia-fact-heading h3{font-size:16px}}
-/* Slate-blue surfaces give the record book a brighter, cooler tone. */
-#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources){background:#35465a;border-color:#708399;border-top-color:#91a4b9;box-shadow:0 3px 0 #101923,inset 0 1px 0 #ffffff0c}
-#trivia-view :is(.trivia-record-scope,.trivia-instance-detail,.trivia-connect,.trivia-record-value>span){color:#d2dce8}
-#trivia-view :is(.trivia-person a,.trivia-seasons a,.trivia-instances summary,.trivia-sources summary){color:#d1e4ff}
-#trivia-view .trivia-fact-body>p{color:#eef2f7}
-#trivia-view .trivia-info{color:#e2ebf5}
-/* Static OreUI panel depth: inset face rim and a solid lower ledge. */
-#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources){
- background:#35465a;
- border:2px solid #1d2a39;
- border-bottom:6px solid #233143;
- box-shadow:inset 0 2px 0 #899bad,inset 2px 0 0 #61768c,inset -2px 0 0 #61768c,inset 0 -2px 0 #52677e,0 2px 0 #0c131d;
+/* Keep the bookshelf texture in the margins, away from the reading surface. */
+#trivia-view{
+ max-width:1320px;margin:auto;padding:32px 4% 56px;
+ container:trivia / inline-size;
+ --entry-color:#edf1f6;--entry-muted:#bfccdc;
+ --columns:20px minmax(0,1fr) 14% 16% 28% 18px;
+ --inset:16px;--gap:12px;
 }
-/* Highlight the static panel face without button movement. */
-#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources){transition:background-color .12s ease,box-shadow .12s ease}
-@media(hover:hover){
- #trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources):hover{
-  background-color:#40556d;
-  box-shadow:inset 0 2px 0 #b0c5dc,inset 2px 0 0 #839bb5,inset -2px 0 0 #839bb5,inset 0 -2px 0 #69839e,0 2px 0 #0c131d;
- }
+.trivia-hero{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.trivia-hero img,.trivia-category-icon,.trivia-icon{object-fit:contain;image-rendering:pixelated}
+/* Show the first frame of the horizontal clock sprite. */
+.trivia-clock{object-fit:cover;object-position:left}
+.trivia-hero h1{margin:0;font-size:clamp(1.5rem,3vw,2rem);font-weight:600;line-height:1.2;letter-spacing:-.03em}
+.trivia-hero h1 span{color:var(--green)}
+.trivia-controls{display:grid;grid-template-columns:minmax(0,1fr) 12rem 7.5rem;align-items:center;gap:10px;margin-bottom:16px}
+#trivia-view .search,#trivia-view .ore-select-bevel,#trivia-toggle-all{height:42px;width:100%;min-width:0}
+#trivia-view .search input{height:100%;min-width:0;width:100%;font-size:.875rem}
+#trivia-view .search input::placeholder{color:#aeb7c3}
+#trivia-view #trivia-subject{font-size:.875rem;font-weight:400;color:#f5f7fa;cursor:pointer}
+#trivia-view #trivia-subject{min-width:0;width:100%;height:100%;padding:0 8px 5px 12px;background:transparent;border:0;box-shadow:none}
+#trivia-subject option{background:#394454}
+#trivia-view #trivia-toggle-all{font-size:.875rem;padding:0 8px 6px}
+#trivia-toggle-all:disabled{cursor:default;opacity:.6}
+
+/* One bevel per topic. Headers and summaries share every column edge. */
+.trivia-subject-group{
+ margin-bottom:18px;border:2px solid #101419;box-shadow:0 2px #0a0c10;
+ background:#242d39;color:var(--entry-color);font-size:.875rem;line-height:1.4
 }
-#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources):focus-within{background-color:#40556d;box-shadow:inset 0 2px 0 #b0c5dc,inset 2px 0 0 #839bb5,inset -2px 0 0 #839bb5,inset 0 -2px 0 #69839e,0 2px 0 #0c131d}
-@media(prefers-reduced-motion:reduce){#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources){transition:none}}
-/* Brackets occupy an inset gutter, leaving the content and row right edges fixed. */
-#trivia-view .trivia-grid{gap:26px}
-#trivia-view .trivia-subject-group{position:relative;display:flex;flex-direction:column;gap:12px;padding-left:28px;min-width:0}
-#trivia-view .trivia-subject-group::before{content:'';position:absolute;top:0;bottom:0;left:0;width:15px;border:3px solid #91a8c1;border-right:0;pointer-events:none;box-shadow:-2px 0 0 #1a2735}
-@media(max-width:600px){#trivia-view .trivia-subject-group{padding-left:18px}#trivia-view .trivia-subject-group::before{width:9px;border-width:2px}}
-#trivia-view .trivia-group-items{display:flex;flex-direction:column;gap:12px;min-width:0}
-#trivia-view .trivia-subject-group::before{left:10px;width:9px;box-shadow:none}
-#trivia-view .trivia-group-toggle{position:absolute;left:0;top:50%;transform:translateY(-50%);z-index:1;width:24px;height:28px;padding:0;border:2px solid #91a8c1;background:#35465a;color:#f4f7fb;font:700 20px/24px Consolas,monospace;cursor:pointer;box-shadow:inset 0 1px #c2d4e6,0 2px #142130}
-#trivia-view .trivia-group-toggle:hover{background:#506b88}
-#trivia-view .trivia-group-summary{padding:12px 20px;background:#35465a;border:2px solid #1d2a39;border-bottom:6px solid #233143;box-shadow:inset 0 2px #899bad,inset 2px 0 #61768c,inset -2px 0 #61768c}
-#trivia-view .trivia-group-summary h2{font-size:17px;margin:0}
-#trivia-view #trivia-toggle-all{position:relative;isolation:isolate;flex:none;min-height:42px;padding:0 14px 6px;border:2px solid #202630;background:#25303e;color:#f5f7fa;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer}
-#trivia-view #trivia-toggle-all::before{content:'';position:absolute;inset:0 0 6px;z-index:-1;background:#394454;box-shadow:inset 0 0 0 2px #ffffff38;pointer-events:none}
-#trivia-view #trivia-toggle-all:hover::before{filter:brightness(1.16)}
-#trivia-view #trivia-toggle-all:active{transform:translateY(2px)}
-@media(max-width:600px){#trivia-view .trivia-subject-group{padding-left:30px}#trivia-view .trivia-controls{display:grid;grid-template-columns:minmax(0,1fr) auto}#trivia-view .trivia-controls .search{grid-column:1/3}#trivia-view #trivia-subject{min-width:0}#trivia-view .trivia-subject-label{min-width:0}#trivia-view #trivia-toggle-all{padding-inline:10px}}
-/* The full bracket is a button; its label follows the viewport inside end buffers. */
-#trivia-view .trivia-subject-group{padding-left:42px}
-#trivia-view .trivia-subject-group::before{display:none}
-#trivia-view .trivia-group-rail{position:absolute;inset:0 auto 0 0;width:32px;padding:12px 0;box-sizing:border-box}
-#trivia-view .trivia-group-rail .trivia-group-toggle{position:absolute;inset:0;width:32px;height:100%;transform:none;background:transparent;border:3px solid #91a8c1;border-right:0;box-shadow:none;z-index:0;cursor:pointer}
-#trivia-view .trivia-group-rail .trivia-group-toggle:hover{background:#a8c7ff18;border-color:#d1e4ff}
-#trivia-view .trivia-rail-label{position:sticky;top:100px;display:flex;flex-direction:column;align-items:center;gap:8px;width:26px;padding:4px 0;background:#141a23;color:#d9e8fa;pointer-events:none;z-index:1;max-height:calc(100% - 8px);box-sizing:border-box}
-#trivia-view .trivia-group-symbol{font:700 22px/24px Consolas,monospace;flex:none}
-#trivia-view .trivia-group-label{writing-mode:vertical-rl;font-size:11px;line-height:18px;font-weight:650;letter-spacing:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#trivia-view .is-collapsed .trivia-group-label{display:none}
-@media(max-width:600px){#trivia-view .trivia-subject-group{padding-left:36px}#trivia-view .trivia-group-rail,#trivia-view .trivia-group-rail .trivia-group-toggle{width:27px}#trivia-view .trivia-rail-label{width:24px;top:106px}}
-/* Read the bracket label bottom-to-top, with the original framed toggle face. */
-#trivia-view .trivia-group-label{transform:rotate(180deg)}
-#trivia-view .trivia-rail-label{background:transparent;padding:0}
-#trivia-view .trivia-group-symbol{display:grid;place-items:center;box-sizing:border-box;width:24px;height:28px;border:2px solid #91a8c1;background:#35465a;color:#f4f7fb;font:700 20px/24px Consolas,monospace;box-shadow:inset 0 1px #c2d4e6,0 2px #142130}
-#trivia-view .trivia-group-rail:has(.trivia-group-toggle:hover) .trivia-group-symbol{background:#506b88}
-/* Collapsed controls stay at their original inset rather than following scroll. */
-#trivia-view .is-collapsed .trivia-rail-label{position:relative;top:0}
-#trivia-view .trivia-category-icon{display:inline-block;width:16px;height:16px;object-fit:contain;image-rendering:pixelated;transform:rotate(90deg);vertical-align:middle;margin-bottom:5px}
-/* Brighter slate faces with the same static OreUI relief. */
-#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources,.trivia-group-summary){background-color:#42566e;box-shadow:inset 0 2px 0 #9aafc5,inset 2px 0 0 #788fa8,inset -2px 0 0 #788fa8,inset 0 -2px 0 #607b96,0 2px 0 #0c131d}
-@media(hover:hover){#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources):hover{background-color:#4e6782;box-shadow:inset 0 2px 0 #c0d4e9,inset 2px 0 0 #9ab2cc,inset -2px 0 0 #9ab2cc,inset 0 -2px 0 #819bb5,0 2px 0 #0c131d}}
-#trivia-view :is(.trivia-record,.trivia-fact,.trivia-sources):focus-within{background-color:#4e6782;box-shadow:inset 0 2px 0 #c0d4e9,inset 2px 0 0 #9ab2cc,inset -2px 0 0 #9ab2cc,inset 0 -2px 0 #819bb5,0 2px 0 #0c131d}
-#trivia-view .trivia-group-summary{display:flex;align-items:center;gap:12px}
-#trivia-view .trivia-summary-icon{width:24px;height:24px;flex:none;object-fit:contain;image-rendering:pixelated}
+#trivia-view .trivia-entry{border:0;box-shadow:none}
+#trivia-view .trivia-entry:nth-child(even){background:#293341}
+#trivia-view .trivia-subject-group h2{
+ position:sticky;top:var(--archive-nav-height,0px);z-index:3;
+ margin:0;font:inherit;letter-spacing:normal
+}
+.trivia-group-toggle,.trivia-row{
+ display:grid;grid-template-columns:var(--columns);column-gap:var(--gap);
+ align-items:center;width:100%;padding:0 var(--inset);text-align:left
+}
+.trivia-group-toggle{
+ min-height:44px;padding-block:6px 8px;font:inherit;font-size:.9375rem;font-weight:600;
+ color:#fff;background:#40546c;border:0;
+ box-shadow:inset 0 2px #849bb3,inset 0 -3px #28394c,inset 2px 0 #617992,inset -2px 0 #617992
+}
+.trivia-group-toggle:hover{background:#4a627e}
+.trivia-group-toggle:focus-visible{outline-offset:-3px}
+.trivia-column{font-size:.8125rem;font-weight:400;color:#e0ebf9}
+.trivia-group-toggle[aria-expanded=false] .trivia-column{visibility:hidden}
+.trivia-group-symbol{grid-column:-2;justify-self:center;font:400 1.25rem/1 Consolas,monospace}
+.trivia-row{
+ position:relative;min-height:3rem;padding-block:4px;
+ border-bottom:1px solid #3b4654;font-variant-numeric:tabular-nums
+}
+.trivia-row:hover,.trivia-row:focus-within,.trivia-row:has([aria-expanded=true]){background:#34455a}
+.trivia-row:has([aria-expanded=true]){box-shadow:inset 3px 0 #a8c7ff}
+#trivia-view .trivia-row h3{font:inherit;letter-spacing:normal;margin:0;overflow-wrap:anywhere}
+.trivia-disclosure{display:block;border:0;background:none;color:inherit;font:inherit;padding:0;text-align:left}
+.trivia-disclosure::after{content:"";position:absolute;inset:0;z-index:1}
+.trivia-disclosure:focus-visible{outline:none}
+.trivia-disclosure:focus-visible::after{outline:2px solid var(--green);outline-offset:-2px}
+.trivia-chevron{
+ justify-self:center;width:8px;height:8px;border:solid #b8c9dd;border-width:0 2px 2px 0;
+ transform:translateY(-2px) rotate(45deg)
+}
+.trivia-row:has([aria-expanded=true]) .trivia-chevron{transform:translateY(2px) rotate(225deg)}
+.trivia-type,.trivia-more{color:var(--entry-muted);font-size:.8125rem}
+.trivia-detail-type{display:none}
+.trivia-result{color:#ffdfa0}
+.trivia-fact .trivia-result{color:#b8dafa}
+.trivia-preview,.trivia-person,.trivia-season-links{display:flex;align-items:center;min-width:0;gap:8px}
+.trivia-preview{flex-wrap:wrap;gap:4px 8px}
+#trivia-view .player-face{--player-face-size:24px}
+.trivia-heads,.trivia-head-pair{display:flex;align-items:center;gap:6px}
+.trivia-head{display:grid;place-items:center;min-width:24px;min-height:28px;position:relative;z-index:2}
+.trivia-head:is(:hover,:focus-visible) .player-face{outline:2px solid var(--green);outline-offset:1px}
+.trivia-head-pair{gap:1px;color:var(--entry-muted)}
+.trivia-heads:has(.trivia-head-pair){gap:12px}
+.trivia-person{overflow-wrap:anywhere}
+.trivia-person a{color:#d7e8ff;text-decoration:none;line-height:1.8}
+.trivia-person a:hover{text-decoration:underline;text-underline-offset:3px;color:white}
+.trivia-row a{position:relative;z-index:2}
+.trivia-season-links{flex-wrap:wrap;gap:4px}
+.trivia-season-pairs{display:flex;gap:12px;color:var(--entry-muted)}
+.trivia-season-pairs .trivia-season-links{flex-wrap:nowrap;gap:2px}
+#trivia-view .trivia-season-links>a{
+ --season-depth-size:2px;--season-team:#43556b;
+ min-height:28px;min-width:38px;font:400 .8125rem/1.2 'Segoe UI',Arial,sans-serif
+}
+#trivia-view :is(button,a,summary){scroll-margin-top:48px}
+
+/* A disclosure can grow without resizing the entry above it. */
+.trivia-detail{
+ padding:14px var(--inset) 16px calc(var(--inset) + 20px + var(--gap));
+ background:#191f28;color:#d4dce6;line-height:1.6;box-shadow:inset 0 2px #10151c
+}
+.trivia-detail p,.trivia-sources p{max-width:78ch;margin:0;overflow-wrap:anywhere}
+.trivia-detail>*+*{margin-top:10px}
+.trivia-detail .trivia-source{font-size:.8125rem;color:#a9b8cb;margin-top:8px}
+.trivia-detail>.trivia-season-links{gap:6px;justify-content:flex-start}
+.trivia-death-heading{display:flex;align-items:center;gap:12px;font-variant-numeric:tabular-nums}
+.trivia-deaths+.trivia-death-heading{margin-top:20px}
+.trivia-deaths{list-style:none;padding:0;margin-bottom:0;max-width:50rem}
+.trivia-death-heading+.trivia-deaths{margin-top:4px}
+.trivia-deaths li{
+ display:grid;grid-template-columns:4.5rem 11rem minmax(0,1fr);align-items:center;
+ min-height:36px;padding:5px 0;gap:2px 12px
+}
+.trivia-deaths li+li{border-top:1px solid #323c49}
+.trivia-deaths time{color:#ffdfa0;font-variant-numeric:tabular-nums}
+.trivia-death-message{color:var(--entry-muted);overflow-wrap:anywhere;line-height:1.45}
+@container trivia (max-width:34rem){
+ .trivia-deaths li{grid-template-columns:4rem minmax(0,1fr);padding-block:8px}
+ .trivia-death-message{grid-column:2}
+}
+.trivia-instances{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));
+ list-style:none;padding:0;gap:0 24px;margin-bottom:0
+}
+.trivia-detail-type+.trivia-instances{margin-top:0}
+.trivia-instance{
+ display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;
+ min-height:40px;padding:5px 0;border-bottom:1px solid #323c49;overflow-wrap:anywhere
+}
+.trivia-instance-detail{margin-left:auto;color:var(--entry-muted)}
+[data-subject="seasons"] .trivia-instance-detail{margin-left:0}
+.trivia-instance .trivia-season-links:last-child{margin-left:auto}
+.trivia-milestone-number{font-variant-numeric:tabular-nums;color:#ffdfa0}
+#trivia-grid:empty+#trivia-empty[hidden]+.trivia-sources{display:none}
+#trivia-view .trivia-sources{
+ background:#252e3a;border:1px solid #475465;box-shadow:inset 0 1px #64758b,0 3px #101419;
+ padding:0 var(--inset);font-size:.875rem;line-height:1.6;color:#c8d4e3
+}
+.trivia-sources summary{padding:12px 0;cursor:pointer;color:var(--entry-color)}
+.trivia-sources summary:hover{color:#b8d7ff}
+.trivia-sources details{border-top:1px solid #455060}
+.trivia-sources p,.trivia-sources .table-wrap{margin:0 0 12px}
+.trivia-sources table{min-width:0;width:100%;table-layout:fixed}
+.trivia-sources :is(th,td){white-space:normal;text-align:left;font-size:.8125rem;padding:8px;vertical-align:top;overflow-wrap:anywhere}
+.trivia-sources th:first-child{width:32%}
+.trivia-sources .trivia-reference-table th:first-child{width:5rem}
+.trivia-reference-table td span{display:block}
+.trivia-reference-table b{font-weight:400;color:#ffdfa0;margin-right:6px}
+
+@container trivia (max-width:62rem){
+ .trivia-heads:has(.trivia-head-pair){gap:5px}
+ .trivia-head-pair{gap:0;font-size:.75rem}
+}
+@container trivia (max-width:58rem){
+ .trivia-subject-group{--columns:20px minmax(0,1fr) 7rem 7.5rem 13.5rem 16px;--gap:8px;--inset:12px}
+}
+@container trivia (max-width:49rem){
+ .trivia-subject-group{--columns:20px minmax(0,1fr) 7.5rem 13rem 16px}
+ .trivia-type,.trivia-column:nth-child(3){display:none}
+ .trivia-detail-type{display:block;color:var(--entry-muted);font-size:.8125rem}
+}
+@container trivia (max-width:42rem){
+ .trivia-season-pairs{gap:8px;font-size:.75rem}
+ #trivia-view .trivia-season-pairs a{min-width:33px}
+ .trivia-hero{margin-bottom:14px;gap:10px}
+ .trivia-hero img{width:26px;height:26px}
+ .trivia-controls{grid-template-columns:minmax(0,1fr) 7rem;gap:8px;margin-bottom:12px}
+ #trivia-view .search{grid-column:1/-1}
+ #trivia-view .search input{font-size:1rem}
+ .trivia-subject-group{--columns:20px minmax(0,1fr) 16px;--inset:10px;margin-bottom:12px}
+ .trivia-column{display:none}
+ .trivia-row{grid-template-columns:20px 5rem minmax(0,1fr) 16px;grid-template-rows:auto auto;min-height:4.5rem;padding-block:6px;row-gap:2px}
+ .trivia-row h3{grid-column:2/4}
+ .trivia-chevron{grid-column:4;grid-row:1}
+ .trivia-result{grid-column:1/3}
+ .trivia-preview{grid-column:3/-1;justify-content:flex-end}
+ .trivia-detail{padding:12px}
+}
+@container trivia (max-width:22rem){
+ #trivia-view .trivia-detail>.trivia-season-links{gap:4px}
+ #trivia-view .trivia-detail>.trivia-season-links>a{min-width:34px}
+ #trivia-view .player-face{--player-face-size:16px}
+ .trivia-head-pair .trivia-head{min-width:20px}
+ .trivia-row{min-height:5rem;grid-template-columns:20px 3.5rem minmax(0,1fr) 16px;row-gap:0;padding-block:4px}
+ .trivia-preview,.trivia-person{gap:5px}
+ #trivia-view .trivia-row h3{line-height:1.3}
+}
+@media(max-width:740px){#trivia-view{padding:18px 3% 36px}}
+
+#trivia-view::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/webp;base64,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") center top/960px 864px repeat;image-rendering:pixelated;opacity:.17;mask-image:linear-gradient(to right,#000,transparent min(30%,420px),transparent max(70%,calc(100% - 420px)),#000)}

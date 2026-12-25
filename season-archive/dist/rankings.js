@@ -1,4 +1,4 @@
-const rankingsData=window.UHC_RANKINGS;
+let rankingsData;
 const teamAnchor=color=>'team-color-'+encodeURIComponent(color);
 const noneLast=(a,b)=>Number(a.color==='Not recorded')-Number(b.color==='Not recorded');
 const ratio=(n,d)=>`${n} / ${d}`;
@@ -24,7 +24,7 @@ Survival: ${team.components.survival.toFixed(2)} / 15`)}><strong>${team.score.to
 }
 function rankingTeams(){
  const query=$('ranking-search').value.trim().toLowerCase(),filter=$('ranking-filter').value,sort=$('ranking-order').value;
- return rankingsData.teams.filter(t=>(filter!=='ranked'||t.eligible)&&(filter!=='unranked'||!t.eligible)&&(!query||t.color.toLowerCase().includes(query)||t.history.some(h=>h.teams.some(n=>n.toLowerCase().includes(query))||h.players.some(n=>n.toLowerCase().includes(query))||query===`s${h.season}`||query===`season ${h.season}`||query===String(h.season)))).sort((a,b)=>noneLast(a,b)||(sort==='wins'?b.winRate-a.winRate||b.appearances-a.appearances:sort==='kills'?b.killsPerParticipant-a.killsPerParticipant:sort==='appearances'?b.appearances-a.appearances:sort==='name'?a.color.localeCompare(b.color):(a.rank??Infinity)-(b.rank??Infinity)||b.appearances-a.appearances||a.color.localeCompare(b.color)));
+ return rankingsData.teams.filter(t=>(filter!=='ranked'||t.eligible)&&(filter!=='unranked'||!t.eligible)&&(!query||t.color.toLowerCase().includes(query)||t.history.some(h=>h.teams.some(n=>n.toLowerCase().includes(query))||h.players.some(n=>matchesPlayer(n,query))||query===`s${h.season}`||query===`season ${h.season}`||query===String(h.season)))).sort((a,b)=>noneLast(a,b)||(sort==='wins'?b.winRate-a.winRate||b.appearances-a.appearances:sort==='kills'?b.killsPerParticipant-a.killsPerParticipant:sort==='appearances'?b.appearances-a.appearances:sort==='name'?a.color.localeCompare(b.color):(a.rank??Infinity)-(b.rank??Infinity)||b.appearances-a.appearances||a.color.localeCompare(b.color)));
 }
 function renderRankings(){
  const teams=rankingTeams();$('ranking-result-count').textContent=`${teams.length} of ${rankingsData.teams.length} colors / groupings`;

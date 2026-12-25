@@ -91,7 +91,43 @@ assert(tk.trivia.some(t=>t.includes('most total Team Kills')));
 assert(tk.trivia.some(t=>t.includes('most Team Kills in a single game')));
 const comeback=structuredClone(rounds);comeback[0].players.find(p=>p.type==='Disconnect').seconds=6;comeback[1].players[1]={name:'Partner',color:'Green',team:'Winners'};
 const comebackPartner=buildProfiles(comeback,bios,[]).profiles.find(p=>p.name==='Partner');
-assert(comebackPartner.trivia.some(t=>t.includes('Died first in Season 1, then survived his next game, Season 2')));
+assert(comebackPartner.trivia.some(t=>t.includes('Died first in Season 1, then won his next game and finished alive in Season 2')));
+// Neither a posthumous team win nor surviving a loss is a surviving win.
+assert.deepEqual(data.highlights.firstDeathToWin,[]);
+const survivedLoss=structuredClone(comeback);
+survivedLoss[1].players[1].color='Blue';
+survivedLoss[1].winnerColor='Green';
+assert.deepEqual(buildProfiles(survivedLoss,bios,[]).highlights.firstDeathToWin,[]);
+const skippedBeforeWin=structuredClone(comeback);
+skippedBeforeWin[2].players[1]=skippedBeforeWin[1].players.splice(1,1)[0];
+assert.deepEqual(buildProfiles(skippedBeforeWin,bios,[]).highlights.firstDeathToWin,[{name:'Partner',seasons:[1,3]}]);
+// Only the Final Boss qualifies, even if both teammates survive the next appearance.
+const bossReturn=structuredClone(rounds);
+bossReturn[1].players.splice(2,2);
+bossReturn[2].players.splice(2,2,{name:'Enemy1',color:'Green'},{name:'Enemy2',color:'Green'});
+const bossResult=buildProfiles(bossReturn,bios,[]);
+assert.deepEqual(bossResult.highlights.finalBossToWin,[{name:'Enemy2',seasons:[1,3]}]);
+assert.deepEqual(bossResult.highlights.winToFinalBoss,[{name:'Enemy2',seasons:[3,4]}]);
+const skippedAfterWin=structuredClone(bossReturn);
+skippedAfterWin[3].players.splice(2,2);
+assert.deepEqual(buildProfiles(skippedAfterWin,bios,[]).highlights.winToFinalBoss,[{name:'Enemy2',seasons:[3,5]}]);
+assert(bossResult.allPlayers.find(p=>p.name==='Enemy2').trivia.includes('Was the Final Boss in Season 1, then won his next game and finished alive in Season 3.'));
+bossReturn[2].players[3]={name:'Enemy2',color:'Green',type:'PVE',death:'fell',seconds:10};
+const deadWinner=buildProfiles(bossReturn,bios,[]).highlights;
+assert.deepEqual(deadWinner.finalBossToWin,[]);
+assert.deepEqual(deadWinner.winToFinalBoss,[]);
+bossReturn[2].players[3]={name:'Enemy2',color:'Red'};
+bossReturn[2].winnerColor='Green';
+const losingSurvivor=buildProfiles(bossReturn,bios,[]).highlights;
+assert.deepEqual(losingSurvivor.finalBossToWin,[]);
+assert.deepEqual(losingSurvivor.winToFinalBoss,[]);
+// Partner wins every game but only finishes Season 2 alive.
+assert.deepEqual(data.highlights.winFirst,[]);
+assert(!partner.trivia.some(t=>t.includes('then died first')));
+assert(comebackPartner.trivia.some(t=>t.includes('Won Season 2 and finished alive, then died first in his next game, Season 3')));
+const skipped=structuredClone(comeback);
+skipped[2].players.splice(1,1);
+assert.deepEqual(buildProfiles(skipped,bios,[]).highlights.winFirst,[{name:'Partner',seasons:[2,4]}]);
 // Exact-time ties share First Blood and Final Boss rather than privileging a row.
 const ties=structuredClone(rounds);for(const s of ties)s.players[3].seconds=10;
 const tieData=buildProfiles(ties,bios,[]);assert.equal(trophy(tieData.profiles.find(p=>p.name==='Ace'),'first-blood').count,5);

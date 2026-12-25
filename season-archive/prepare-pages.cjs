@@ -23,11 +23,20 @@ const attribute = value => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').
 const videos = JSON.parse(fs.readFileSync(path.join(__dirname, 'season-videos.json'), 'utf8'));
 const videoScript = '<script id="season-videos-data">window.UHC_SEASON_VIDEOS = '
   + JSON.stringify(videos).replace(/</g, '\\u003c') + ';</script>';
+// Inert templates keep the versioned URLs visible to the release verifier.
+const replays={};
+require('node:vm').runInNewContext(fs.readFileSync(path.join(dist,'season-replay-data.js'),'utf8'),{window:replays});
+const replayIds=Object.keys(replays.UHC_REPLAYS).join(',');
 const template = require('./asset-versioning.cjs').versionAssets(fs.readFileSync(path.join(dist, 'index.html'), 'utf8'))
+  .replace(/<template data-bundle="[^"]+"[^>]*>(<script [^>]+><\/script>)<\/template>/g,'$1')
+  .replace(/<script defer src="(season-replay|player-rankings|rankings)-data\.js\?v=[a-f0-9]+"><\/script>/g,
+    (tag,key)=>'<template data-bundle="'+key+'"'+(key==='season-replay'?' data-seasons="'+replayIds+'"':'')+'>'+tag+'</template>')
+  .replace(/<script id="first-slide">[\s\S]*?<\/script>/g, '')
   .replace(/<script id="season-videos-data">[\s\S]*?<\/script>/g, '')
   .replace(/<meta\b[^>]*(?:name="(?:description|application-name|twitter:[^"]+)"|property="og:[^"]+")[^>]*>\s*/g, '')
   .replace(/<link\b[^>]*rel="canonical"[^>]*>\s*/g, '')
   .replace('THE MOMENTS THAT MADE THE ARCHIVE', 'THE MOMENTS THAT MADE HYALUS UHC')
+  .replace(/\n{3,}/g,'\n\n')
   .replace('</head>', videoScript + '</head>');
 
 for (const [page, filename] of Object.entries(pages)) {
@@ -35,6 +44,14 @@ for (const [page, filename] of Object.entries(pages)) {
     /<a\b[^>]*\bdata-tab="([^"]+)"[^>]*>/g,
     (anchor, target) => anchor.replace(/href="[^"]*"/, `href="${pages[target]}"`),
   );
+  // Give the first visible slide a head start while deferred scripts download.
+  if(page==='seasons'){
+    const urls=[...new Set(Array.from(html.matchAll(/data-hero="(images\/hero-season-\d+\.webp)"/g),m=>m[1]))];
+    const preload='<script id="first-slide">if(!location.hash||location.hash==="#seasons"){'+
+      'const slides='+JSON.stringify(urls)+';const photo=document.createElement("link");'+
+      'photo.rel="preload";photo.as="image";photo.id="first-photo";photo.href=slides[Math.floor(Math.random()*slides.length)];document.head.append(photo);}</script>';
+    html=html.replace('<title>',preload+'<title>');
+  }
   html = html.replace(/<title>[^<]*<\/title>/, `<title>${page[0].toUpperCase() + page.slice(1)} | Hyalus UHC</title>`);
   const title = page[0].toUpperCase() + page.slice(1) + ' | Hyalus UHC';
   const url = new URL(page === 'seasons' ? '' : filename, siteUrl).href;

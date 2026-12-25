@@ -57,3 +57,12 @@ header.nav nav .nav-section .nav-section-links a[aria-current="page"]{color:#dbe
  header.nav nav .nav-section .nav-section-reveal{opacity:1;transition:grid-template-rows .28s cubic-bezier(.2,.7,.2,1)}
 }
 @media(prefers-reduced-motion:reduce){header.nav nav .nav-section .nav-section-reveal{transition:none}}
+
+@media(max-width:1099px){
+ header.nav nav .nav-section .nav-section-marker{display:none}
+ header.nav nav .nav-section .nav-section-label{padding:0}
+ header.nav nav .nav-section .nav-section-links{padding:3px}
+ header.nav nav .nav-section .nav-section-links li{padding:0;font-size:14px}
+ header.nav nav .nav-section .nav-section-links a{display:flex;align-items:center;width:100%;min-height:44px;padding:0 12px}
+ header.nav nav .nav-section .nav-section-links a:is(:hover,:focus){background:#31455f}
+}

@@ -6,40 +6,11 @@ const {correctModernReport}=require('./modern-damage-corrections.cjs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
 const window={};vm.runInNewContext(fs.readFileSync('dist/data.js','utf8'),{window});
 const raw=read('../workbook-extracted.json');
-const specials=raw[3].rows.slice(1).map(r=>Object.fromEntries(r.cells.map(c=>[c.cell.replace(/\d/g,''),c.value]))).filter(r=>r.A&&r.B&&r.C).map(r=>({season:Number(r.A),stat:r.B,name:r.C}));
+const specials=raw[3].rows.slice(1).map(r=>Object.fromEntries(r.cells.map(c=>[c.cell.replace(/\d/g,''),c.value]))).filter(r=>r.A&&r.B&&r.C).map(r=>({season:Number(r.A),stat:r.B,name:currentName(r.C)}));
 const bios=read('../bios-extracted.json');
 for(const bio of bios){
  bio.name=currentName(bio.name);
- for(const cell of bio.cells)if(!String(cell.value).startsWith('Formerly Known As:'))cell.value=currentName(cell.value);
-}
-bios.push({
- name:'ButterDuckys',
- cells:[{value:'Formerly Known As: ButterWarriorYT'}]
-});
-bios.push({name:'Wheellerr',cells:[{value:'Formerly Known As: Wheelin_n_Dealin'}]});
-const misrok=bios.find(b=>b.name==='Misrok');
-if(misrok){
- const cell=misrok.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
- if(!cell)misrok.cells.push({value:'Formerly Known As: FaithInChrist'});
- else if(!/\bFaithInChrist\b/i.test(cell.value))cell.value+=', FaithInChrist';
-}else bios.push({name:'Misrok',cells:[{value:'Formerly Known As: FaithInChrist'}]});
-const crackAttack=bios.find(b=>b.name==='Crack_Attack');
-if(!crackAttack)throw Error('Missing Crack_Attack bio');
-const crackAliases=crackAttack.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
-if(!crackAliases)crackAttack.cells.push({value:'Formerly Known As: AbsorptionV'});
-else if(!/\bAbsorptionV\b/i.test(crackAliases.value))crackAliases.value+=', AbsorptionV';
-const tulltull=bios.find(b=>b.name.toLowerCase()==='tulltull')||{name:'tulltull',cells:[]};
-if(!bios.includes(tulltull))bios.push(tulltull);
-const tulltullAliases=tulltull.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
-if(!tulltullAliases)tulltull.cells.push({value:'Formerly Known As: Nocturn2'});
-else if(!/\bNocturn2\b/i.test(tulltullAliases.value))tulltullAliases.value+=', Nocturn2';
-// Confirmed former names share one history, including awards and debut seasons.
-for(const [canonical,alias] of [['Pontoonman31','pontoonman'],['ButterToastfish','Toastfish'],['Lukeyvonswaggel','Lukeyvonswaggle'],['Pecus','ben_and_zach'],['Caenum_','Cade777'],['skarnerlover69','Frunckle101']]){
- let bio=bios.find(b=>b.name.toLowerCase()===canonical.toLowerCase());
- if(!bio){bio={name:canonical,cells:[]};bios.push(bio);}
- const cell=bio.cells.find(c=>String(c.value).startsWith('Formerly Known As:'));
- if(!cell)bio.cells.push({value:'Formerly Known As: '+alias});
- else if(!String(cell.value).split(/[,\s]+/).includes(alias))cell.value+=', '+alias;
+ for(const cell of bio.cells)if(!String(cell.value).startsWith("Formerly Known As:"))cell.value=currentName(cell.value);
 }
 const output=buildProfiles(window.UHC_DATA,bios,specials);
 // Season badges use the same confirmed identities as profiles and statistics.
@@ -135,13 +106,17 @@ for(const season of new Set(longShots.map(r=>r.season))){
 }
 const arrowShots=longShots.filter(shot=>shot.projectile!=='Trident');
 const longestArrow=Math.max(0,...arrowShots.map(shot=>shot.distance));
+output.highlights.longestArrow=arrowShots.filter(shot=>shot.distance===longestArrow).map(shot=>({
+ name:identity(shot.player),season:shot.season,value:Math.round(shot.distance),
+ details:`Hit ${identity(shot.target)} from ${shot.estimated?'about ':''}${Math.round(shot.distance)} blocks away.`
+}));
 for(const name of new Set(arrowShots.filter(shot=>shot.distance===longestArrow).map(shot=>identity(shot.player)))){
  const player=output.allPlayers.find(p=>p.name===name);
  const seasons=[...new Set(arrowShots.filter(shot=>identity(shot.player)===name&&shot.distance===longestArrow).map(shot=>shot.season))].sort((a,b)=>a-b);
  player.trivia.push(`Holds the record for longest hit with an arrow: ${Math.round(longestArrow)} blocks (${seasons.map(id=>'S'+id).join(', ')}).`);
 }
 for(const player of output.allPlayers)player.trophies.sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label));
-require('./profile-engine.cjs').refreshTrophyTrivia(output.allPlayers);
+output.highlights.trophies=require('./profile-engine.cjs').refreshTrophyTrivia(output.allPlayers);
 const participant=name=>roster.find(p=>identity(p.name)===identity(reportNames[name]||name));
 const {isPvpEnvironment,environmentLabel:pvpEnvironmentLabel,applyConfirmations}=require('./damage-classification.cjs');
 const {heartHits,pveSources}=applyConfirmations(read('season-37-heart-damage.json'),read('season-37-pve-sources.json'),read('references/season-37-damage-events.json'),read('damage-classifications.json'),damage.season);
@@ -297,9 +272,16 @@ playerRankings.history=require('./ranking-history.cjs').buildRankingHistory(
 fs.writeFileSync('dist/player-rankings-data.js','window.UHC_PLAYER_RANKINGS = '+JSON.stringify(playerRankings)+';\n');
 if(fs.existsSync('trivia-document-reference.json')&&fs.existsSync('trivia-records-reference.json')){
  const {buildTrivia}=require('./trivia-engine.cjs');
- fs.writeFileSync('dist/trivia-data.js','window.UHC_TRIVIA = '+JSON.stringify(currentNames(buildTrivia(window.UHC_DATA,output,stats,{document:read('trivia-document-reference.json'),workbook:read('trivia-records-reference.json'),legacy:read('trivia-legacy-records.json')})))+';\n');
+ const references={
+  document:read('trivia-document-reference.json'),workbook:read('trivia-records-reference.json'),
+  legacy:read('trivia-legacy-records.json'),
+  timing:Object.fromEntries(modernReports.filter(r=>r.timing).map(r=>[r.season,r.timing]))
+ };
+ fs.writeFileSync('dist/trivia-data.js','window.UHC_TRIVIA = '+JSON.stringify(currentNames(buildTrivia(window.UHC_DATA,output,stats,references)))+';\n');
 }
 for(const player of output.allPlayers)player.trivia=player.trivia.map(require('./profile-engine.cjs').formatTriviaNotation);
+output.formerNames=Object.fromEntries(output.allPlayers.filter(p=>p.aliases.length).map(p=>[p.name,p.aliases]));
 delete output.allPlayers;
+delete output.highlights;
 fs.writeFileSync('dist/profiles.js','window.UHC_PROFILES = '+JSON.stringify(output)+';\n');
 console.log(`Built ${output.profiles.length} eligible player profiles; ${output.deathCount} recorded deaths.`);

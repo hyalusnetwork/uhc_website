@@ -27,6 +27,14 @@ function molePaint(seasonId){
 const profileData=window.UHC_PROFILES;
 const playerProfiles=profileData.profiles;
 const profileIdentity=name=>profileData.identities[String(name).toLowerCase()]||name;
+const playerHandles=new Map();
+for(const [alias,name] of Object.entries(profileData.identities)){
+ if(!playerHandles.has(name))playerHandles.set(name,[]);
+ playerHandles.get(name).push(alias);
+}
+function matchesPlayer(value,query){
+ return String(value).toLowerCase().includes(query)||playerHandles.get(value)?.some(handle=>handle.includes(query));
+}
 const profileByName=name=>playerProfiles.find(p=>p.name===profileIdentity(name));
 const profileHref=name=>`#player-${encodeURIComponent(name)}`;
 const seasonLinks=ids=>[...new Set(ids)].sort((a,b)=>a-b).map(id=>`<a href="#season-${id}">S${id}</a>`).join(' ');
@@ -512,7 +520,7 @@ function showPlayer(name){
   trophyPanel.parentElement.style.setProperty('--profile-trophy-height',trophyPanel.offsetHeight+'px');
   profileSidebarObserver.observe(trophyPanel);
 }
-function playersRoute(){const hash=location.hash;if(hash.startsWith('#player-')){let name;try{name=decodeURIComponent(hash.slice(8))}catch{name=''}showPlayer(name);}else{$('player-directory').hidden=false;$('full-profile').hidden=true;playerCards();}}
+function playersRoute(){const hash=location.hash;if(hash.startsWith('#player-')){let name;try{name=decodeURIComponent(hash.slice(8))}catch{name=''}showPlayer(name);}else{profilePhotosCleanup();$('player-directory').hidden=false;$('full-profile').hidden=true;playerCards();}}
 function initializePlayers(){
   $('player-search').addEventListener('input',playerCards);$('player-sort').addEventListener('change',playerCards);
 }
@@ -527,7 +535,7 @@ window.addEventListener('pageshow',()=>{
   const invalidSort=!sort.value,invalidEra=!era.value;
   validSelectValue(sort,'name');validSelectValue(era,'all');
   if(invalidSort&& !$('players-view').hidden)playerCards();
-  if(invalidEra&& !$('season-grades-panel').hidden)renderSeasonGrades(location.hash);
+  if(invalidEra&&playerRankingData&& !$('season-grades-panel').hidden)renderSeasonGrades(location.hash);
 });
 
 // Native scrollbars sit outside the chart's tooltip targets.
@@ -552,13 +560,27 @@ function bindChartScrollbars(root){
   rail.setAttribute('aria-label','Scroll '+(content.getAttribute('aria-label')||'chart')+' horizontally');
   spacer.className='chart-scroll-spacer';spacer.setAttribute('aria-hidden','true');rail.append(spacer);
   viewport.classList.add('scrub-scroll-viewport');viewport.after(rail);
+  const scale=content.querySelector('.outcome-scale');
+  const jump=scale&&viewport.parentElement.querySelector('.outcome-jump');
+  function syncScale(){
+   if(!scale||!content.clientWidth)return;
+   const offset=viewport.scrollLeft*content.viewBox.baseVal.width/content.clientWidth;
+   scale.setAttribute('transform','translate('+offset+',0)');
+   const atEnd=viewport.scrollLeft+viewport.clientWidth>=viewport.scrollWidth-2;
+   jump.textContent=atEnd?'← Earliest seasons':'Latest seasons →';
+  }
+  if(jump)jump.onclick=()=>{
+   const atEnd=viewport.scrollLeft+viewport.clientWidth>=viewport.scrollWidth-2;
+   viewport.scrollLeft=atEnd?0:viewport.scrollWidth;
+  };
   const update=()=>{
    spacer.style.width=viewport.scrollWidth+'px';
    rail.hidden=viewport.scrollWidth<=viewport.clientWidth+1;
+   if(jump){jump.hidden=rail.hidden;syncScale();}
    rail.scrollLeft=viewport.scrollLeft;
   };
   rail.addEventListener('scroll',()=>{viewport.scrollLeft=rail.scrollLeft;hideChartTooltip();},{passive:true});
-  viewport.addEventListener('scroll',()=>{rail.scrollLeft=viewport.scrollLeft;hideChartTooltip();},{passive:true});
+  viewport.addEventListener('scroll',()=>{syncScale();rail.scrollLeft=viewport.scrollLeft;hideChartTooltip();},{passive:true});
   chartScrollbars.set(viewport,{content,update});
   chartScrollbarObserver.observe(viewport);chartScrollbarObserver.observe(content);update();
  }

@@ -1,4 +1,4 @@
-const playerRankingData=window.UHC_PLAYER_RANKINGS;
+let playerRankingData;
 const rankingPlayerAnchor=name=>'rank-player-'+encodeURIComponent(name);
 const rankingTier=(value,tip)=>`<span class="pr-tier pr-tier-${value}" ${chartTip(tip)}> ${value} </span>`;
 const rankingRate=value=>(value*100).toFixed(1)+'%';
@@ -279,7 +279,7 @@ function initializePlayerRankings(){
   else renderSeasonGrades(hash);
  });
  const rankingHero=$('season-grades-panel').querySelector('.ranking-era-hero');
- const sources=[...new Set([...document.querySelectorAll('.hero-photo-group:first-child img')].map(image=>image.src))];
+ const sources=[...new Set([...document.querySelectorAll('.hero-photo-group:first-child img')].map(image=>image.dataset.hero||image.src))];
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
  const deck=document.createElement('div');
  deck.className='ranking-photo-deck';

@@ -1,13 +1,19 @@
 (() => {
-const states=new Map(),replays=window.UHC_REPLAYS||{},reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let replays=window.UHC_REPLAYS||{};
+const states=new Map(),reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let frame=0,last=0,lastPaint=0;
 const slowWindows=new Map(),slowBoundaries=new Map();
-for(const [id,data] of Object.entries(replays)){
- const spans=data.events.filter(e=>e.fatal||e.combat).map(e=>[Math.max(0,e.t-(e.fatal?45:15)),Math.min(data.end,e.t+15)]).sort((a,b)=>a[0]-b[0]),merged=[];
- for(const span of spans){const prior=merged.at(-1);if(prior&&span[0]<=prior[1])prior[1]=Math.max(prior[1],span[1]);else merged.push([...span]);}
- slowWindows.set(Number(id),merged);
- slowBoundaries.set(Number(id),merged.flat());
+const replayIds=window.UHC_REPLAYS?Object.keys(window.UHC_REPLAYS):document.querySelector('template[data-bundle="season-replay"]').dataset.seasons.split(',');
+function prepareReplays(){
+ replays=window.UHC_REPLAYS;
+ for(const [id,data] of Object.entries(replays)){
+  const spans=data.events.filter(e=>e.fatal||e.combat).map(e=>[Math.max(0,e.t-(e.fatal?45:15)),Math.min(data.end,e.t+15)]).sort((a,b)=>a[0]-b[0]),merged=[];
+  for(const span of spans){const prior=merged.at(-1);if(prior&&span[0]<=prior[1])prior[1]=Math.max(prior[1],span[1]);else merged.push([...span]);}
+  slowWindows.set(Number(id),merged);
+  slowBoundaries.set(Number(id),merged.flat());
+ }
 }
+if(window.UHC_REPLAYS)prepareReplays();
 function speedAt(id,time){return (slowWindows.get(id)||[]).some(([start,end])=>time>=start&&time<end)?30:300;}
 function advance(id,time,seconds,speed){
  const end=replays[id].end;if(speed!=='variable')return Math.min(end,time+seconds*Number(speed));
@@ -28,7 +34,7 @@ function bossbar(boss,state){
  return '<div class="replay-boss-health"><div class="replay-bossbar" role="progressbar" aria-label="'+escape(boss.name)+' health" aria-valuemin="0" aria-valuemax="'+maximum+'" aria-valuenow="'+remaining+'"><span style="width:'+Math.min(100,100*state.health/boss.maxHealth)+'%"></span></div><span class="replay-boss-label">'+label+'</span>'+'</div>';
 }
 function controls(id){
-return '<section class="season-replay-controls" id="season-replay-controls-'+id+'" data-replay-controls="'+id+'"><div class="season-replay-slide"><div class="season-replay-tools"><button type="button" data-replay-action="toggle" data-replay-id="'+id+'">Play</button><label><span class="sr-only">Playback speed</span><span class="ore-select-bevel"><select aria-label="Playback speed" data-replay-speed="'+id+'">'+['variable',60,90,150,300].map(n=>'<option value="'+n+'"'+(n==='variable'?' selected':'')+'>'+(n==='variable'?'Variable':n+'×')+'</option>').join('')+'</select></span></label><label><span class="sr-only">Row order</span><span class="ore-select-bevel"><select aria-label="Row order" data-replay-order="'+id+'"><option value="deaths">Move on death</option><option value="teams">Keep teams together</option><option value="health">Health</option></select></span></label><button type="button" data-replay-action="next" data-replay-id="'+id+'">Next event</button><label class="season-replay-seek"><span class="sr-only">Match time</span><input aria-label="Match time" type="range" min="0" max="'+replays[id].end+'" step="any" value="0" data-replay-seek="'+id+'"></label><span class="season-replay-status sr-only" aria-live="polite"></span></div></div></section>';
+return '<section class="season-replay-controls" id="season-replay-controls-'+id+'" data-replay-controls="'+id+'"><div class="season-replay-slide"><div class="season-replay-tools"><button type="button" data-replay-action="toggle" data-replay-id="'+id+'">Play</button><label><span class="sr-only">Playback speed</span><span class="ore-select-bevel"><select aria-label="Playback speed" data-replay-speed="'+id+'">'+['variable',60,90,150,300].map(n=>'<option value="'+n+'"'+(n==='variable'?' selected':'')+'>'+(n==='variable'?'Variable':n+'×')+'</option>').join('')+'</select></span></label><label><span class="sr-only">Row order</span><span class="ore-select-bevel"><select aria-label="Row order" data-replay-order="'+id+'"><option value="deaths">Move on death</option><option value="teams">Keep teams together</option><option value="health">Health</option></select></span></label><button type="button" data-replay-action="next" data-replay-id="'+id+'">Next event</button><label class="season-replay-seek"><span class="sr-only">Match time</span><input aria-label="Match time" type="range" min="0" max="'+(replays[id]?.end??seasons.find(s=>s.id===id).seconds)+'" step="any" value="0" data-replay-seek="'+id+'"></label><span class="season-replay-status sr-only" aria-live="polite"></span></div></div></section>';
 }
 function snapshot(id,t){
  const s=seasons.find(s=>s.id===id),data=replays[id],players=new Map(s.players.map(p=>[p.name,{health:20,abs:0,dead:false,time:null,observed:null,absToken:null}]));
@@ -93,16 +99,26 @@ function init(id){
  card.classList.add('season-replaying');card.querySelector('.season-header-roster>.faces').hidden=true;card.querySelector('.season-replay-controls').hidden=false;card.querySelector('.season-replay-controls').classList.add('is-open');card.querySelector('.season-replay-controls').inert=false;card.querySelector('.season-animation-launch').setAttribute('aria-expanded','true');card.querySelector('.season-animation-launch').dataset.replayAction='close';card.querySelector('.season-animation-launch').textContent='Show Final Results';paint(st,false);return st;
 }
 function tick(now){const delta=last?Math.min(1,(now-last)/1000):0;last=now;
- for(const st of states.values())if(st.playing){if(!document.getElementById('season-'+st.id)?.isConnected){st.playing=false;continue;}if(document.getElementById('seasons-view').hidden){st.playing=false;paint(st,false);continue;}st.time=advance(st.id,st.time,delta,st.speed);if(st.time>=replays[st.id].end)st.playing=false;if(now-lastPaint>=100||!st.playing)paint(st);}
+ for(const st of states.values())if(st.playing){if(!st.body.isConnected||st.body.closest('.season-card').hidden){st.playing=false;continue;}if(document.getElementById('seasons-view').hidden){st.playing=false;paint(st,false);continue;}st.time=advance(st.id,st.time,delta,st.speed);if(st.time>=replays[st.id].end)st.playing=false;if(now-lastPaint>=100||!st.playing)paint(st);}
  if(now-lastPaint>=100)lastPaint=now;
  if([...states.values()].some(s=>s.playing))frame=requestAnimationFrame(tick);else{frame=0;last=0;}
 }
 function run(){if(!frame)frame=requestAnimationFrame(tick);}
 function attach(){
- for(const [key] of Object.entries(replays)){const id=Number(key),card=document.getElementById('season-'+id);if(!card||card.querySelector('.season-replay-controls'))continue;states.delete(id);card.querySelector('.season-header-roster').insertAdjacentHTML('beforeend',controls(id));card.querySelector('.season-replay-controls').inert=true;card.querySelector('.season-replay-controls').hidden=true;card.querySelector('.season-header-actions').insertAdjacentHTML('beforeend','<button type="button" class="season-animation-launch season-header-button" data-replay-action="open" data-replay-id="'+id+'" aria-expanded="false" aria-controls="season-replay-controls-'+id+'">Season Animation</button>');}
+ for(const key of replayIds){const id=Number(key),card=document.getElementById('season-'+id);if(!card||card.querySelector('.season-replay-controls'))continue;states.delete(id);card.querySelector('.season-header-roster').insertAdjacentHTML('beforeend',controls(id));card.querySelector('.season-replay-controls').inert=true;card.querySelector('.season-replay-controls').hidden=true;card.querySelector('.season-header-actions').insertAdjacentHTML('beforeend','<button type="button" class="season-animation-launch season-header-button" data-replay-action="open" data-replay-id="'+id+'" aria-expanded="false" aria-controls="season-replay-controls-'+id+'">Season Animation</button>');}
 }
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-replay-action]');if(!b)return;const id=Number(b.dataset.replayId),action=b.dataset.replayAction,st=init(id);
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-replay-action]');if(!b)return;const id=Number(b.dataset.replayId),action=b.dataset.replayAction;
+ if(!replays[id]){
+  b.disabled=true;b.textContent='Loading…';
+  try{await loadBundle('season-replay');if(!replays[id])prepareReplays();}
+  catch{b.textContent='Retry animation';return;}
+  finally{b.disabled=false;}
+  b.textContent='Season Animation';
+  if(!b.isConnected||b.closest('[hidden]'))return;
+ }
+ if(action==='open')b.closest('.season-card').querySelector('[data-replay-seek]').max=replays[id].end;
+ const st=init(id);
  if(action==='close'){st.playing=false;st.body.innerHTML=st.saved;const card=document.getElementById('season-'+id);card.classList.remove('season-replaying');card.querySelector('.season-header-roster>.faces').hidden=false;card.querySelector('.season-replay-controls').hidden=true;card.querySelector('.season-replay-controls').classList.remove('is-open');card.querySelector('.season-replay-controls').inert=true;card.querySelector('.season-animation-launch').setAttribute('aria-expanded','false');card.querySelector('.season-animation-launch').dataset.replayAction='open';card.querySelector('.season-animation-launch').textContent='Season Animation';card.querySelector('.season-animation-launch').focus();card.querySelector('[data-replay-action="toggle"]').textContent='Play';card.querySelector('.time-box strong').textContent=duration(st.season.seconds);states.delete(id);return;}
  if(action==='open'){st.playing=true;}
  if(action==='toggle'){if(st.time>=replays[id].end)st.time=0;st.playing=!st.playing;}

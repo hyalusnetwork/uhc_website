@@ -126,4 +126,3 @@ function bindProfilePhotos(root,player,photos,allPhotos=photos){
  },{signal});
  profilePhotosCleanup=()=>{controller.abort();clearInterval(timer);clearTimeout(scrollTimer);resize.disconnect();dialog.remove();backdrop.remove();};
 }
-window.addEventListener('hashchange',()=>{if(!location.hash.startsWith('#player-'))profilePhotosCleanup();});

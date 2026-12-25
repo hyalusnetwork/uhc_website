@@ -2,11 +2,18 @@ require('./prepare-season-replay.cjs');
 const fs=require('node:fs');
 const {externalize,embedUrls}=require('./asset-storage.cjs');
 const {deduplicateOfflineAssets}=require('./offline-assets.cjs');
+// Match the exact bytes published by a clean Git checkout on every platform.
+for(const file of fs.readdirSync('dist').filter(name=>/\.(css|js|html)$/.test(name))){
+ const source=fs.readFileSync('dist/'+file,'utf8');
+ if(source.includes('\r'))fs.writeFileSync('dist/'+file,source.replace(/\r\n?/g,'\n'));
+}
 require('./prepare-seasonal-background.cjs');
 const profilePhotos=require('./prepare-profile-photos.cjs');
 const profilePhotoScript='window.UHC_PROFILE_PHOTOS = '+JSON.stringify(profilePhotos.map(photo=>({...photo,src:'data:image/webp;base64,'+fs.readFileSync('dist/'+photo.src).toString('base64')})))+';';
 // The hosted pages version every asset; embed the same files for offline use.
 let html=externalize(require('./asset-versioning.cjs').stripAssetVersions(fs.readFileSync('dist/index.html','utf8')));
+html=html.replace(/<script id="first-slide">[\s\S]*?<\/script>/g,'');
+html=html.replace(/<template data-bundle="[^"]+"[^>]*>(<script [^>]+><\/script>)<\/template>/g,'$1');
 require('./prepare-ranking-wall.cjs')(html);
 if(!html.includes('href="player-faces.css"'))html=html.replace('</head>','<link rel="stylesheet" href="player-faces.css"></head>');
 
@@ -26,7 +33,7 @@ const profileVersion=require('node:crypto').createHash('sha256').update(profiles
 html=html.replace(/src="profiles\.js(?:\?v=[a-f0-9]+)?"/,`src="profiles.js?v=${profileVersion}"`);
 fs.writeFileSync('dist/index.html',html);
 html=html.replace(/style="([^"]*)"/g,(_,style)=>'style="'+embedUrls(style).replaceAll('"','&quot;')+'"');
-html=html.replace(/src="(images\/hero-season-\d+\.webp)"/g,(_,path)=>'src="data:image/webp;base64,'+fs.readFileSync('dist/'+path).toString('base64')+'"');
+html=html.replace(/data-hero="(images\/hero-season-\d+\.webp)"/g,(_,path)=>'src="data:image/webp;base64,'+fs.readFileSync('dist/'+path).toString('base64')+'"');
 html=html.replace(/<script id="season-videos-data">[\s\S]*?<\/script>/g,'');
 // Keep navigation inside the downloadable, self-contained archive.
 html=html.replace(/href="rankings\.html(#rankings-(?:teams|players))"/g,'href="$1"');
@@ -52,9 +59,9 @@ const manifest=JSON.parse(fs.readFileSync('face-manifest.json','utf8'));
 const faceMap=Object.fromEntries(Object.entries(manifest.mapping).map(([name,file])=>[name,'data:image/webp;base64,'+fs.readFileSync('dist/faces/'+file).toString('base64')]));
 faceMap._default=face;
 html=html.replaceAll('src="faces/pve-world-border.webp"',`src="${faceMap['World Border']}"`);
-if(faceMap.arecue)faceMap.Happy_Guy555=faceMap.arecue;
-if(faceMap.Toastfish)faceMap.ButterToastfish=faceMap.Toastfish;
-if(faceMap.pontoonman)faceMap.Pontoonman31=faceMap.pontoonman;
+for(const [former,current] of Object.entries(require('./current-player-names.cjs').names)){
+ if(!faceMap[current]&&faceMap[former])faceMap[current]=faceMap[former];
+}
 const faceScript='window.UHC_FACES = '+JSON.stringify(faceMap)+';';fs.writeFileSync('dist/faces.js',faceScript);
 const statsData=fs.readFileSync('dist/stats-data.js','utf8'),stats=fs.readFileSync('dist/stats.js','utf8');
 const rankingsData=fs.readFileSync('dist/rankings-data.js','utf8'),rankings=fs.readFileSync('dist/rankings.js','utf8').replace('images/ranking-wall.svg','data:image/svg+xml;base64,'+fs.readFileSync('dist/images/ranking-wall.svg').toString('base64'));
